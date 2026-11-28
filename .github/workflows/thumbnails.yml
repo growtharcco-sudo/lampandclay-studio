@@ -1,0 +1,23 @@
+name: Retry YouTube thumbnails
+# Sets the saved cover as the thumbnail for posted Shorts where YouTube refused it the first time.
+# Covers are kept as posted/<id>/cover.jpg, so nothing needs re-rendering.
+# (libegl1/libgl1 from The Unhyped are only needed to re-render covers with skia; not used here.)
+on: workflow_dispatch
+permissions: { contents: write }
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q requests google-api-python-client google-auth
+      - run: python tools/backfill_thumbnails.py
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      - run: |
+          git config user.name lampandclay-bot; git config user.email lampandclay-bot@users.noreply.github.com
+          git add posted && git commit -m "record YouTube thumbnail status" || true
+          git pull --rebase && git push

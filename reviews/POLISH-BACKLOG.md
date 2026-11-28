@@ -1,0 +1,43 @@
+# Polish backlog
+Small [POLISH] items from Reel Reviewer reports, to fold into future videos.
+
+## From review round 2 (2026-11-28), after the round-3 fixes
+Fixed in the round-3 render: Day 1 sleeve cuffs smoothed, the olive tree moved away from Isaiah's head, a brighter first frame with the question tag shown from frame 0, the calendar caption cleared, and the title changed to "Under a Minute". Day 2: Mary's head turned toward the camera, the "unto you" tile moved inside the safe zone, the thumbnail text moved below Lumi's mouth, and the straw at the manger ends removed.
+Still open for future videos:
+- Day 1: a dark teardrop inside the lit candle under the flame (44.0–45.2 s). The candle needs a lighter wick and a pool of melted wax.
+- Joseph and the tall shepherd: a boxy dark temple area under the cap edge. Add soft hair tufts under the cap.
+- The old shepherd's beard turns skin-orange in firelight. Use a cooler white or a less saturated fire tint.
+- The campfire reads as a glowing egg. Make it a flame cluster (3–5 tongues) with sparks.
+
+## From review round 4 (2026-11-28)
+- Day 1: Isaiah's eyes read as closed arcs while reading. Use open, downcast eyes on the scroll.
+- Day 1: an unlit black bush behind Isaiah's head; the "hope" pill sits over the lit flame; the "Prepare · Hope" pill fades over Lumi's hair; the calendar header runs to the band edges; the lit candle's wax looks see-through.
+- Day 2: Isaiah's drape is one flat card-like panel. Joseph's and the tall shepherd's dark beards read as masks, and their shoulder caps bulge.
+- Day 2: the manger looks like a bench and one straw stands upright. The campfire is a glowing egg. The angel looks doll-like and is never shown with the shepherds for scale. The globe's continents are random blobs.
+- Day 2: Lumi's eyes are half-closed on the end card; the video ends on a black frame (bad loop); Lumi's skin tone shifts between the hook shots.
+- Both: add @LampAndClay to the end card and YouTube description. Say the KJV is "public domain outside the UK".
+
+## From review round 5 (2026-11-28), Day 2
+- Keep the Isaiah 9:6 reference on screen until the verse ends.
+- Angel: brown, slimmer brows instead of black bars; softer cheeks; an opaque hair edge.
+- Elder shepherd's beard is faceted and hard-edged (31.5–33 s).
+- The campfire needs a real flame shape. The manger should look like a rough feeding trough, not a bench.
+- Isaiah's ear sits too close to his cheek. Lumi's end-card blinks are too long. Hold the end card to the last frame instead of fading to black.
+
+## From review round 5 (2026-11-28), Day 1
+- The dark tree canopy behind Isaiah has no trunk and reads as a bun. Move it, light it or give it a trunk.
+- A dark disc on top of the wreath reads as a hole. Recolour it to match the leaves.
+- The John 1:5 close-up cuts Lumi's face in half at the left edge.
+- Hold the bright end card to the last frame (no fade to black) so the loop works.
+- Script wording: say "the four Sundays before Christmas" instead of "four weeks".
+
+## Day 2 GREEN review (2026-11-28) — optional polish still open
+- Isaiah's closed far eyelid pokes past the head outline for 3 frames during blinks (9.33–9.40 and 12.33–12.40 s).
+- Mary's dark blush; the swaddling looks like a loaf; the manger has a mattress top.
+- A shepherd is cut by the frame edge and his staff ends in mid-air. The video ends on a fade to black.
+
+## Day 1 GREEN review (2026-11-28) — optional polish still open
+- Dark trunkless bush behind Isaiah's head (9.8–14.5 s). Isaiah's far eye bulges past his head in 3/4 view, and he looks off-camera instead of at the scroll. Sleeve cuffs show a hollow ring and the elbow pieces overlap.
+- The calendar "NOVEMBER 2026" header runs to the band edges. Lumi's face is cut by the left edge at 44–45 s. The candle wax looks see-through.
+- The "hope" label sits over the lit flame. The "Prepare · Hope" pill fades over Lumi's hair. A dark disc on the wreath reads as a hole. The Comment pill is slightly see-through.
+- The video ends on a fade to black. "Four weeks" is approximate. The "Advent Begins Today" title only fits a 29 Nov post.

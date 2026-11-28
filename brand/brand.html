@@ -1,0 +1,126 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;padding:0;overflow:hidden;background:#1b1230}
+  canvas{display:block}
+  #ov{position:absolute;inset:0;pointer-events:none;font-family:'Arial Rounded MT Bold','Avenir Next',sans-serif}
+  .title{position:absolute;color:#fff3dc;font-size:150px;letter-spacing:1px;line-height:1;
+         text-shadow:0 6px 0 #3a2346,0 10px 28px rgba(0,0,0,.55)}
+  .title .amp{color:#f2b84b}
+  .tag{position:absolute;color:#ffe7b8;font-size:50px;line-height:1.15;text-shadow:0 3px 14px rgba(0,0,0,.7)}
+  .pill{position:absolute;background:#fff3dc;color:#3a2346;font-size:34px;padding:12px 30px;border-radius:40px;
+        box-shadow:0 6px 18px rgba(0,0,0,.4)}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="ov"></div>
+<script type="module">
+import * as C from '/lib/clay3d.js';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+const { THREE, clay, mesh, sphere, rbox } = C;
+
+const q = new URLSearchParams(location.search);
+const mode = q.get('mode') || 'logo';           // logo | banner
+const Wd = +q.get('w') || (mode === 'logo' ? 1600 : 2560);
+const Ht = +q.get('h') || (mode === 'logo' ? 1600 : 1440);
+
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(Wd, Ht);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.outputColorSpace = THREE.SRGBColorSpace;
+document.body.prepend(renderer.domElement);
+const scene = new THREE.Scene();
+const composer = new EffectComposer(renderer);
+let camera;
+
+// small clay Latin cross used as the lantern finial (a plain cross, per the channel guidelines)
+function clayCross(color = '#f2b84b', s = 1) {
+  const g = new THREE.Group(); const m = clay(color, { emissive: color, emissiveIntensity: 0.25 });
+  g.add(mesh(rbox(0.05 * s, 0.26 * s, 0.05 * s, 0.02 * s), m, { pos: [0, 0.13 * s, 0] }));
+  g.add(mesh(rbox(0.17 * s, 0.05 * s, 0.05 * s, 0.02 * s), m, { pos: [0, 0.18 * s, 0] }));
+  return g;
+}
+// the channel lantern with a cross on top instead of the hanging ring
+function brandLantern(withCross = true) {
+  const L = C.buildLantern();
+  if (withCross) {
+    L.group.children.filter((c) => c.geometry && c.geometry.type === 'TorusGeometry').forEach((c) => (c.visible = false));
+    const x = clayCross(); x.position.y = 0.7; L.group.add(x);
+  }
+  return L;
+}
+
+if (mode === 'logo') {
+  scene.background = C.gradientTexture([[0, '#2a1846'], [0.55, '#45285f'], [1, '#22133a']]);
+  camera = new THREE.PerspectiveCamera(30, Wd / Ht, 0.1, 100);
+  camera.position.set(0, 0.62, 2.35); camera.lookAt(0, 0.5, 0);
+  const L = brandLantern(); L.light.intensity = 2.6; L.light.distance = 3; scene.add(L.group);
+  const base = mesh(new THREE.CylinderGeometry(0.34, 0.37, 0.06, 64), clay('#5b3a6e'), { pos: [0, -0.03, 0] });
+  scene.add(base);
+  const glowBack = C.halo(1.5, 'rgba(255,200,120,0.32)', 'rgba(255,150,60,0)'); glowBack.position.set(0, 0.32, -0.5); scene.add(glowBack);
+  const st = C.stars(120, 30, 9, 0.0); st.position.z = -12; scene.add(st);
+  scene.add(new THREE.HemisphereLight(0xcab8ff, 0x2a1838, 0.7));
+  const key = new THREE.DirectionalLight(0xffe2b8, 1.4); key.position.set(1.6, 2.4, 2.2); key.castShadow = true; scene.add(key);
+  const rim = new THREE.DirectionalLight(0xa58cff, 0.9); rim.position.set(-2, 1.5, -1.5); scene.add(rim);
+  composer.addPass(new RenderPass(scene, camera));
+  composer.addPass(new UnrealBloomPass(new THREE.Vector2(Wd, Ht), 0.55, 0.6, 0.85));
+} else {
+  // dusk over clay hills and a small stone village; Lumi with the lantern on the right of the safe area
+  scene.background = C.gradientTexture([[0, '#24163f'], [0.45, '#4a2b63'], [0.75, '#b0607a'], [1, '#f2a65a']]);
+  camera = new THREE.PerspectiveCamera(22, Wd / Ht, 0.1, 200);
+  camera.position.set(0, 0.95, 9.2); camera.lookAt(0, 0.58, 0);
+  scene.add(C.stars(260, 60, 7, 0.3));
+  // far hills: dusky purple; near hills: dark warm clay, so cream text stays readable
+  scene.add(C.hills([[-8, -16, 9, 2.2, 4, '#3a2c52'], [7, -17, 10, 2.6, 4, '#3f3058'], [0, -12, 11, 1.2, 3, '#4a3648'],
+                     [-6, -7, 7, 0.55, 3, '#4b3a34'], [6, -7.5, 7, 0.6, 3, '#4e3d35']]));
+  const ground = mesh(new THREE.CylinderGeometry(40, 40, 0.2, 64), clay('#5e4636', { bump: 2 }), { pos: [0, -0.1, 0] }); scene.add(ground);
+  const r = C.rng(5);
+  const houseCols = ['#cdb89a', '#d8c4a4', '#c4ad8c', '#dccbb0'];
+  // a small stone village, kept clear of the text block (left) and placed behind Lumi (right)
+  const spots = [[-6.4, -9], [-5.5, -10], [-4.6, -9.4], [4.3, -9.6], [5.2, -9.2], [6.1, -10]];
+  spots.forEach(([hx, hz], i) => {
+    const hh = C.buildHouse(0.7 + r() * 0.35, 0.5 + r() * 0.4, 0.6, houseCols[i % 4], 20 + i);
+    hh.scale.setScalar(0.75); hh.position.set(hx, 0.5 + r() * 0.12, hz); hh.rotation.y = (r() - 0.5) * 0.3; scene.add(hh);
+  });
+  // Lumi on the right of the safe area, lantern raised toward the title
+  const lumi = C.buildLumi();
+  lumi.group.position.set(1.45, 0.02, -0.4); lumi.group.rotation.y = -0.45; lumi.group.scale.setScalar(0.6);
+  const armR = lumi.arms[0]; armR.rotation.z = -1.85; armR.rotation.x = -0.15;
+  lumi.arms[1].rotation.z = 0.22;
+  lumi.head.rotation.set(-0.06, -0.3, 0.05);
+  scene.add(lumi.group);
+  scene.updateMatrixWorld(true);
+  // hang the lantern from Lumi's raised hand (handle at the hand, lantern hanging straight down)
+  const L = brandLantern(false); const ls = 0.3; L.group.scale.setScalar(ls);
+  const hp = new THREE.Vector3(); armR.userData.hand.getWorldPosition(hp);
+  L.group.position.set(hp.x, hp.y - 0.8 * ls, hp.z);
+  L.light.intensity = 2.4; L.light.distance = 3.5; scene.add(L.group);
+  const warm = C.halo(1.6, 'rgba(255,200,120,0.45)', 'rgba(255,150,60,0)'); scene.add(warm);
+  scene.add(new THREE.HemisphereLight(0xc6b2ff, 0x3a2a24, 0.75));
+  const key = new THREE.DirectionalLight(0xffd9a8, 1.5); key.position.set(4, 5, 6); key.castShadow = true;
+  key.shadow.mapSize.set(2048, 2048); scene.add(key);
+  const rim = new THREE.DirectionalLight(0x9f86ff, 0.8); rim.position.set(-3, 3, -4); scene.add(rim);
+  composer.addPass(new RenderPass(scene, camera));
+  composer.addPass(new UnrealBloomPass(new THREE.Vector2(Wd, Ht), 0.4, 0.55, 0.9));
+  // place the glow halo at the lantern's world position after layout
+  scene.updateMatrixWorld(true);
+  const lp = new THREE.Vector3(); L.flame.getWorldPosition(lp); warm.position.copy(lp);
+  // text inside the YouTube safe area (centre 1546x423)
+  const ov = document.getElementById('ov');
+  const sx = (Wd - 1546) / 2, sy = (Ht - 423) / 2;
+  ov.innerHTML = `
+    <div class="title" style="left:${sx + 20}px;top:${sy + 40}px">Lamp <span class="amp">&amp;</span> Clay</div>
+    <div class="tag" style="left:${sx + 26}px;top:${sy + 215}px">Bible stories, told in clay</div>
+    `;
+  if (q.get('guide')) { // debug: draw the safe area
+    ov.insertAdjacentHTML('beforeend', `<div style="position:absolute;left:${sx}px;top:${sy}px;width:1546px;height:423px;outline:4px dashed #0f0"></div>`);
+  }
+}
+composer.addPass(new OutputPass());
+composer.render();
+window.done = true;
+</script>
+</body></html>

@@ -1,0 +1,22 @@
+{
+  "title": "What is Advent?",
+  "lead": 0.5,
+  "gap": 0.55,
+  "tail": 2.2,
+  "lines": [
+    {"id": "hook", "say": "Why do Christians light candles for four weeks before Christmas?", "pause_after": 0.6},
+    {"id": "title", "say": "It's called Advent. The word comes from Latin, and it means... coming, or arrival.",
+     "caption": "It's called Advent. The word comes from Latin, and it means \"coming\" or \"arrival.\"", "pause_after": 0.7},
+    {"id": "isaiah", "say": "Hundreds of years before Jesus was born, the prophet Isaiah wrote: The people that walked in darkness have seen a great light.",
+     "caption": "Hundreds of years before Jesus was born, the prophet Isaiah wrote: \"The people that walked in darkness have seen a great light.\"", "pause_after": 0.7},
+    {"id": "light", "say": "Jesus later said: I am the light of the world.",
+     "caption": "Jesus later said: \"I am the light of the world.\"", "pause_after": 0.7},
+    {"id": "prepare", "say": "So during Advent, Christians prepare to celebrate his birth, and look forward to his promised return."},
+    {"id": "wreath", "say": "Many families light one more candle each Sunday. Many churches name them hope, peace, joy, and love... though traditions differ.",
+     "caption": "Many families light one more candle each Sunday. Many churches name them hope, peace, joy and love, though traditions differ."},
+    {"id": "date", "say": "This year, Advent begins on Sunday, November twenty-ninth. Many Orthodox Christians keep a forty-day Nativity Fast.",
+     "caption": "This year, Advent begins on Sunday, November 29. Many Orthodox Christians keep a 40-day Nativity Fast.", "pause_after": 0.7},
+    {"id": "end", "say": "The light shines in the darkness. Light your first candle with us. Comment Amen, and follow for all of Advent.",
+     "caption": "\"The light shines in the darkness.\" Light your first candle with us. Comment \"Amen\" and follow for all of Advent."}
+  ]
+}

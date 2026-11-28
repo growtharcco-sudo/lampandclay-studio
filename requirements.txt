@@ -1,0 +1,7 @@
+# posting (GitHub Actions)
+requests
+google-api-python-client
+google-auth
+# one-time YouTube key (on the Mac)
+google-auth-oauthlib
+# reel building (on the Mac): see tts.py / music.py (kokoro, soundfile, numpy, scipy in .venv)

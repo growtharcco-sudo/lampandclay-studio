@@ -1,0 +1,19 @@
+# Lamp & Clay Studio
+
+This repo makes and posts claymation Bible Reels for Lamp & Clay (YouTube @LampAndClay, Instagram @thelampandclay).
+For every daily run, follow `ROUTINE.md` step by step. Never post directly: queue it, and GitHub Actions posts at `post_at`.
+
+Hard rules:
+- Accuracy and respect first: `00-sacred-figures-guidelines.md` and `00-format-rules.md` (including Visual QA and
+  the **release gate**: no video is queued without the independent reel-reviewer's GREEN flag, and the poster
+  re-checks the video's SHA-256 against `APPROVED.json` before posting).
+- Scripture quoted word for word from KJV or WEB only, checked against the text the same day. Every fact from a
+  reputable source fetched the same day; every number in `math`, checked in Python.
+- Scripts and fact sheets are approved by the owner before animation (ROUTINE.md, weekly batch).
+- No em dashes or en dashes in captions. Instagram caption ends with a real question, then exactly 5 hashtags
+  including #lampandclay. YouTube description has a Sources list and 3 hashtags including #Shorts
+  (`tools/check_post.py` enforces this).
+- Voices: narrator Kokoro `af_heart`; Lumi `af_bella` at pitch 1.1 (hook and end card only).
+- Instagram AI label and YouTube synthetic-content disclosure stay on.
+- If the owner replies "skip", create `queue/<id>/SKIP`, commit and push.
+- Never put tokens or passwords in files or chat: they live only in GitHub Secrets.

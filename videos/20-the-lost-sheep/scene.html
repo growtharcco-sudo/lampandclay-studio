@@ -1,0 +1,376 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>The Lost Sheep</title>
+<style>
+  html,body{margin:0;background:#000;overflow:hidden;width:1080px;height:1920px}
+  canvas{position:absolute;left:0;top:0}
+  #overlay{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none;font-family:'Arial Rounded MT Bold','Arial Rounded MT',sans-serif}
+  .caption{position:absolute;left:70px;width:840px;top:1180px;text-align:center;font-size:66px;line-height:1.17;color:#fff;
+    -webkit-text-stroke:13px #1c1222;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.45);transform-origin:50% 50%}
+  .caption .q{color:#ffd56a}
+  .pill{position:absolute;top:250px;left:490px;padding:16px 38px;background:rgba(255,248,235,.94);color:#3a2346;border-radius:60px;
+    font-size:48px;white-space:nowrap;border:5px solid #f2b84b;box-shadow:0 10px 30px rgba(0,0,0,.35);display:none}
+  .cta{top:1470px}
+  #fade{position:absolute;inset:0;background:#000;opacity:0}
+  #logo{position:absolute;top:190px;left:490px;transform:translateX(-50%);text-align:center;opacity:0;color:#4a2a5a}
+  #logo .name{font-size:104px;white-space:nowrap;-webkit-text-stroke:14px #fff6e6;paint-order:stroke fill;text-shadow:0 8px 20px rgba(120,60,0,.35)}
+  #logo .sub{font-size:40px;color:#7a4a1c;margin-top:4px;white-space:nowrap}
+  #logo .cross{width:22px;height:84px;background:#c98a2e;margin:0 auto 14px;position:relative;border-radius:6px}
+  #logo .cross:after{content:'';position:absolute;left:-20px;top:20px;width:62px;height:22px;background:#c98a2e;border-radius:6px}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="fade"></div>
+<div id="overlay"><div id="logo"><div class="cross"></div><div class="name">Lamp &amp; Clay</div><div class="sub">A Bible story every day</div></div></div>
+<script type="module">
+import * as C from '/lib/clay3d.js';
+const { THREE, clay, glow, mesh, sphere, rbox, applyShot, ramp, clamp, lerp, smooth, backOut, easeInOut } = C;
+
+let ready; window.sceneReady = new Promise((r) => (ready = r));
+const timings = await (await fetch('timings.json')).json();
+const R = C.createRenderer(document.body);
+document.body.insertBefore(R.renderer.domElement, document.body.firstChild);
+const OV = C.setupOverlay(timings);
+const S = (id) => OV.seg(id); const F = (id, w) => OV.find(id, w).start;
+const TOTAL = timings.duration;
+const mid = (a, b) => (S(a).end + S(b).start) / 2;
+// scene boundaries
+const B = {
+  hook: 0, hills: mid('missing', 'intro'), night: mid('question', 'search'), found: mid('search', 'found'),
+  village: mid('found', 'home'), dawn: mid('home', 'quote'), modern: mid('quote', 'modern'),
+  nobody: mid('modern', 'nobody'), close: mid('nobody', 'close'), end: mid('close', 'end'),
+};
+const cuts = [B.hills, B.night, B.found, B.village, B.dawn, B.modern, B.nobody, B.close, B.end];
+const fadeEl = document.getElementById('fade'), logoEl = document.getElementById('logo');
+const pill = (txt, cls) => { const p = C.pill(txt, cls); p.dataset.base = 'translateX(-50%)'; return p; };
+const V = (x, y, z) => new THREE.Vector3(x, y, z);
+
+const SHEP = { h: 1, skin: '#a06e48', robe: '#8a6a48', trim: '#5a4430', cover: '#ddcfae', band: '#5a3e26', sash: '#6b5034', beard: null, adult: true, seed: 41 };
+function carryPose(fig) { // arms up holding the sheep's legs at the front of his shoulders
+  fig.arms[0].rotation.set(-2.45, 0, -0.45); fig.arms[1].rotation.set(-2.45, 0, 0.45);
+}
+function carryPos(fig, out) { return fig.group.localToWorld(out.set(0, 1.14, -0.26)); }
+
+// ======================= HILLS (dusk / night / dawn) =======================
+const SKY = {
+  dusk: C.gradientTexture([[0, '#3d4f8f'], [0.55, '#b9849a'], [1, '#f2b278']]),
+  night: C.gradientTexture([[0, '#050918'], [0.6, '#111a3f'], [1, '#232a55']]),
+  dawn: C.gradientTexture([[0, '#7ea4d8'], [0.55, '#f4c6a0'], [1, '#ffe1b0']]),
+};
+function buildHills() {
+  const scene = new THREE.Scene();
+  scene.add(mesh(new THREE.PlaneGeometry(120, 120), clay('#7c7a52', { bump: 2 }), { rot: [-Math.PI / 2, 0, 0] }));
+  scene.add(C.hills([[-9, -16, 10, 2.8, 7, '#6f7048'], [8, -20, 12, 3.6, 8, '#64683f'], [0, -30, 18, 5.5, 8, '#5d6240'], [14, -8, 6, 1.6, 5, '#77744c'], [-15, -6, 6, 1.4, 5, '#77744c']]));
+  const r = C.rng(17);
+  for (let i = 0; i < 30; i++) scene.add(mesh(sphere(1, 14), clay('#8a8576', { bump: 2 }), { pos: [(r() - 0.5) * 22, 0.05, -2 - r() * 14], scale: [0.2 + r() * 0.35, 0.12 + r() * 0.18, 0.2 + r() * 0.3] }));
+  for (let i = 0; i < 24; i++) scene.add(mesh(sphere(1, 12), clay(i % 2 ? '#6d7a4a' : '#7e8a55'), { pos: [(r() - 0.5) * 22, 0.08, -1 - r() * 14], scale: [0.18, 0.14, 0.18] })); // shrubs
+  // rocky ledge where the lost sheep is
+  const ledge = new THREE.Group(); ledge.position.set(-4.6, 0, -9.2); // kept clear of the hills
+  ledge.add(mesh(rbox(2.4, 0.9, 1.6, 0.3), clay('#8f8a7c', { bump: 2.5 }), { pos: [0, 0.45, 0], rot: [0, 0.3, 0] }));
+  ledge.add(mesh(rbox(1.4, 1.5, 1.2, 0.3), clay('#857f70', { bump: 2.5 }), { pos: [-1.2, 0.75, -0.6], rot: [0, -0.2, 0] }));
+  ledge.add(mesh(rbox(1.0, 0.6, 0.9, 0.25), clay('#958f80', { bump: 2.5 }), { pos: [1.3, 0.3, 0.4] }));
+  scene.add(ledge);
+  // the flock (99) resting
+  const flock = [];
+  for (let i = 0; i < 38; i++) { const s = C.buildSheep(100 + i); s.position.set(-3.5 + r() * 7, 0, -1.5 - r() * 5); s.rotation.y = r() * 6.28; s.scale.setScalar(0.85 + r() * 0.3); s.userData.ph = r() * 6; scene.add(s); flock.push(s); }
+  // counting sheep that walk past the staff
+  const walkers = []; for (let i = 0; i < 5; i++) { const s = C.buildSheep(300 + i); s.rotation.y = 0; scene.add(s); walkers.push(s); }
+  const lost = C.buildSheep(7); lost.scale.setScalar(0.95); scene.add(lost);
+  const shep = C.buildFigure(SHEP); scene.add(shep.group);
+  const staff = C.buildStaff(); scene.add(staff);
+  const lamp = C.buildOilLamp(0); lamp.position.set(0.04, -0.06, 0.04); shep.arms[1].userData.hand.add(lamp);
+  const groundLamp = C.buildOilLamp(0); scene.add(groundLamp);
+  const st = C.stars(800, 70, 15, 0.08); scene.add(st);
+  const sun = mesh(sphere(2.2, 32), glow(4, 3, 1.6), { pos: [4, 3.5, -55], shadow: false }); scene.add(sun);
+  const sunH = C.halo(30, 'rgba(255,220,160,0.8)', 'rgba(255,180,110,0)'); sunH.position.copy(sun.position); scene.add(sunH);
+  const spot = new THREE.SpotLight(0xffd9a0, 0, 12, 0.18, 0.5, 1); scene.add(spot, spot.target);
+  const hemi = new THREE.HemisphereLight(0xffffff, 0x4a4030, 0.6); scene.add(hemi);
+  const key = new THREE.DirectionalLight(0xffc890, 2); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, { left: -10, right: 10, top: 10, bottom: -10, far: 60 }); scene.add(key, key.target);
+  return { scene, cam: C.camera(), flock, walkers, lost, shep, staff, lamp, groundLamp, st, sun, sunH, spot, hemi, key, ledge };
+}
+const H = buildHills();
+function hillsMode(mode) {
+  H.scene.background = SKY[mode];
+  H.st.visible = mode === 'night'; H.sun.visible = H.sunH.visible = mode === 'dawn';
+  if (mode === 'dusk') { H.hemi.color.set(0xffe6d0); H.hemi.intensity = 0.9; H.key.color.set(0xffb878); H.key.intensity = 2.4; H.key.position.set(-8, 5, -6); }
+  if (mode === 'night') { H.hemi.color.set(0x6a7ac0); H.hemi.intensity = 0.55; H.key.color.set(0x9fb2ff); H.key.intensity = 0.5; H.key.position.set(-4, 8, 4); }
+  if (mode === 'dawn') { H.hemi.color.set(0xfff0dc); H.hemi.intensity = 1.0; H.key.color.set(0xffd2a0); H.key.intensity = 2.6; H.key.position.set(4, 4, -12); }
+  H.key.target.position.set(0, 0, -4);
+}
+function placeStaff(fig, staff, armIdx = 0) {
+  const hp = new THREE.Vector3(); fig.arms[armIdx].userData.hand.getWorldPosition(hp);
+  staff.position.set(hp.x, 0, hp.z); staff.rotation.y = fig.group.rotation.y;
+}
+function animFlock(t) { H.flock.forEach((s, i) => (s.children[0].position.y = 0.01 * Math.sin(t * 1.5 + s.userData.ph))); }
+const lostLedge = new THREE.Vector3(-4.8, 0.9, -8.8), lostFound = new THREE.Vector3(-3.2, 0, -7.2), pEnd = new THREE.Vector3(-2.6, 0, -6.4);
+const tmp = new THREE.Vector3();
+const L = (fig, x, y, z) => fig.group.localToWorld(new THREE.Vector3(x, y, z)).toArray(); // point in the figure's own frame (front = +z)
+
+function updateHills(t, mode) {
+  animFlock(t);
+  const { shep, staff, lamp, groundLamp, lost, walkers, spot } = H;
+  shep.setBlink(C.blink(t, 4, 3.9));
+  shep.group.rotation.set(0, 0, 0); shep.group.position.set(0, 0, 0);
+  shep.arms[0].rotation.set(-0.5, 0, -0.12); shep.arms[1].rotation.set(-0.15, 0, 0.15);
+  shep.head.rotation.set(0, 0, 0);
+  staff.visible = true; lamp.visible = false; lamp.userData.light.intensity = 0; groundLamp.visible = false; groundLamp.userData.light.intensity = 0;
+  walkers.forEach((w) => (w.visible = false)); spot.intensity = 0;
+  lost.visible = true; lost.position.copy(lostLedge); lost.rotation.set(0, 0.8, 0);
+  let dof = null, exposure = 1.0, bloom = 0.35;
+
+  if (mode === 'hook') {
+    hillsMode('dusk');
+    shep.group.position.set(0.9, 0, 0.35); shep.group.rotation.y = -0.5;
+    walkers.forEach((w, i) => { w.visible = true; const x = -1.4 + (t * 1.05 - i * 0.95); w.position.set(x + 1.9, 0, 1.35 + (i % 2) * 0.08); w.rotation.y = 0; w.children[0].position.y = 0.02 * Math.abs(Math.sin(t * 9 + i)); });
+    shep.arms[0].rotation.set(-1.1, 0, -0.3);
+    const tFace = F('missing', 'One') - 0.5;
+    shep.head.rotation.set(0.25 * (1 - ramp(t, tFace, tFace + 0.4)), 0, 0);
+    applyShot(H.cam, [
+      { t0: 0, t1: tFace, pos: [[0.4, 0.9, 4.6], [0.5, 0.9, 4.4]], look: [[0.55, 0.75, 1.0], [0.6, 0.77, 1.0]], fov: 40 },
+      { t0: tFace, t1: B.hills, pos: [L(shep, 0.18, 1.55, 1.7), L(shep, 0.15, 1.55, 1.55)], look: [L(shep, 0, 1.46, 0), L(shep, 0, 1.47, 0)], fov: 32 },
+    ], t);
+    const hp = new THREE.Vector3(); shep.head.getWorldPosition(hp);
+    dof = { target: t < tFace ? V(0, 0.4, 1.4) : hp, aperture: 0.0025 };
+    placeStaff(shep, staff); exposure = 1.1;
+  } else if (mode === 'hills') {
+    hillsMode('dusk');
+    shep.group.position.set(2.6, 0, -3.2); shep.group.rotation.y = -0.6;
+    const tLedge = F('question', 'Jesus asked') - 0.3;
+    applyShot(H.cam, [
+      { t0: B.hills, t1: F('question', 'One out'), pos: [[3.5, 4.5, 9], [2.8, 4.0, 8]], look: [[0, 0.5, -3], [0, 0.5, -3.2]], fov: 42 },
+      { t0: F('question', 'One out'), t1: tLedge, pos: [[1.2, 0.5, 1.6], [0.9, 0.5, 1.4]], look: [[0, 0.3, -2.5], [-0.3, 0.35, -2.8]], fov: 36 },
+      { t0: tLedge, t1: B.night, pos: [[-2.1, 2.3, -3.1], [-2.3, 2.2, -3.5]], look: [[-4.8, 1.0, -8.8], [-4.8, 1.05, -8.8]], fov: 26 },
+    ], t);
+    placeStaff(shep, staff);
+    if (t > F('question', 'One out') && t < tLedge) dof = { target: V(0, 0.3, -2.6), aperture: 0.0035 };
+    if (t >= tLedge) dof = { target: lostLedge, aperture: 0.0012 };
+  } else if (mode === 'night') {
+    hillsMode('night');
+    lamp.visible = true; const lit = ramp(t, B.night + 0.3, B.night + 1.0);
+    lamp.userData.flame.scale.setScalar(Math.max(0.01, lit)); C.flicker(lamp.userData.flame, t, 3); lamp.userData.light.intensity = 3.2 * lit;
+    const u = clamp((t - (B.night + 1.6)) / (B.found - B.night - 1.6));
+    const p0 = V(0.6, 0, -1.6), p1 = pEnd;
+    shep.group.position.lerpVectors(p0, p1, u); shep.group.rotation.y = Math.atan2(p1.x - p0.x, p1.z - p0.z);
+    shep.group.position.y = 0.02 * Math.abs(Math.sin(t * 6)) * (u > 0 && u < 1 ? 1 : 0);
+    shep.arms[1].rotation.set(-0.75, 0, 0.15);
+    const t1 = B.night + 2.1, t2 = F('search', 'until') - 0.4;
+    const hp = new THREE.Vector3(); shep.head.getWorldPosition(hp);
+    const lp = new THREE.Vector3(); lamp.getWorldPosition(lp);
+    applyShot(H.cam, [
+      { t0: B.night, t1: t1, pos: [L(shep, 1.0, 1.5, 1.9), L(shep, 0.9, 1.48, 1.75)], look: [[lp.x, lp.y + 0.25, lp.z], [lp.x, lp.y + 0.3, lp.z]], fov: 36 },
+      { t0: t1, t1: t2, pos: [L(shep, 1.6, 1.3, 2.8), L(shep, 1.5, 1.3, 2.6)], look: [L(shep, 0, 1.1, 0), L(shep, 0, 1.1, 0)], fov: 38 },
+      { t0: t2, t1: B.found, pos: [[3, 6, 6], [2.6, 6.2, 5]], look: [[-1.6, 0.5, -4.6], [-2.4, 0.5, -6.0]], fov: 40 },
+    ], t);
+    placeStaff(shep, staff, 0);
+    exposure = 1.25; bloom = 0.45;
+    dof = { target: t < t1 ? lp : hp, aperture: t < t2 ? 0.0025 : 0.0008 };
+  } else if (mode === 'found') {
+    hillsMode('night');
+    shep.group.position.copy(pEnd); shep.group.rotation.y = Math.atan2(lostFound.x - pEnd.x, lostFound.z - pEnd.z) + 0.3;
+    groundLamp.visible = true; groundLamp.position.set(-2.7, 0.02, -7.05); groundLamp.userData.light.intensity = 3.4;
+    H.spot.intensity = 9; H.spot.angle = 0.5; H.spot.color.set(0xffc080); H.spot.position.copy(L(shep, 1.2, 2.6, 1.6).reduce ? new THREE.Vector3(...L(shep, 1.2, 2.6, 1.6)) : new THREE.Vector3()); H.spot.target.position.set(pEnd.x, 1.3, pEnd.z); // warm lamp fill on his face C.flicker(groundLamp.userData.flame, t, 5);
+    staff.visible = false;
+    const tLift = F('found', 'he lays') - 0.2, kneel = ramp(t, B.found, B.found + 0.5) * (1 - ramp(t, tLift + 0.9, tLift + 1.4));
+    shep.group.position.y = -0.22 * kneel; shep.group.rotation.x = 0.12 * kneel;
+    const lift = easeInOut((t - tLift) / 1.0);
+    carryPos(shep, tmp);
+    lost.position.lerpVectors(lostFound, tmp, lift);
+    lost.rotation.set(0, lerp(-0.6, shep.group.rotation.y + Math.PI / 2, lift), 0);
+    if (lift > 0.02) { carryPose(shep); shep.arms[1].rotation.set(-0.35, 0, 0.2); } else // near arm stays low so it never crosses his face { shep.arms[0].rotation.set(-0.9, 0, -0.2); shep.arms[1].rotation.set(-0.9, 0, 0.2); }
+    shep.head.rotation.set(0.25 * (1 - lift), 0, 0);
+    const hp = new THREE.Vector3(); shep.head.getWorldPosition(hp);
+    applyShot(H.cam, [
+      { t0: B.found, t1: tLift + 0.4, pos: [L(shep, 1.9, 1.2, 1.6), L(shep, 1.8, 1.15, 1.45)], look: [[lostFound.x, 0.45, lostFound.z], [lostFound.x, 0.55, lostFound.z]], fov: 40 },
+      { t0: tLift + 0.4, t1: B.village, pos: [L(shep, 1.9, 1.5, 0.9), L(shep, 1.8, 1.5, 0.8)], look: [L(shep, 0, 1.38, -0.1), L(shep, 0, 1.4, -0.1)], fov: 38 },
+    ], t);
+    exposure = 1.3; bloom = 0.45; dof = { target: t < tLift + 0.4 ? lostFound : hp, aperture: 0.0025 };
+  } else if (mode === 'dawn') {
+    hillsMode('dawn');
+    lost.position.set(0.9, 0, -2.2); lost.rotation.y = -0.4;
+    shep.group.position.set(-1.6, 0, -3.6); shep.group.rotation.y = 0.5; placeStaff(shep, staff);
+    const tw = B.dawn + (B.modern - B.dawn) / 2;
+    applyShot(H.cam, [
+      { t0: B.dawn, t1: tw, pos: [[2.4, 0.55, 2.0], [1.9, 0.6, 1.6]], look: [[0, 0.5, -2.5], [-0.2, 0.55, -2.6]], fov: 38 },
+      { t0: tw, t1: B.modern, pos: [[0.5, 2.2, 6.5], [0.2, 4.2, 9.5]], look: [[0, 0.6, -3], [0, 1.6, -20]], fov: 42 },
+    ], t);
+    if (t < tw) dof = { target: V(0.9, 0.3, -2.2), aperture: 0.003 };
+    exposure = 1.0; bloom = 0.45;
+  } else if (mode === 'nobody') {
+    hillsMode('dawn');
+    lost.position.set(0.2, 0, -3.2); lost.rotation.y = 0.3;
+    shep.group.position.set(-3, 0, -0.6); placeStaff(shep, staff);
+    spot.intensity = 30 * ramp(t, B.nobody + 0.3, B.nobody + 1.2); spot.position.set(0.2, 7, -3.2); spot.target.position.copy(lost.position);
+    applyShot(H.cam, [{ t0: B.nobody, t1: B.close, pos: [[0.2, 9.5, -1.0], [0.2, 7.8, -1.6]], look: [[0.1, 0, -3.4], [0.2, 0, -3.25]], fov: 40 }], t);
+    exposure = 0.85; bloom = 0.4;
+  } else if (mode === 'close') {
+    hillsMode('dawn');
+    H.key.intensity = 0.6; H.hemi.intensity = 0.35;
+    const u = clamp((t - B.close) / (B.end - B.close));
+    shep.group.position.set(lerp(-1.2, -0.4, u), 3.25, -24); shep.group.rotation.y = Math.PI / 2;
+    carryPose(shep); carryPos(shep, tmp); lost.position.copy(tmp); lost.rotation.set(0, shep.group.rotation.y + Math.PI / 2, 0);
+    staff.visible = false;
+    applyShot(H.cam, [{ t0: B.close, t1: B.end, pos: [[-0.8, 2.6, -15.5], [-0.75, 2.65, -16.2]], look: [[-0.8, 4.0, -24], [-0.75, 4.0, -24]], fov: 30 }], t);
+    H.sun.position.set(1.2, 4.6, -45); H.sunH.position.copy(H.sun.position); H.sunH.scale.setScalar(22);
+    exposure = 0.95; bloom = 0.55;
+  }
+  return { exposure, bloom, dof };
+}
+
+// ======================= VILLAGE (home, rejoicing) =======================
+function buildVillage() {
+  const scene = new THREE.Scene(); scene.background = SKY.dawn;
+  scene.add(mesh(new THREE.PlaneGeometry(80, 80), clay('#b9a27c', { bump: 2 }), { rot: [-Math.PI / 2, 0, 0] }));
+  const r = C.rng(23); const cols = ['#e2d0b0', '#d9c3a0', '#cdb38c', '#e8d8bc'];
+  const spots = [[-2.6, -2.2], [-0.6, -3.2], [1.6, -2.4], [3.4, -3.6], [-3.8, -4.6], [0.8, -5.6]];
+  spots.forEach(([x, z], i) => { const hs = C.buildHouse(1.3 + r() * 0.5, 0.95 + r() * 0.3, 1.0, cols[i % 4], 500 + i, false); hs.position.set(x, 0, z); hs.rotation.y = (r() - 0.5) * 0.3; scene.add(hs); });
+  scene.add(C.hills([[-10, -18, 12, 3, 6, '#9a926c'], [10, -20, 12, 3.6, 7, '#8e8a62']]));
+  const shep = C.buildFigure(SHEP); scene.add(shep.group);
+  const carried = C.buildSheep(7); carried.scale.setScalar(0.95); scene.add(carried);
+  const nb = [
+    C.buildFigure({ h: 0.95, skin: '#9c6a45', robe: '#a0603e', trim: '#6e3f28', cover: '#efe6d4', band: null, sash: '#e0c58e', beard: null, seed: 51 }),
+    C.buildFigure({ h: 1, skin: '#8d5f3e', robe: '#5f6f8a', trim: '#3f4a5e', cover: '#d8c9a8', band: '#4a3220', sash: '#8c6239', beard: null, adult: true, seed: 52 }),
+    C.buildFigure({ h: 0.95, skin: '#a87650', robe: '#6f7f5a', trim: '#4a5a3a', cover: '#f3eee2', band: null, sash: '#d8c08a', beard: null, seed: 53 }),
+  ];
+  [[-1.9, -1.0, 0.6], [0.2, -1.9, 0.1], [2.0, -1.2, -0.5]].forEach(([x, z, ry], i) => { nb[i].group.position.set(x, 0, z); nb[i].group.rotation.y = ry; scene.add(nb[i].group); });
+  scene.add(new THREE.HemisphereLight(0xfff0dc, 0x8a6a48, 1.0));
+  const key = new THREE.DirectionalLight(0xffd2a0, 2.4); key.position.set(5, 5, 6); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, { left: -6, right: 6, top: 6, bottom: -4 }); scene.add(key);
+  return { scene, cam: C.camera(), shep, carried, nb };
+}
+const VL = buildVillage();
+const homePill = pill('Luke 15:6 (KJV)');
+function updateVillage(t) {
+  const { shep, carried, nb } = VL;
+  const u = clamp((t - B.village) / 2.6);
+  shep.group.position.set(lerp(0.2, 0.0, u), 0.02 * Math.abs(Math.sin(t * 6)) * (u < 1 ? 1 : 0), lerp(3.2, 1.0, u)); shep.group.rotation.y = Math.PI;
+  shep.group.rotation.y = Math.PI + 0.0; // walking toward the village (away from camera at first)
+  carryPose(shep); carryPos(shep, tmp); carried.position.copy(tmp); carried.rotation.set(0, Math.PI / 2 + Math.PI, 0);
+  shep.setBlink(C.blink(t, 4, 3.9));
+  const tCall = F('home', 'Rejoice') - 0.6;
+  if (t > tCall) { shep.group.rotation.y = lerp(Math.PI, 0.25, ramp(t, tCall, tCall + 0.6)); carryPos(shep, tmp); carried.position.copy(tmp); carried.rotation.y = shep.group.rotation.y + Math.PI / 2; }
+  nb.forEach((f, i) => {
+    f.setBlink(C.blink(t, 60 + i, 3.6));
+    const joy = ramp(t, tCall + 0.2 + i * 0.15, tCall + 0.7 + i * 0.15);
+    f.arms[0].rotation.set(-0.3 - 1.8 * joy, 0, -0.15 - 0.3 * joy + 0.06 * Math.sin(t * 7 + i) * joy);
+    f.arms[1].rotation.set(-0.3 - 1.8 * joy, 0, 0.15 + 0.3 * joy - 0.06 * Math.sin(t * 7 + i) * joy);
+    f.group.position.y = 0.04 * Math.abs(Math.sin(t * 5 + i)) * joy;
+  });
+  applyShot(VL.cam, [
+    { t0: B.village, t1: tCall, pos: [[3.8, 2.8, 7.6], [3.4, 2.7, 7.0]], look: [[0.4, 1.0, 0.4], [0.3, 1.0, 0.2]], fov: 42 },
+    { t0: tCall, t1: B.dawn, pos: [[1.4, 2.1, 5.6], [1.2, 2.05, 5.2]], look: [[0, 1.15, -0.6], [0, 1.15, -0.7]], fov: 42 },
+  ], t);
+  return { exposure: 1.0, bloom: 0.3, dof: t > tCall ? { target: V(0, 1.4, 0.4), aperture: 0.0015 } : null };
+}
+
+// ======================= MODERN (three moments) =======================
+function buildModern() {
+  const scene = new THREE.Scene(); scene.background = new THREE.Color('#d9c3a5');
+  scene.add(mesh(new THREE.PlaneGeometry(60, 30), clay('#b48a62'), { rot: [-Math.PI / 2, 0, 0] }));
+  scene.add(mesh(new THREE.PlaneGeometry(60, 8), clay('#e6d2b4'), { pos: [0, 4, -3] }));
+  // (a) dinner table with one empty place
+  const dn = new THREE.Group(); scene.add(dn);
+  dn.add(mesh(rbox(1.8, 0.08, 1.1, 0.04), clay('#8a5a3a'), { pos: [0, 0.74, 0] }));
+  for (const [x, z] of [[-0.8, -0.45], [0.8, -0.45], [-0.8, 0.45], [0.8, 0.45]]) dn.add(mesh(rbox(0.08, 0.72, 0.08, 0.03), clay('#6e4529'), { pos: [x, 0.36, z] }));
+  const places = [[-0.45, -0.3, 0], [0.45, -0.3, 0], [-0.45, 0.3, Math.PI], [0.45, 0.3, Math.PI]];
+  places.forEach(([x, z, ry], i) => {
+    const ch = C.buildChair(); ch.position.set(x, 0, z * 2.1); ch.rotation.y = ry; dn.add(ch);
+    dn.add(mesh(new THREE.CylinderGeometry(0.16, 0.14, 0.02, 32), clay('#f4efe6'), { pos: [x, 0.79, z] }));
+    if (i !== 3) dn.add(mesh(sphere(1, 16), clay(['#c96a3a', '#e0b050', '#7aa058'][i]), { pos: [x, 0.81, z], scale: [0.08, 0.03, 0.07] }));
+    dn.add(mesh(new THREE.CylinderGeometry(0.04, 0.035, 0.11, 16), clay('#d8e6ec'), { pos: [x + 0.2, 0.84, z] }));
+  });
+  // (b) phone on a table
+  const ph = new THREE.Group(); ph.position.set(10, 0, 0); scene.add(ph);
+  ph.add(mesh(rbox(1.4, 0.08, 1.0, 0.04), clay('#9a6a46'), { pos: [0, 0.74, 0] }));
+  const phone = C.buildPhone([['Cousin', 52, 330, '#2e2e2e'], ['last call: 2 years ago', 30, 385, '#8a857d']]); phone.position.set(0, 0.79, 0.05); phone.rotation.y = 0.2; ph.add(phone);
+  ph.add(mesh(new THREE.CylinderGeometry(0.07, 0.06, 0.14, 20), clay('#c8553d'), { pos: [0.4, 0.85, -0.2] }));
+  // (c) kid eating lunch alone at a long table
+  const lu = new THREE.Group(); lu.position.set(20, 0, 0); scene.add(lu);
+  lu.add(mesh(rbox(3.6, 0.08, 0.8, 0.04), clay('#c9b38a'), { pos: [0, 0.66, 0] }));
+  for (const x of [-1.6, 1.6]) lu.add(mesh(rbox(0.1, 0.64, 0.6, 0.03), clay('#7a6a52'), { pos: [x, 0.32, 0] }));
+  for (const z of [-0.65, 0.65]) lu.add(mesh(rbox(3.4, 0.06, 0.3, 0.03), clay('#8a7a62'), { pos: [0, 0.42, z] }));
+  const kid = C.buildLumi({ skin: '#c58c5c', hair: '#4a2e1c', sweater: '#6a5aa8', jeans: '#3a3a48', noScarf: true });
+  kid.group.position.set(1.2, 0.36, -0.68); kid.setSit(1); lu.add(kid.group);
+  lu.add(mesh(rbox(0.42, 0.03, 0.3, 0.02), clay('#e0d9cc'), { pos: [1.2, 0.71, -0.22] }));
+  lu.add(mesh(sphere(1, 14), clay('#d9a548'), { pos: [1.12, 0.74, -0.22], scale: [0.07, 0.03, 0.05] }));
+  scene.add(new THREE.HemisphereLight(0xfff0e0, 0x8a6a48, 1.0));
+  const key = new THREE.DirectionalLight(0xffe6c8, 2.0); key.position.set(4, 6, 5); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, { left: -25, right: 25, top: 8, bottom: -8, far: 40 }); key.target.position.set(10, 0, 0); scene.add(key, key.target);
+  return { scene, cam: C.camera(), kid };
+}
+const MD = buildModern();
+function updateModern(t) {
+  const t2 = F('modern', 'The cousin') - 0.15, t3 = F('modern', 'The kid') - 0.15;
+  MD.kid.setBlink(C.blink(t, 9, 3.5)); MD.kid.setMouth(0); MD.kid.head.rotation.set(0.35, 0, 0);
+  MD.kid.arms[0].rotation.set(-0.85, 0, -0.2); MD.kid.arms[1].rotation.set(-0.85, 0, 0.2);
+  applyShot(MD.cam, [
+    { t0: B.modern, t1: t2, pos: [[1.6, 1.5, 2.6], [1.4, 1.45, 2.4]], look: [[0.45, 0.6, 0.62], [0.45, 0.62, 0.62]], fov: 40 },
+    { t0: t2, t1: t3, pos: [[10.2, 1.75, 0.9], [10.15, 1.6, 0.75]], look: [[10, 0.8, 0.05], [10, 0.8, 0.05]], fov: 38 },
+    { t0: t3, t1: B.nobody, pos: [[18.2, 1.3, 2.0], [18.4, 1.25, 1.8]], look: [[20.9, 0.9, -0.5], [21.0, 0.9, -0.5]], fov: 40 },
+  ], t);
+  const tgt = t < t2 ? V(0.45, 0.6, 0.63) : t < t3 ? V(10, 0.8, 0.05) : V(21.2, 0.95, -0.68);
+  return { exposure: 1.0, bloom: 0.25, dof: { target: tgt, aperture: 0.004 } };
+}
+
+// ======================= END CARD (Lumi carries the lantern) =======================
+function buildEnd() {
+  const scene = new THREE.Scene(); scene.background = C.gradientTexture([[0, '#fff3dc'], [0.6, '#f6d79e'], [1, '#e9a860']]);
+  scene.add(mesh(new THREE.CylinderGeometry(2.2, 2.2, 0.1, 64), clay('#d9a86a'), { pos: [0, -0.05, 0] }));
+  const lumi = C.buildLumi(); scene.add(lumi.group);
+  const lan = C.buildLantern(); lan.group.scale.setScalar(0.42); lan.group.position.set(0.02, -0.48, 0.06); lumi.arms[1].userData.hand.add(lan.group);
+  scene.add(new THREE.HemisphereLight(0xfff0dd, 0x7a5030, 0.9));
+  const key = new THREE.DirectionalLight(0xffe6c8, 2.2); key.position.set(2, 4, 4); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, { left: -2.5, right: 2.5, top: 3, bottom: -1 }); scene.add(key);
+  return { scene, cam: C.camera(), lumi, lan };
+}
+const EN = buildEnd();
+const ctaPill = pill('Who is your “one”? 💬', 'cta');
+function updateEnd(t) {
+  const { lumi, lan } = EN;
+  lumi.setMouth(0); lumi.setBlink(C.blink(t, 2, 3.4));
+  lumi.arms[1].rotation.set(-0.65, 0, 0.25); lumi.arms[0].rotation.set(0, 0, -0.12);
+  lumi.head.rotation.set(0.04 * Math.sin(t * 1.1), -0.12 + 0.06 * Math.sin(t * 0.7), 0);
+  const glowUp = ramp(t, F('end', 'follow') - 0.2, F('end', 'follow') + 0.5); // signature: lantern brightens as the question is answered
+  lan.light.intensity = 2.0 + 3.0 * glowUp; C.flicker(lan.flame, t, 8); lan.flame.scale.setScalar(1 + 0.3 * glowUp);
+  applyShot(EN.cam, [{ t0: B.end, t1: TOTAL, pos: [[0.05, 1.0, 3.9], [0.05, 0.98, 3.5]], look: [[0.05, 0.9, 0], [0.05, 0.9, 0]], fov: 38 }], t);
+  return { exposure: 1.0, bloom: 0.3 + 0.15 * glowUp };
+}
+
+// ======================= MASTER =======================
+const pills = [
+  [pill('Luke 15:4'), () => S('search').start, () => B.found - 0.15],
+  [pill('Luke 15:5'), () => S('found').start, () => B.village - 0.15],
+  [homePill, () => F('home', 'Rejoice') - 0.1, () => B.dawn - 0.15],
+  [pill('Luke 15:7 (KJV)'), () => S('quote').start, () => B.modern - 0.15],
+];
+window.renderAt = (t) => {
+  let opts, sc, cam;
+  if (t < B.hills) { opts = updateHills(t, 'hook'); sc = H.scene; cam = H.cam; }
+  else if (t < B.night) { opts = updateHills(t, 'hills'); sc = H.scene; cam = H.cam; }
+  else if (t < B.found) { opts = updateHills(t, 'night'); sc = H.scene; cam = H.cam; }
+  else if (t < B.village) { opts = updateHills(t, 'found'); sc = H.scene; cam = H.cam; }
+  else if (t < B.dawn) { opts = updateVillage(t); sc = VL.scene; cam = VL.cam; }
+  else if (t < B.modern) { opts = updateHills(t, 'dawn'); sc = H.scene; cam = H.cam; }
+  else if (t < B.nobody) { opts = updateModern(t); sc = MD.scene; cam = MD.cam; }
+  else if (t < B.close) { opts = updateHills(t, 'nobody'); sc = H.scene; cam = H.cam; }
+  else if (t < B.end) { opts = updateHills(t, 'close'); sc = H.scene; cam = H.cam; }
+  else { opts = updateEnd(t); sc = EN.scene; cam = EN.cam; }
+  R.render(sc, cam, opts);
+  let fade = 0;
+  for (const c of cuts) fade = Math.max(fade, 1 - Math.abs(t - c) / 0.16);
+  fadeEl.style.opacity = String(clamp(fade));
+  logoEl.style.opacity = String(ramp(t, B.end + 0.2, B.end + 0.8));
+  logoEl.style.transform = `translateX(-50%) scale(${0.9 + 0.1 * backOut(clamp((t - B.end - 0.2) / 0.5))})`;
+  OV.update(t);
+  for (const [el, a, b] of pills) C.show(el, t, a(), b());
+  C.show(ctaPill, t, S('end').start, TOTAL);
+};
+if (location.search.includes('thumb')) {
+  document.getElementById('overlay').style.display = 'none';
+  const th = document.createElement('div');
+  th.innerHTML = '<div style="font-size:150px;color:#fff">ONE IS</div><div style="font-size:150px;color:#f2b84b">MISSING</div>';
+  th.style.cssText = "position:absolute;top:1300px;left:490px;transform:translateX(-50%);text-align:center;line-height:1.02;white-space:nowrap;font-family:'Arial Rounded MT Bold';-webkit-text-stroke:22px #2e1c3d;paint-order:stroke fill;text-shadow:0 10px 24px rgba(0,0,0,.5)";
+  document.body.appendChild(th);
+}
+window.renderAt(0);
+ready();
+</script></body></html>

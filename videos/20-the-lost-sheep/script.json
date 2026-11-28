@@ -1,0 +1,22 @@
+{
+  "title": "The Lost Sheep",
+  "lead": 0.3,
+  "gap": 0.5,
+  "tail": 2.0,
+  "lines": [
+    {"id": "count", "say": "Ninety-seven... ninety-eight... ninety-nine.", "caption": "Ninety-seven… ninety-eight… ninety-nine.", "pause_after": 0.6},
+    {"id": "missing", "say": "One is missing.", "pause_after": 0.7},
+    {"id": "intro", "say": "Jesus told a story about a shepherd with a hundred sheep, who loses just one."},
+    {"id": "question", "say": "One out of a hundred. Is it worth the search? Jesus asked: which of you would not go after it?", "pause_after": 0.6},
+    {"id": "search", "say": "So the shepherd leaves the ninety-nine in the wilderness, and goes after the one that is lost, until he finds it.", "pause_after": 0.6},
+    {"id": "found", "say": "And when he finds it, he lays it on his shoulders, rejoicing.", "pause_after": 0.6},
+    {"id": "home", "say": "Back home he calls his friends and neighbours: Rejoice with me; for I have found my sheep which was lost.",
+     "caption": "Back home he calls his friends and neighbours: \"Rejoice with me; for I have found my sheep which was lost.\"", "pause_after": 0.6},
+    {"id": "quote", "say": "Then Jesus said: joy shall be in heaven over one sinner that repenteth, more than over ninety and nine just persons, which need no repentance.",
+     "caption": "Then Jesus said: \"joy shall be in heaven over one sinner that repenteth, more than over ninety and nine just persons, which need no repentance.\"", "pause_after": 0.7},
+    {"id": "modern", "say": "The friend who stopped coming around. The cousin nobody calls anymore. The kid eating lunch alone.", "pause_after": 0.6},
+    {"id": "nobody", "say": "To God, no one is just one out of a hundred.", "pause_after": 0.6},
+    {"id": "close", "say": "Go after the one.", "pause_after": 0.8},
+    {"id": "end", "say": "Who is your one? Tell us below, and follow Lamp and Clay.", "caption": "Who is your \"one\"? Tell us below, and follow Lamp & Clay."}
+  ]
+}

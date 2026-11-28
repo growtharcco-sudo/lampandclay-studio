@@ -1,0 +1,21 @@
+# Big local-only files: videos live only on the `media` branch, never in main's history
+*.mp4
+*.wav
+.venv/
+node_modules/
+voice_samples/
+__pycache__/
+.changed
+.DS_Store
+# render scratch
+videos/*/stills*/
+videos/*/qa*/
+videos/*/thumb/
+videos/*/*.png
+videos/*/thumbnail.jpg
+# reviewer evidence stays local (frames, crops, local paths); only APPROVED.json goes in git
+reviews/*/*/
+reviews/*/_crops/
+reviews/*/REVIEW*.md
+# brand working files
+brand/youtube-banner-2560x1440.png

@@ -1,0 +1,464 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>What is Advent</title>
+<style>
+  html,body{margin:0;background:#000;overflow:hidden;width:1080px;height:1920px}
+  canvas{position:absolute;left:0;top:0}
+  #overlay{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none;
+    font-family:'Arial Rounded MT Bold','Arial Rounded MT',sans-serif}
+  .caption{position:absolute;left:70px;width:840px;top:1165px;text-align:center;font-size:66px;line-height:1.17;color:#fff;
+    -webkit-text-stroke:13px #1c1222;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.45);transform-origin:50% 50%}
+  .caption .q{color:#ffd56a}
+  .pill{position:absolute;top:250px;left:490px;padding:16px 38px;background:rgba(255,248,235,.94);color:#3a2346;border-radius:60px;
+    font-size:48px;white-space:nowrap;border:5px solid #f2b84b;box-shadow:0 10px 30px rgba(0,0,0,.35);display:none}
+  .label{font-size:40px;padding:10px 26px;top:0;left:0;border-width:4px}
+  .cta{top:1470px}
+  #fade{position:absolute;inset:0;background:#000;opacity:0}
+  #flash{position:absolute;inset:0;opacity:0;background:radial-gradient(circle at 50% 45%,#fffaf0 0%,#ffe6b0 45%,#f5b860 100%)}
+  #logo{position:absolute;top:190px;left:490px;transform:translateX(-50%);text-align:center;opacity:0;color:#4a2a5a}
+  #logo .name{font-size:104px;white-space:nowrap;-webkit-text-stroke:14px #fff6e6;paint-order:stroke fill;text-shadow:0 8px 20px rgba(120,60,0,.35)}
+  #logo .sub{font-size:40px;color:#7a4a1c;margin-top:4px;white-space:nowrap}
+  #logo .cross{width:22px;height:84px;background:#c98a2e;margin:0 auto 14px;position:relative;border-radius:6px}
+  #logo .cross:after{content:'';position:absolute;left:-20px;top:20px;width:62px;height:22px;background:#c98a2e;border-radius:6px}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="flash"></div><div id="fade"></div>
+<div id="overlay"><div id="logo"><div class="cross"></div><div class="name">Lamp &amp; Clay</div><div class="sub">A new video every day of Advent</div></div></div>
+<script type="module">
+import * as C from '/lib/clay3d.js';
+const { THREE, clay, glow, mesh, sphere, rbox, lathe, applyShot, ramp, clamp, lerp, smooth, backOut } = C;
+import { FontLoader } from 'three/addons/loaders/FontLoader.js';
+import { TextGeometry } from 'three/addons/geometries/TextGeometry.js';
+
+let ready;
+window.sceneReady = new Promise((r) => (ready = r));
+const timings = await (await fetch('timings.json')).json();
+const font = await new FontLoader().loadAsync('/node_modules/three/examples/fonts/helvetiker_bold.typeface.json');
+const R = C.createRenderer(document.body);
+document.body.insertBefore(R.renderer.domElement, document.body.firstChild);
+const OV = C.setupOverlay(timings);
+const env = timings.envelope;
+const mouthAt = (t) => env[Math.min(env.length - 1, Math.max(0, Math.floor(t * 30)))] || 0;
+const S = (id) => OV.seg(id);
+const segIds = ['hook', 'title', 'isaiah', 'light', 'prepare', 'wreath', 'date', 'end'];
+const B = [0];
+for (let i = 1; i < segIds.length; i++) B.push((S(segIds[i - 1]).end + S(segIds[i]).start) / 2);
+const endSplit = OV.find('end', 'Light your').start - 0.2;
+const TOTAL = timings.duration;
+const fadeEl = document.getElementById('fade'), flashEl = document.getElementById('flash'), logoEl = document.getElementById('logo');
+
+// ======================= ROOM (hook, prepare, wreath, end-a) =======================
+function buildRoom() {
+  const scene = new THREE.Scene();
+  scene.background = new THREE.Color('#1a1210');
+  const floor = mesh(new THREE.PlaneGeometry(12, 12), clay('#6d4a35'), { rot: [-Math.PI / 2, 0, 0] }); scene.add(floor);
+  scene.add(mesh(new THREE.PlaneGeometry(12, 6), clay('#c9a27a'), { pos: [0, 3, -2.2] }));
+  scene.add(mesh(new THREE.PlaneGeometry(8, 6), clay('#b8906a'), { pos: [-2.6, 3, 0], rot: [0, Math.PI / 2, 0] }));
+  // window with night sky + stars
+  const win = new THREE.Group(); win.position.set(1.0, 1.65, -2.18);
+  win.add(mesh(rbox(1.0, 1.1, 0.08, 0.04), clay('#7a5236'), { pos: [0, 0, 0] }));
+  win.add(mesh(rbox(0.86, 0.96, 0.04, 0.02), new THREE.MeshBasicMaterial({ map: C.gradientTexture([[0, '#0d1638'], [1, '#2a2f5e']]) }), { pos: [0, 0, 0.03], shadow: false }));
+  const r = C.rng(21);
+  for (let i = 0; i < 26; i++) win.add(mesh(sphere(0.008 + r() * 0.008, 6), glow(3, 3, 2.6), { pos: [(r() - 0.5) * 0.8, (r() - 0.5) * 0.9, 0.06], shadow: false }));
+  win.add(mesh(rbox(0.05, 0.96, 0.06, 0.02), clay('#7a5236'), { pos: [0, 0, 0.06] }));
+  win.add(mesh(rbox(0.86, 0.05, 0.06, 0.02), clay('#7a5236'), { pos: [0, 0, 0.06] }));
+  scene.add(win);
+  // simple wooden Latin cross on the wall
+  const cr = new THREE.Group(); cr.position.set(2.15, 1.65, -2.16);
+  cr.add(mesh(rbox(0.07, 0.5, 0.05, 0.02), clay('#6a4127'))); cr.add(mesh(rbox(0.3, 0.07, 0.05, 0.02), clay('#6a4127'), { pos: [0, 0.09, 0] }));
+  scene.add(cr); cr.visible = false; // wall cross removed: it kept clipping at frame edges during camera moves
+  // table
+  scene.add(mesh(rbox(1.8, 0.08, 1.1, 0.04), clay('#8a5a3a'), { pos: [0, 0.71, 0] }));
+  for (const [x, z] of [[-0.8, -0.45], [0.8, -0.45], [-0.8, 0.45], [0.8, 0.45]]) scene.add(mesh(rbox(0.08, 0.7, 0.08, 0.03), clay('#6e4529'), { pos: [x, 0.35, z] }));
+  scene.add(mesh(new THREE.CylinderGeometry(0.62, 0.62, 0.02, 48), clay('#e9dcc4'), { pos: [0.42, 0.76, 0.22] })); // tablecloth runner
+  const wreath = C.buildWreath(); wreath.group.position.set(0.42, 0.77, 0.22); scene.add(wreath.group);
+  const lumi = C.buildLumi(); lumi.group.scale.setScalar(1.15); lumi.group.position.set(-0.4, 0, -0.75); scene.add(lumi.group);
+  // match in right hand
+  const match = new THREE.Group();
+  match.add(mesh(new THREE.CylinderGeometry(0.008, 0.008, 0.16, 8), clay('#e8d3a8'), { pos: [0, 0.08, 0], shadow: false }));
+  match.add(mesh(sphere(0.014, 10), clay('#8c2a1f'), { pos: [0, 0.165, 0], shadow: false }));
+  const mflame = C.flame(0.8); mflame.position.y = 0.17; match.add(mflame);
+  const mlight = new THREE.PointLight(0xffa850, 0, 5, 1.4); mlight.position.y = 0.22; match.add(mlight);
+  match.position.set(0, -0.38, 0.02); match.rotation.x = 1.25;
+  lumi.arms[1].add(match);
+  // lights
+  const hemi = new THREE.HemisphereLight(0xffe2c0, 0x3a2418, 0.1); scene.add(hemi);
+  const key = new THREE.SpotLight(0xffd7a8, 0, 12, 0.6, 0.6, 1.2); key.position.set(1.5, 4.2, 2.5); key.target.position.set(0, 0.9, -0.3);
+  key.castShadow = true; key.shadow.mapSize.set(2048, 2048); key.shadow.bias = -0.0004; scene.add(key, key.target);
+  const fill = new THREE.DirectionalLight(0x9fb2ff, 0.0); fill.position.set(-3, 2, 3); scene.add(fill);
+  const cam = C.camera();
+  const candleTop = (i) => { const v = new THREE.Vector3(); wreath.candles[i].getWorldPosition(v); v.y += 0.5; return v; };
+  return { scene, cam, wreath, lumi, match, mflame, mlight, hemi, key, fill, candleTop };
+}
+const room = buildRoom();
+
+const labels = ['hope', 'peace', 'joy', 'love'].map((w) => { const p = C.pill(w, 'label'); p.dataset.base = 'translate(-50%,-100%)'; return p; });
+const labelOrder = [1, 2, 3, 0]; // candle index for hope, peace, joy, love (start with the lit candle)
+const hookPill = C.pill('Why 4 candles? 🕯️'); hookPill.dataset.base = 'translateX(-50%)';
+const preparePill = C.pill('Prepare 🎄 · Hope ✨'); preparePill.dataset.base = 'translateX(-50%)';
+const johnPill = C.pill('John 1:5 (WEB)'); johnPill.dataset.base = 'translateX(-50%)';
+const ctaPill = C.pill('Comment “Amen” 🙏', 'cta'); ctaPill.dataset.base = 'translateX(-50%)';
+
+const lightAt = S('prepare').start + 1.6; // moment Lumi lights the first candle
+function updateRoom(t, mode) {
+  const { lumi, wreath, match, mflame, mlight, hemi, key, fill, cam } = room;
+  lumi.setMouth(mouthAt(t)); lumi.setBlink(C.blink(t, 1)); lumi.group.visible = mode !== 'wreath';
+  const [armL, armR] = lumi.arms;
+  armL.rotation.set(0, 0, -0.15); armR.rotation.set(0, 0, 0.15);
+  lumi.head.rotation.set(0.05 * Math.sin(t * 0.9), 0.08 * Math.sin(t * 0.6), 0);
+  for (let i = 0; i < 4; i++) wreath.setLit(i, 0, t);
+  match.visible = false; mlight.intensity = 0;
+  if (mode === 'hook') {
+    hemi.intensity = 0.55; key.intensity = 9; fill.intensity = 0.35;
+    match.visible = true; armR.rotation.set(-1.25, 0, 0.35);
+    const on = ramp(t, 0.15, 0.45); mflame.scale.setScalar(Math.max(0.01, on)); C.flicker(mflame, t, 2);
+    mlight.intensity = 3.2 * on; lumi.head.rotation.x = 0.18; lumi.head.rotation.y = 0.15;
+    applyShot(cam, [
+      { t0: 0, t1: B[0] + 2.2, pos: [[0.2, 1.7, 3.3], [0.1, 1.65, 2.9]], look: [[-0.05, 1.05, -0.3], [-0.1, 1.1, -0.4]], fov: 40 },
+      { t0: B[0] + 2.2, t1: B[1], pos: [[-0.62, 1.44, 2.15], [-0.58, 1.44, 1.95]], look: [[-0.4, 1.4, -0.75], [-0.4, 1.4, -0.75]], fov: 30 },
+    ], t);
+    return { exposure: 1.2, bloom: 0.4 };
+  }
+  if (mode === 'prepare') {
+    const warm = ramp(t, B[4], lightAt + 1.5);
+    hemi.intensity = lerp(0.12, 0.55, warm); key.intensity = lerp(4, 22, warm); fill.intensity = 0.15;
+    const reach = ramp(t, B[4] + 0.2, lightAt - 0.3) * (1 - ramp(t, lightAt + 0.6, lightAt + 1.6));
+    armR.rotation.set(-1.25 * reach, 0, 0.15 + 0.2 * reach); match.visible = reach > 0.05 && t < lightAt + 1.2;
+    if (match.visible) { mflame.scale.setScalar(1); C.flicker(mflame, t, 2); mlight.intensity = 2.5 * (1 - ramp(t, lightAt + 0.6, lightAt + 1.2)); }
+    wreath.setLit(1, ramp(t, lightAt, lightAt + 0.3), t);
+    lumi.head.rotation.x = 0.12 * reach;
+    const a0 = -0.55, a1 = 0.35, u = C.easeInOut((t - B[4]) / (B[5] - B[4])), a = lerp(a0, a1, u);
+    cam.position.set(0.0 + Math.sin(a) * 3.0, 1.95, 0.0 + Math.cos(a) * 3.0); cam.lookAt(0.0, 1.0, -0.25);
+    if (cam.fov !== 40) { cam.fov = 40; cam.updateProjectionMatrix(); }
+    return { exposure: 1.05, bloom: 0.4 };
+  }
+  if (mode === 'wreath' || mode === 'enda') {
+    hemi.intensity = mode === 'enda' ? 0.12 : 0.4; key.intensity = mode === 'enda' ? 3 : 14; fill.intensity = 0.1;
+    wreath.setLit(1, 1, t);
+    if (mode === 'wreath') {
+      applyShot(cam, [
+        { t0: B[5], t1: B[5] + 3.6, pos: [[1.15, 2.4, 2.7], [0.95, 2.5, 2.5]], look: [[0.5, 0.92, 0.1], [0.48, 0.95, 0.1]], fov: 34 },
+        { t0: B[5] + 3.6, t1: B[6], pos: [[0.45, 2.6, 2.6], [0.42, 2.7, 2.45]], look: [[0.42, 0.85, 0.05], [0.42, 0.9, 0.05]], fov: 40 },
+      ], t);
+    } else {
+      const u = ramp(t, B[7], endSplit);
+      const f = wreath.flames[1]; f.scale.setScalar(1 + 0.6 * ramp(t, endSplit - 0.9, endSplit)); f.userData.light.intensity = 1.6 + 3 * u;
+      const tgt = new THREE.Vector3(); f.getWorldPosition(tgt); tgt.y += 0.05;
+      const uu = u * u * u; cam.position.set(lerp(tgt.x + 0.05, tgt.x + 0.03, uu), lerp(tgt.y + 0.6, tgt.y + 0.1, uu), lerp(tgt.z + 2.2, tgt.z + 0.45, uu)); // flame stays beside Lumi's cheek, over the front candle f.userData.halo.material.opacity = 0.35;
+      cam.lookAt(tgt); if (cam.fov !== 40) { cam.fov = 40; cam.updateProjectionMatrix(); }
+    }
+    return { exposure: 1.0, bloom: mode === 'enda' ? 0.32 + 0.25 * ramp(t, endSplit - 0.8, endSplit) : 0.4 };
+  }
+}
+
+// ======================= TITLE =======================
+function buildTitle() {
+  const scene = new THREE.Scene();
+  scene.background = C.gradientTexture([[0, '#2e1c3d'], [0.55, '#6b3a4f'], [1, '#c97a4a']]);
+  const letters = [];
+  const addLine = (text, size, y, color, depth) => {
+    const metas = []; let x = 0;
+    for (const ch of text) {
+      if (ch === ' ') { x += size * 0.45; continue; }
+      const g = new TextGeometry(ch, { font, size, depth, curveSegments: 10, bevelEnabled: true, bevelThickness: size * 0.08, bevelSize: size * 0.05, bevelSegments: 5 });
+      g.computeBoundingBox(); const w = g.boundingBox.max.x - g.boundingBox.min.x;
+      g.translate(-g.boundingBox.min.x - w / 2, -size / 2, -depth / 2);
+      const m = mesh(g, clay(color, { bump: 0.8 })); m.userData.x = x + w / 2; x += w + size * 0.1; metas.push(m);
+    }
+    const total = x - size * 0.1;
+    for (const m of metas) { m.position.set(m.userData.x - total / 2, y, 0); scene.add(m); letters.push(m); }
+  };
+  addLine('WHAT IS', 0.155, 2.6, '#f7ecd8', 0.09);
+  addLine('ADVENT?', 0.23, 2.18, '#f2b84b', 0.14);
+  const ped = mesh(new THREE.CylinderGeometry(0.42, 0.5, 1.4, 40), clay('#8a5a3a'), { pos: [0, 0.25, 0] }); scene.add(ped);
+  const lan = C.buildLantern(); lan.group.position.set(0, 0.95, 0); lan.group.scale.setScalar(0.95); scene.add(lan.group);
+  scene.add(new THREE.HemisphereLight(0xffe6cc, 0x2a1830, 0.55));
+  const key = new THREE.DirectionalLight(0xffe0b8, 2.4); key.position.set(2.5, 4, 5); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+  key.shadow.camera.left = -3; key.shadow.camera.right = 3; key.shadow.camera.top = 4; key.shadow.camera.bottom = -2; scene.add(key);
+  const rim = new THREE.DirectionalLight(0xc8a0ff, 1.2); rim.position.set(-3, 3, -3); scene.add(rim);
+  const cam = C.camera();
+  return { scene, cam, letters, lan };
+}
+const title = buildTitle();
+const comingPill = C.pill('ADVENT = “coming”'); comingPill.dataset.base = 'translateX(-50%)'; comingPill.style.top = '760px';
+function updateTitle(t) {
+  const t0 = B[1] + 0.15;
+  title.letters.forEach((m, i) => {
+    const u = clamp((t - t0 - i * 0.07) / 0.45);
+    m.scale.setScalar(Math.max(0.001, backOut(u)));
+    m.rotation.y = (1 - smooth(u)) * 0.8 + 0.04 * Math.sin(t * 1.3 + i);
+    m.position.z = 0.03 * Math.sin(t * 2 + i * 0.7);
+  });
+  C.flicker(title.lan.flame, t, 4); title.lan.light.intensity = 2.2;
+  title.lan.group.rotation.y = 0.3 + 0.15 * Math.sin(t * 0.7);
+  applyShot(title.cam, [{ t0: B[1], t1: B[2], pos: [[0.3, 1.5, 6.4], [0, 1.45, 5.7]], look: [[0, 1.45, 0], [0, 1.45, 0]], fov: 35 }], t);
+  return { exposure: 1.0, bloom: 0.45 };
+}
+
+// ======================= ISAIAH (night, Judea) =======================
+function buildIsaiah() {
+  const scene = new THREE.Scene();
+  scene.background = C.gradientTexture([[0, '#070b22'], [0.6, '#1b2350'], [1, '#3a3160']]);
+  scene.add(mesh(new THREE.PlaneGeometry(80, 80), clay('#4a4032', { bump: 2 }), { rot: [-Math.PI / 2, 0, 0] }));
+  scene.add(C.hills([[-6, -10, 7, 2.2, 5, '#3c4436'], [5, -13, 8, 3.0, 6, '#343d33'], [-1, -20, 12, 4.2, 6, '#2c3530'], [10, -6, 5, 1.4, 4, '#454a3a'], [-11, -4, 5, 1.2, 4, '#454a3a']]));
+  const r = C.rng(8);
+  for (let i = 0; i < 14; i++) scene.add(mesh(sphere(1, 14), clay('#7a7266', { bump: 2 }), { pos: [(r() - 0.5) * 9, 0.05, -1 - r() * 6], scale: [0.2 + r() * 0.3, 0.12 + r() * 0.15, 0.2 + r() * 0.25] }));
+  for (const [x, z, s] of [[-4.2, -5.5, 1], [3.6, -6, 1.2], [-6.5, -8, 0.9]]) { // olive trees (kept clear of Isaiah's head)
+    const tr = new THREE.Group(); tr.position.set(x, 0, z); tr.scale.setScalar(s);
+    tr.add(mesh(capsuleG(0.09, 0.9), clay('#5a4330'), { pos: [0, 0.45, 0], rot: [0, 0, 0.15] }));
+    for (let k = 0; k < 7; k++) tr.add(mesh(sphere(0.32 + r() * 0.15, 16), clay(k % 2 ? '#56684a' : '#4a5e44'), { pos: [(r() - 0.5) * 0.7, 1.05 + r() * 0.4, (r() - 0.5) * 0.6] }));
+    scene.add(tr);
+  }
+  const st = C.stars(700, 70, 5, 0.08); scene.add(st);
+  const prophet = C.buildProphet(); prophet.group.rotation.y = -0.25; scene.add(prophet.group);
+  const stone = mesh(rbox(0.55, 0.55, 0.45, 0.12), clay('#6f6a62', { bump: 2 }), { pos: [0.62, 0.27, 0.35] }); scene.add(stone);
+  const lamp = new THREE.Group(); lamp.position.set(0.6, 0.56, 0.38);
+  lamp.add(mesh(sphere(1, 20), clay('#b5653a'), { scale: [0.1, 0.045, 0.075] }));
+  lamp.add(mesh(capsuleG(0.022, 0.08), clay('#b5653a'), { pos: [-0.1, 0.01, 0.02], rot: [0, 0, Math.PI / 2 - 0.3] }));
+  const lf = C.flame(0.9); lf.position.set(-0.15, 0.03, 0.02); lamp.add(lf);
+  const ll = new THREE.PointLight(0xffa34d, 3.2, 5, 1.5); ll.position.set(-0.1, 0.25, 0.1); lamp.add(ll);
+  scene.add(lamp);
+  const hemi = new THREE.HemisphereLight(0x5a6ab0, 0x1a1410, 0.6); scene.add(hemi);
+  const moon = new THREE.DirectionalLight(0xa9bcff, 0.9); moon.position.set(-4, 7, 4); moon.castShadow = true; moon.shadow.mapSize.set(2048, 2048);
+  Object.assign(moon.shadow.camera, { left: -4, right: 4, top: 4, bottom: -2 }); scene.add(moon);
+  const glowSprite = C.halo(1, 'rgba(255,236,190,1)', 'rgba(255,190,110,0)'); glowSprite.position.set(-1, 7, -30); scene.add(glowSprite);
+  const glowLight = new THREE.DirectionalLight(0xffd59a, 0); glowLight.position.set(-1, 6, -10); scene.add(glowLight);
+  const faceFill = new THREE.PointLight(0xffe2b0, 0, 4, 1.2); faceFill.position.set(0.2, 2.3, 1.3); scene.add(faceFill); // the great light's glow on his face
+  return { scene, cam: C.camera(), prophet, lf, ll, glowSprite, glowLight, faceFill };
+}
+function capsuleG(r, l) { return new THREE.CapsuleGeometry(r, l, 6, 12); }
+const isa = buildIsaiah();
+const isaPill = C.pill('Isaiah 9:2 (KJV)'); isaPill.dataset.base = 'translateX(-50%)';
+function updateIsaiah(t) {
+  const s = S('isaiah'); const quoteT = OV.find('isaiah', 'The people').start; const lightT = OV.find('isaiah', 'great light').start;
+  C.flicker(isa.lf, t, 1); isa.ll.intensity = 1.9 * (0.92 + 0.08 * Math.sin(t * 11));
+  isa.prophet.setBlink(t > lightT - 1.2 ? 1 : C.blink(t, 3, 4.1)); isa.prophet.animate(t); // eyes stay open while he looks up at the light
+  const look = ramp(t, lightT - 0.6, lightT + 0.8);
+  isa.prophet.head.rotation.x = lerp(0.42, -0.28, look) + 0.02 * Math.sin(t);
+  const g = ramp(t, lightT - 0.4, B[3]);
+  isa.glowSprite.scale.setScalar(2 + 34 * g); isa.glowSprite.material.opacity = 0.2 + 0.8 * g;
+  isa.glowLight.intensity = 1.6 * g; isa.faceFill.intensity = 3.2 * ramp(t, lightT - 1.0, lightT);
+  const tB = quoteT - 0.6, tC = lightT - 0.9;
+  applyShot(isa.cam, [
+    { t0: B[2], t1: tB, pos: [[3.0, 1.5, 5.4], [2.2, 1.55, 4.4]], look: [[0, 1.2, 0], [0, 1.25, 0]], fov: 40 },
+    { t0: tB, t1: tC, pos: [[2.3, 1.75, 3.4], [2.0, 1.72, 3.1]], look: [[0.1, 1.15, 0.1], [0.1, 1.15, 0.15]], fov: 36 }, // medium shot, not an extreme close-up
+    { t0: tC, t1: B[3], pos: [[1.1, 1.0, 3.5], [1.0, 0.92, 4.0]], look: [[0, 1.4, 0], [-0.25, 2.0, -10]], fov: 46 }, // wider look-up toward the light
+  ], t);
+  return { exposure: 1.25, bloom: 0.45 + 0.3 * g };
+}
+
+// ======================= BETHLEHEM LIGHT =======================
+function buildBeth() {
+  const scene = new THREE.Scene();
+  scene.background = C.gradientTexture([[0, '#0a0f2c'], [0.55, '#25285a'], [1, '#5a4a70']]);
+  scene.add(mesh(new THREE.PlaneGeometry(80, 80), clay('#5a4a38', { bump: 2 }), { rot: [-Math.PI / 2, 0, 0] }));
+  scene.add(C.hills([[0, -5, 6, 1.6, 5, '#6b5a44'], [-7, -12, 7, 2.6, 5, '#3a4033'], [7, -14, 8, 3.2, 6, '#333b32']]));
+  const r = C.rng(17); const cols = ['#d9c3a0', '#cdb38c', '#e2d0b0', '#c4a77f', '#d6bb92'];
+  const spots = [[-1.6, -1.2], [-0.4, -1.6], [0.9, -1.1], [2.0, -1.8], [-2.6, -2.4], [-1.1, -3.0], [0.4, -2.9], [1.6, -3.3], [-0.2, -4.3], [1.1, -4.6], [-1.6, -4.6], [2.6, -3.0]];
+  spots.forEach(([x, z], i) => {
+    const w = 0.7 + r() * 0.5, h = 0.55 + r() * 0.35, d = 0.6 + r() * 0.3;
+    const yb = Math.max(0, 1.6 * Math.sqrt(Math.max(0, 1 - (x * x) / 36 - ((z + 5) * (z + 5)) / 25)) - 0.35);
+    const hs = C.buildHouse(w, h, d, cols[i % cols.length], 100 + i); hs.position.set(x, yb * 0.85, z); hs.rotation.y = (r() - 0.5) * 0.3; scene.add(hs);
+  });
+  for (const [x, z] of [[-2.9, -0.6], [2.9, -1.0]]) { const p = C.buildPalm(x > 0 ? 3 : 4, 1.7); p.position.set(x, 0, z); scene.add(p); }
+  scene.add(C.stars(600, 70, 9, 0.12));
+  const sun = mesh(sphere(0.8, 32), glow(3, 2.3, 1.3), { pos: [0, 5.5, -12], shadow: false }); scene.add(sun);
+  const h1 = C.halo(14, 'rgba(255,226,170,0.55)', 'rgba(255,180,90,0)'); h1.position.copy(sun.position); scene.add(h1);
+  const rays = new THREE.Group(); rays.position.copy(sun.position);
+  const rc = document.createElement('canvas'); rc.width = 64; rc.height = 512; const rg = rc.getContext('2d');
+  const gr = rg.createLinearGradient(0, 0, 0, 512); gr.addColorStop(0, 'rgba(255,230,180,0.9)'); gr.addColorStop(1, 'rgba(255,200,120,0)');
+  rg.fillStyle = gr; rg.beginPath(); rg.moveTo(28, 0); rg.lineTo(36, 0); rg.lineTo(64, 512); rg.lineTo(0, 512); rg.fill();
+  const rt = new THREE.CanvasTexture(rc);
+  for (let i = 0; i < 12; i++) {
+    const p = new THREE.Mesh(new THREE.PlaneGeometry(2.2, 14), new THREE.MeshBasicMaterial({ map: rt, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0.35 }));
+    p.geometry.translate(0, -7, 0); p.rotation.z = (i / 12) * Math.PI * 2; rays.add(p);
+  }
+  scene.add(rays);
+  scene.add(new THREE.HemisphereLight(0x6a76c0, 0x2a2018, 0.55));
+  const warm = new THREE.DirectionalLight(0xffd59a, 0); warm.position.set(0, 6, -6); warm.target.position.set(0, 0, -2);
+  warm.castShadow = true; warm.shadow.mapSize.set(2048, 2048); Object.assign(warm.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6 });
+  const front = new THREE.DirectionalLight(0xffe2b8, 0.6); front.position.set(2, 3, 6);
+  scene.add(warm, warm.target, front);
+  return { scene, cam: C.camera(), sun, h1, rays, warm };
+}
+const beth = buildBeth();
+const johnPill8 = C.pill('John 8:12 (KJV)'); johnPill8.dataset.base = 'translateX(-50%)';
+function updateBeth(t) {
+  const u = ramp(t, B[3], B[4]);
+  beth.sun.position.y = lerp(3.2, 5.5, u); beth.h1.position.copy(beth.sun.position); beth.rays.position.copy(beth.sun.position);
+  beth.h1.scale.setScalar(7 + 7 * u); beth.rays.rotation.z = t * 0.05; beth.rays.children.forEach((p) => (p.material.opacity = 0.08 + 0.14 * u));
+  beth.warm.intensity = 0.6 + 1.6 * u;
+  applyShot(beth.cam, [{ t0: B[3], t1: B[4], pos: [[0.4, 0.7, 4.6], [0.1, 2.0, 3.6]], look: [[0, 1.3, -2], [0, 3.0, -7]], fov: 44 }], t);
+  return { exposure: 1.0, bloom: 0.35 };
+}
+
+// ======================= CALENDAR + ORTHODOX CHURCH =======================
+function calPage(day, weekday, line2) {
+  const c = document.createElement('canvas'); c.width = 512; c.height = 600; const g = c.getContext('2d');
+  g.fillStyle = '#fbf5e8'; g.fillRect(0, 0, 512, 600);
+  g.fillStyle = '#3a2346'; g.textAlign = 'center';
+  g.font = '300px "Arial Rounded MT Bold"'; g.fillText(day, 256, 330);
+  g.font = '64px "Arial Rounded MT Bold"'; g.fillStyle = '#b5452f'; g.fillText(weekday, 256, 430);
+  if (line2) { g.font = '40px "Arial Rounded MT Bold"'; g.fillStyle = '#6b3a8a'; g.fillText(line2[0], 256, 505); g.fillText(line2[1], 256, 555); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+function buildCalendar() {
+  const scene = new THREE.Scene();
+  scene.background = C.gradientTexture([[0, '#1d2558'], [0.5, '#7a5a8a'], [1, '#f0a868']]);
+  const wall = clay('#d7b892');
+  // wall with window opening x:[0.35,1.45], y:[0.85,2.15]
+  scene.add(mesh(rbox(3.4, 5, 0.2, 0.05), wall, { pos: [-1.35, 2.5, 0] }));
+  scene.add(mesh(rbox(3.0, 5, 0.2, 0.05), wall, { pos: [2.95, 2.5, 0] }));
+  scene.add(mesh(rbox(1.1, 0.85, 0.2, 0.05), wall, { pos: [0.9, 0.425, 0] }));
+  scene.add(mesh(rbox(1.1, 2.85, 0.2, 0.05), wall, { pos: [0.9, 3.575, 0] }));
+  const fr = clay('#7a5236');
+  scene.add(mesh(rbox(1.2, 0.08, 0.3, 0.03), fr, { pos: [0.9, 0.85, 0.05] }), mesh(rbox(1.2, 0.08, 0.26, 0.03), fr, { pos: [0.9, 2.15, 0.02] }));
+  scene.add(mesh(rbox(0.08, 1.36, 0.26, 0.03), fr, { pos: [0.33, 1.5, 0.02] }), mesh(rbox(0.08, 1.36, 0.26, 0.03), fr, { pos: [1.47, 1.5, 0.02] }));
+  // outside: hill + Orthodox church (onion dome, plain Latin cross), warm windows; no snow
+  scene.add(C.hills([[1.5, -9, 6, 1.4, 4, '#4f5a3f'], [-4, -14, 8, 2.4, 5, '#3e4836'], [7, -16, 8, 2.8, 5, '#3a4434']]));
+  scene.add(mesh(new THREE.PlaneGeometry(60, 60), clay('#4f5a3f'), { pos: [0, 0, -10], rot: [-Math.PI / 2, 0, 0] }));
+  const ch = new THREE.Group(); ch.position.set(1.7, 0.85, -8.2); // whole ☦ cross + sky inside the window ch.rotation.y = -0.4;
+  const cream = clay('#efe4cc'); const blue = clay('#2f5597'); const gold = clay('#d4a843');
+  ch.add(mesh(rbox(1.5, 1.0, 1.1, 0.06), cream, { pos: [0, 0.5, 0] }));
+  ch.add(mesh(rbox(1.6, 0.1, 1.2, 0.04), clay('#b9a888'), { pos: [0, 1.03, 0] }));
+  ch.add(mesh(new THREE.CylinderGeometry(0.34, 0.36, 0.5, 32), cream, { pos: [0, 1.32, 0] }));
+  const onion = lathe([[0, 0], [0.33, 0.02], [0.44, 0.2], [0.4, 0.42], [0.25, 0.62], [0.1, 0.78], [0.03, 0.9], [0, 0.94]]);
+  ch.add(mesh(onion, blue, { pos: [0, 1.55, 0] }));
+  // three-bar Orthodox cross: short top bar, long main bar, slanted footrest (higher on the viewer's left)
+  ch.add(mesh(rbox(0.045, 0.5, 0.045, 0.018), gold, { pos: [0, 2.7, 0] }));
+  ch.add(mesh(rbox(0.13, 0.04, 0.045, 0.016), gold, { pos: [0, 2.88, 0] }));
+  ch.add(mesh(rbox(0.26, 0.045, 0.045, 0.018), gold, { pos: [0, 2.78, 0] }));
+  ch.add(mesh(rbox(0.17, 0.04, 0.045, 0.016), gold, { pos: [0, 2.57, 0], rot: [0, 0, -0.42] }));
+  for (const x of [-0.45, 0, 0.45]) ch.add(mesh(rbox(0.16, 0.32, 0.04, 0.06), glow(2.4, 1.5, 0.6), { pos: [x, 0.55, 0.56], shadow: false }));
+  ch.add(mesh(rbox(0.3, 0.5, 0.04, 0.1), clay('#5a3a24'), { pos: [0.0, 0.25, 0.57] }));
+  for (const [x, z] of [[-1.4, 0.4], [1.3, 0.6]]) { // cypress trees
+    ch.add(mesh(sphere(1, 16), clay('#2f4a30'), { pos: [x, 0.6, z], scale: [0.18, 0.6, 0.18] }));
+  }
+  scene.add(ch);
+  scene.add(C.stars(200, 60, 12, 0.35));
+  // calendar on wall
+  const cal = new THREE.Group(); cal.position.set(-0.75, 1.55, 0.12);
+  cal.add(mesh(rbox(0.92, 1.25, 0.05, 0.03), clay('#7a5236'), { pos: [0, 0, 0] }));
+  const hc = document.createElement('canvas'); hc.width = 512; hc.height = 110; const hg = hc.getContext('2d');
+  hg.fillStyle = '#6b3a8a'; hg.fillRect(0, 0, 512, 110); hg.fillStyle = '#fff4dc'; hg.font = '62px "Arial Rounded MT Bold"'; hg.textAlign = 'center'; hg.fillText('NOVEMBER 2026', 256, 78);
+  const ht = new THREE.CanvasTexture(hc); ht.colorSpace = THREE.SRGBColorSpace;
+  cal.add(mesh(new THREE.PlaneGeometry(0.84, 0.18), clay('#ffffff', { map: ht, bump: 0.3 }), { pos: [0, 0.5, 0.03] }));
+  cal.add(mesh(new THREE.PlaneGeometry(0.84, 0.98), clay('#ffffff', { map: calPage('29', 'SUNDAY'), bump: 0.3 }), { pos: [0, -0.1, 0.031] }));
+  const sc = document.createElement('canvas'); sc.width = 512; sc.height = 150; const sg = sc.getContext('2d');
+  sg.font = '40px "Arial Rounded MT Bold"'; sg.fillStyle = '#6b3a8a'; sg.textAlign = 'center'; sg.fillText('First Sunday', 256, 55); sg.fillText('of Advent', 256, 105);
+  const stex = new THREE.CanvasTexture(sc); stex.colorSpace = THREE.SRGBColorSpace;
+  const subMat = new THREE.MeshStandardMaterial({ map: stex, transparent: true, opacity: 0, roughness: 0.8 });
+  cal.add(mesh(new THREE.PlaneGeometry(0.84, 0.245), subMat, { pos: [0, -0.47, 0.033], shadow: false }));
+  const flip = new THREE.Group(); flip.position.set(0, 0.39, 0.034);
+  const pg = mesh(new THREE.PlaneGeometry(0.84, 0.98), clay('#ffffff', { map: calPage('28', 'SATURDAY'), bump: 0.3 }));
+  pg.position.y = -0.49; flip.add(pg);
+  const pgBack = mesh(new THREE.PlaneGeometry(0.84, 0.98), clay('#efe6d4', { bump: 0.3 }), { rot: [0, Math.PI, 0] }); // blank back: no mirrored text while flipping
+  pgBack.position.set(0, -0.49, -0.001); flip.add(pgBack); cal.add(flip);
+  for (const x of [-0.25, 0, 0.25]) cal.add(mesh(new THREE.TorusGeometry(0.03, 0.008, 8, 16), clay('#c9c0b0'), { pos: [x, 0.42, 0.04], rot: [0, Math.PI / 2, 0] }));
+  scene.add(cal);
+  scene.add(mesh(rbox(1.5, 0.06, 0.3, 0.02), clay('#8a5a3a'), { pos: [-0.75, 0.75, 0.25] }));
+  const lan = C.buildLantern(); lan.group.position.set(-0.05, 0.78, 0.25); lan.group.scale.setScalar(0.55); scene.add(lan.group);
+  scene.add(new THREE.HemisphereLight(0xffe8cc, 0x403028, 0.75));
+  const key = new THREE.SpotLight(0xffe0b8, 9, 12, 0.8, 0.7, 1.2); key.position.set(-1.8, 3.5, 3); key.target.position.set(-0.6, 1.4, 0);
+  key.castShadow = true; key.shadow.mapSize.set(2048, 2048); scene.add(key, key.target);
+  const out = new THREE.DirectionalLight(0xffc89a, 1.2); out.position.set(-3, 2, -14); scene.add(out);
+  return { scene, cam: C.camera(), flip, lan, subMat };
+}
+const cal = buildCalendar();
+const datePill = C.pill('Advent begins Sun 29 Nov', 'cta'); datePill.dataset.base = 'translateX(-50%)';
+function updateCal(t) {
+  const f0 = B[6] + 0.6;
+  const fu = C.easeInOut((t - f0) / 0.9); cal.subMat.opacity = ramp(t, f0 + 0.95, f0 + 1.35); cal.flip.rotation.x = -Math.PI * 0.6 * fu; cal.flip.visible = fu < 0.98; cal.flip.position.y = 0.39 + 0.6 * fu * fu;
+  C.flicker(cal.lan.flame, t, 6);
+  const orth = OV.find('date', 'Orthodox').start - 0.6;
+  applyShot(cal.cam, [
+    { t0: B[6], t1: orth, pos: [[-0.85, 1.42, 4.3], [-0.75, 1.4, 4.0]], look: [[-0.72, 1.14, 0], [-0.7, 1.14, 0]], fov: 38 },
+    { t0: orth, t1: B[7], pos: [[0.3, 1.25, 2.8], [0.7, 1.22, 2.3]], look: [[0.6, 1.3, 0], [1.4, 1.35, -6]], fov: 40 },
+  ], t);
+  return { exposure: 1.0, bloom: 0.4 };
+}
+
+// ======================= END CARD =======================
+function buildEnd() {
+  const scene = new THREE.Scene();
+  scene.background = C.gradientTexture([[0, '#fff3dc'], [0.6, '#f6d79e'], [1, '#e9a860']]);
+  scene.add(mesh(new THREE.CylinderGeometry(2.2, 2.2, 0.1, 64), clay('#d9a86a'), { pos: [0, -0.05, 0] }));
+  const lumi = C.buildLumi(); lumi.group.position.set(-0.32, 0, 0); lumi.group.rotation.y = 0.18; scene.add(lumi.group);
+  const ped = mesh(new THREE.CylinderGeometry(0.2, 0.24, 0.6, 32), clay('#8a5a3a'), { pos: [0.5, 0.3, 0.15] }); scene.add(ped);
+  const lan = C.buildLantern(); lan.group.position.set(0.5, 0.6, 0.15); lan.group.scale.setScalar(0.75); scene.add(lan.group);
+  scene.add(new THREE.HemisphereLight(0xfff0dd, 0x7a5030, 0.9));
+  const key = new THREE.DirectionalLight(0xffe6c8, 2.2); key.position.set(2, 4, 4); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, { left: -2.5, right: 2.5, top: 3, bottom: -1 }); scene.add(key);
+  return { scene, cam: C.camera(), lumi, lan };
+}
+const endc = buildEnd();
+function updateEnd(t) {
+  const { lumi } = endc;
+  lumi.setMouth(mouthAt(t)); lumi.setBlink(C.blink(t, 2));
+  const wave = ramp(t, OV.find('end', 'follow').start - 0.5, OV.find('end', 'follow').start);
+  lumi.arms[1].rotation.set(0, 0, 0.12 + wave * (2.5 + 0.25 * Math.sin(t * 9)));
+  lumi.arms[0].rotation.set(0, 0, -0.12);
+  lumi.head.rotation.set(0.03 * Math.sin(t * 1.1), -0.1 + 0.06 * Math.sin(t * 0.7), 0.04 * Math.sin(t * 0.9));
+  C.flicker(endc.lan.flame, t, 8);
+  applyShot(endc.cam, [{ t0: endSplit, t1: TOTAL, pos: [[0.05, 1.0, 3.9], [0.05, 0.98, 3.5]], look: [[0.05, 0.92, 0], [0.05, 0.92, 0]], fov: 38 }], t);
+  return { exposure: 1.0, bloom: 0.3 };
+}
+
+// ======================= MASTER TIMELINE =======================
+function sceneAt(t) {
+  if (t < B[1]) return 0; if (t < B[2]) return 1; if (t < B[3]) return 2; if (t < B[4]) return 3;
+  if (t < B[5]) return 4; if (t < B[6]) return 5; if (t < B[7]) return 6; return t < endSplit ? 7 : 8;
+}
+window.renderAt = (t) => {
+  const i = sceneAt(t);
+  let opts, sc, cam;
+  if (i === 0) { opts = updateRoom(t, 'hook'); sc = room.scene; cam = room.cam; }
+  else if (i === 1) { opts = updateTitle(t); sc = title.scene; cam = title.cam; }
+  else if (i === 2) { opts = updateIsaiah(t); sc = isa.scene; cam = isa.cam; }
+  else if (i === 3) { opts = updateBeth(t); sc = beth.scene; cam = beth.cam; }
+  else if (i === 4) { opts = updateRoom(t, 'prepare'); sc = room.scene; cam = room.cam; }
+  else if (i === 5) { opts = updateRoom(t, 'wreath'); sc = room.scene; cam = room.cam; }
+  else if (i === 6) { opts = updateCal(t); sc = cal.scene; cam = cal.cam; }
+  else if (i === 7) { opts = updateRoom(t, 'enda'); sc = room.scene; cam = room.cam; }
+  else { opts = updateEnd(t); sc = endc.scene; cam = endc.cam; }
+  R.render(sc, cam, opts);
+
+  // dips to black between scenes (not into the end flash)
+  let fade = 0;
+  for (let k = 1; k <= 7; k++) fade = Math.max(fade, 1 - Math.abs(t - B[k]) / 0.22);
+  fade = Math.max(fade, ramp(t, TOTAL - 0.6, TOTAL));
+  fadeEl.style.opacity = String(clamp(fade));
+  const fl = Math.max(ramp(t, endSplit - 1.0, endSplit), 0) * (1 - ramp(t, endSplit, endSplit + 0.7));
+  flashEl.style.opacity = String(t < endSplit ? ramp(t, endSplit - 0.7, endSplit) : 1 - ramp(t, endSplit, endSplit + 0.7));
+  logoEl.style.opacity = String(ramp(t, endSplit + 0.2, endSplit + 0.8));
+  logoEl.style.transform = `translateX(-50%) scale(${0.9 + 0.1 * backOut(clamp((t - endSplit - 0.2) / 0.5))})`;
+
+  OV.update(t);
+  document.querySelector('.caption').style.top = (t > B[0] + 2.2 && t < B[1]) ? '1560px' : '1165px'; // hook close-up: caption below Lumi's chin
+  C.show(hookPill, t, -1, B[1] - 0.1);
+  C.show(comingPill, t, OV.find('title', 'coming').start - 0.1, B[2] - 0.15);
+  C.show(isaPill, t, OV.find('isaiah', 'The people').start - 0.2, B[3] - 0.15);
+  C.show(johnPill8, t, S('light').start, B[4] - 0.15);
+  C.show(preparePill, t, OV.find('prepare', 'prepare').start, B[5] - 0.15);
+  C.show(datePill, t, S('date').start + 0.6, B[7] - 0.15);
+  C.show(johnPill, t, B[7] + 0.05, endSplit - 0.25, 0.12);
+  C.show(ctaPill, t, OV.find('end', 'Comment').start, TOTAL - 0.3);
+  // candle labels
+  const hopeT = OV.find('wreath', 'hope').start;
+  labels.forEach((el, k) => {
+    if (i !== 5) { el.style.display = 'none'; return; }
+    const p = room.candleTop(labelOrder[k]).project(room.cam);
+    el.style.left = ((p.x * 0.5 + 0.5) * 1080) + 'px'; el.style.top = ((-p.y * 0.5 + 0.5) * 1920) + 'px';
+    C.show(el, t, hopeT + k * 0.38, B[6] - 0.15);
+  });
+};
+if (location.search.includes('thumb')) {
+  document.getElementById('overlay').style.display = 'none';
+  const th = document.createElement('div');
+  th.innerHTML = '<div style="font-size:200px;color:#f2b84b">WHY 4</div><div style="font-size:156px;color:#fff">CANDLES?</div>';
+  th.style.cssText = "position:absolute;top:200px;left:490px;transform:translateX(-50%);text-align:center;line-height:1.02;white-space:nowrap;font-family:'Arial Rounded MT Bold';-webkit-text-stroke:22px #2e1c3d;paint-order:stroke fill;text-shadow:0 10px 24px rgba(0,0,0,.5)";
+  document.body.appendChild(th);
+}
+window.renderAt(0.5);
+ready();
+</script></body></html>

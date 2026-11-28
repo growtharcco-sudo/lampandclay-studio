@@ -1,0 +1,21 @@
+{
+  "title": "Unto Us a Child Is Born",
+  "lead": 0.35,
+  "gap": 0.55,
+  "tail": 2.2,
+  "lines": [
+    {"id": "hook", "speaker": "lumi", "voice": "af_bella", "speed": 1.0, "pitch": 1.1,
+     "say": "Wait... a baby called, The Prince of Peace? Who is that?",
+     "caption": "Wait… a baby called \"The Prince of Peace\"? Who is that?", "pause_after": 0.6},
+    {"id": "isaiah", "say": "About seven hundred years before Jesus, Isaiah wrote:",
+     "caption": "About 700 years before Jesus, Isaiah wrote:", "pause_after": 0.45},
+    {"id": "verse", "say": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+     "caption": "\"For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.\"", "pause_after": 0.75},
+    {"id": "nativity", "say": "Christians believe this promise came true in Jesus, born in Bethlehem.", "pause_after": 0.6},
+    {"id": "shepherds", "say": "When he was born, an angel appeared to shepherds at night and said: For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+     "caption": "When he was born, an angel appeared to shepherds at night and said: \"For unto you is born this day in the city of David a Saviour, which is Christ the Lord.\"", "pause_after": 0.75},
+    {"id": "merge", "say": "Unto us... unto you. The promise is for everyone.",
+     "caption": "Unto us… unto you. The promise is for everyone.", "pause_after": 0.6},
+    {"id": "end", "say": "Which name means the most to you? Comment below, and follow for all of Advent."}
+  ]
+}
