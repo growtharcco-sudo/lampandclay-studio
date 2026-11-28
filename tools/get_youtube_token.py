@@ -7,7 +7,7 @@ and, when Google asks which channel, choose **Lamp & Clay · Bible Stories** (no
 
 With --github the three values go directly into the repo's Actions secrets via the GitHub CLI and are never
 printed. Without it, nothing is stored and nothing is printed except a reminder (keys never go in a chat).
-Scopes: youtube.upload (post Shorts, set thumbnails) and youtube.force-ssl (lets the deep check delete its
+Scopes: youtube.upload (post Shorts, set thumbnails) and youtube (lets the deep check delete its
 own test upload and read its visibility).
 """
 import json
@@ -17,7 +17,7 @@ import sys
 from google_auth_oauthlib.flow import InstalledAppFlow
 
 SCOPES = ["https://www.googleapis.com/auth/youtube.upload",
-          "https://www.googleapis.com/auth/youtube.force-ssl"]
+          "https://www.googleapis.com/auth/youtube"]
 
 
 def main():
