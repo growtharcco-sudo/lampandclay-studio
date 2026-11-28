@@ -1,0 +1,6 @@
+/* Open-licence rounded font (Nunito, SIL OFL) used for every caption, pill, logo and canvas text.
+   Registered under the old family name so existing scene CSS keeps working on Mac and in the cloud. */
+@font-face { font-family: 'Arial Rounded MT Bold'; font-weight: 400 900; font-display: block;
+  src: url('/node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff2') format('woff2'); }
+@font-face { font-family: 'LC Rounded'; font-weight: 400 900; font-display: block;
+  src: url('/node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff2') format('woff2'); }

@@ -11,6 +11,7 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@fontsource/nunito": "^5.3.0",
     "puppeteer-core": "^24.43.1",
     "three": "^0.170.0"
   }

@@ -14,6 +14,11 @@ def _fix_espeak():
     # espeak-ng cannot read its data from a path containing spaces; point it at a space-free symlink
     # bundled espeakng_loader has a broken compiled-in data path on macOS; use Homebrew's espeak-ng
     brew = '/opt/homebrew/opt/espeak-ng'
+    linux_lib = '/usr/lib/x86_64-linux-gnu/libespeak-ng.so.1'
+    if not os.path.exists(brew) and os.path.exists(linux_lib):   # GitHub Actions (apt install espeak-ng)
+        import espeakng_loader
+        espeakng_loader.get_data_path = lambda: '/usr/lib/x86_64-linux-gnu/espeak-ng-data'
+        espeakng_loader.get_library_path = lambda: linux_lib
     if os.path.exists(brew):
         import espeakng_loader
         espeakng_loader.get_data_path = lambda: brew + '/share/espeak-ng-data'

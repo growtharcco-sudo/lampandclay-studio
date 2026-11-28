@@ -1,0 +1,34 @@
+name: Skip a Reel (comment "skip" on its issue)
+
+# Each queued Reel gets an issue titled "[reel] <id> ...". If the owner comments "skip" on it before post time,
+# this creates queue/<id>/SKIP and nothing is posted.
+on:
+  issue_comment:
+    types: [created]
+
+permissions: { contents: write, issues: write }
+
+jobs:
+  skip:
+    if: >-
+      startsWith(github.event.issue.title, '[reel] ') &&
+      github.event.comment.user.login == github.repository_owner &&
+      contains(toLower(github.event.comment.body), 'skip')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Create SKIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: ${{ github.event.issue.title }}
+          NUM: ${{ github.event.issue.number }}
+        run: |
+          ID=$(echo "$TITLE" | awk '{print $2}')
+          if [ -d "queue/$ID" ]; then
+            echo "skipped by the owner on issue #$NUM" > "queue/$ID/SKIP"
+            git config user.name lampandclay-bot && git config user.email lampandclay-bot@users.noreply.github.com
+            git add "queue/$ID/SKIP" && git commit -q -m "skip $ID (owner)" && git push -q
+            gh issue comment "$NUM" --body "Cancelled: $ID will not be posted."
+          else
+            gh issue comment "$NUM" --body "Could not cancel: $ID is no longer in the queue (already posted or skipped)."
+          fi
