@@ -8,9 +8,9 @@ queued Reel at its time. You never post directly.
 ## Posting slots (IST)
 | Slot | YouTube `post_at` | Instagram `ig_post_at` |
 |---|---|---|
-| `evening` | 18:30 | 20:00 |
+| `global` | 05:30 next morning (7 PM New York, 4 PM LA, 11 AM Sydney) | 23:30 (1 PM New York, 6 PM London) |
 
-One Reel a day to start. A second slot is added only when the owner asks.
+Times favour the USA, Canada, UK and Australia (highest-paying viewers). US daylight saving starts 8 Mar 2027: then use 04:30 and 22:30 IST. One Reel a day to start. A second slot is added only when the owner asks.
 
 ## Where the scripts come from (owner approval first)
 Scripts and fact sheets are written in a **weekly batch** and approved by the owner in one go (accuracy rule).
@@ -41,8 +41,8 @@ No reply = it posts."**
 ## post.json format
 ```json
 {
- "slot": "evening", "breaking": false,
- "post_at": "YYYY-MM-DDT18:30:00+05:30", "ig_post_at": "YYYY-MM-DDT20:00:00+05:30",
+ "slot": "global", "breaking": false,
+ "post_at": "<next day>T05:30:00+05:30", "ig_post_at": "YYYY-MM-DDT23:30:00+05:30",
  "youtube_title": "Title Case, under 70 characters, no hashtags",
  "youtube_description": "<2 to 4 sentence summary>\n\nSources:\n• <Book Chapter:Verse>, King James Version\n• <reference source>\n\nAnimation, script and narration created with AI-assisted tools; reviewed by a human.\nVoice: Kokoro TTS. Music: <original / public-domain tune>.\nInstagram: @thelampandclay\n\n#<Topic> #<Topic> #Shorts",
  "youtube_tags": ["...", "Lamp and Clay"],
