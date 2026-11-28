@@ -17,8 +17,19 @@ Scripts and fact sheets are written in a **weekly batch** and approved by the ow
 Approved scripts are listed in `APPROVED_SCRIPTS.md` (date, folder, title). **The daily task only builds scripts
 that are on that list.** If none is ready for a date, make nothing and tell the owner in one line.
 
-## Daily run (about 10:00 AM IST): make the day's Reels, soonest first
-For each approved script due in the next 36 hours that is not yet queued:
+## Weekly script batch (Saturday about 10:00 AM IST)
+1. Read `01-channel-plan.md` (calendar and section 2a: mix of teaching videos and story-first wisdom stories),
+   `APPROVED_SCRIPTS.md`, `posted/` and `queue/`. Plan the next 7 days that have no approved script.
+2. For each day write `0N-videoNN-<slug>.md` (script table + fact sheet + visual-respect checklist + packaging) in
+   the style of `05-video20-the-lost-sheep.md`. Check every verse word for word (bible-api.com KJV/WEB) and every
+   fact against a reputable source fetched today. Never invent quotes or facts; mark tradition vs Bible vs historians.
+3. Send the owner ONE message: a numbered list (date, title, one-line hook) with the files, and
+   "Reply approve all, approve 1,3,5, or tell me what to change." Then stop and wait.
+4. When the owner approves, add those rows to `APPROVED_SCRIPTS.md` (date, folder, title, approval date), commit and push.
+
+## Daily run (about 9:00 AM IST): make today's Reel
+Today's Reel posts on Instagram at 23:30 IST today and on YouTube at 05:30 IST tomorrow.
+For each approved script due today or tomorrow that is not yet queued (soonest first):
 
 1. **Build** `videos/<NN>-<slug>/`: `script.json` → `tts.py build` → `music.py` → loudnorm `audio.wav` →
    `scene.html` (reuse the tested characters and sets in `lib/clay3d.js`; medium shots for bearded figures) →
