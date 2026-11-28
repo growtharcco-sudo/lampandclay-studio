@@ -20,3 +20,5 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           SKIP_YT: ${{ inputs.skip_youtube }}
         run: python tools/deep_check.py
+
+# registered 2026-11-28

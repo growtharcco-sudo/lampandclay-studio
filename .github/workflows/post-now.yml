@@ -40,3 +40,5 @@ jobs:
           if [ "$(cat .changed 2>/dev/null)" = "1" ]; then python poster/media_branch.py prune; fi
       - if: steps.post.outcome == 'failure'
         run: exit 1
+
+# registered 2026-11-28

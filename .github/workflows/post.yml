@@ -66,3 +66,5 @@ jobs:
       - name: Fail loudly so GitHub emails you
         if: steps.post.outcome == 'failure'
         run: exit 1
+
+# registered 2026-11-28
