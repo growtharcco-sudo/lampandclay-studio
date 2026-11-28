@@ -1,0 +1,24 @@
+name: Render speed test (cloud, no GPU)
+on: workflow_dispatch
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: npm ci --silent
+      - run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg >/dev/null
+      - name: Render 2 seconds of Day 1 (60 frames)
+        env: { CHROME_PATH: /usr/bin/google-chrome }
+        run: |
+          START=$(date +%s)
+          node render.mjs videos/01-what-is-advent/scene.html 2 /tmp/test.mp4
+          END=$(date +%s); echo "RENDER_SECONDS_FOR_60_FRAMES=$((END-START))"
+          ffprobe -v error -show_entries format=duration -of compact /tmp/test.mp4
+      - name: Stills for a visual check
+        env: { CHROME_PATH: /usr/bin/google-chrome }
+        run: node render.mjs videos/01-what-is-advent/scene.html 53 --stills 12,40 --outdir /tmp/stills
+      - uses: actions/upload-artifact@v4
+        with: { name: cloud-render-test, path: "/tmp/stills/*.png" }
