@@ -129,7 +129,7 @@ function placeStaff(fig, staff, armIdx = 0) {
   const hp = new THREE.Vector3(); fig.arms[armIdx].userData.hand.getWorldPosition(hp);
   staff.position.set(hp.x, 0, hp.z); staff.rotation.y = fig.group.rotation.y;
 }
-function animFlock(t) { H.flock.forEach((s, i) => (s.children[0].position.y = 0.01 * Math.sin(t * 1.5 + s.userData.ph))); }
+function animFlock(t) { H.flock.forEach((s) => (s.position.y = 0.01 * Math.max(0, Math.sin(t * 1.5 + s.userData.ph)))); } // whole sheep breathes (moving only one wool ball made it sink to the ground)
 const lostLedge = new THREE.Vector3(-4.8, 0.9, -8.8), lostFound = new THREE.Vector3(-3.2, 0, -7.2), pEnd = new THREE.Vector3(-2.6, 0, -6.4);
 const tmp = new THREE.Vector3();
 const L = (fig, x, y, z) => fig.group.localToWorld(new THREE.Vector3(x, y, z)).toArray(); // point in the figure's own frame (front = +z)
@@ -149,7 +149,7 @@ function updateHills(t, mode) {
   if (mode === 'hook') {
     hillsMode('dusk');
     shep.group.position.set(0.9, 0, 0.35); shep.group.rotation.y = -0.5;
-    walkers.forEach((w, i) => { w.visible = true; const x = -1.4 + (t * 1.05 - i * 0.95); w.position.set(x + 1.9, 0, 1.35 + (i % 2) * 0.08); w.rotation.y = 0; w.children[0].position.y = 0.02 * Math.abs(Math.sin(t * 9 + i)); });
+    walkers.forEach((w, i) => { w.visible = true; const x = -1.4 + (t * 1.05 - i * 0.95); w.position.set(x + 1.9, 0, 1.35 + (i % 2) * 0.08); w.rotation.y = 0; w.position.y = 0.02 * Math.abs(Math.sin(t * 9 + i)); });
     shep.arms[0].rotation.set(-1.1, 0, -0.3);
     const tFace = F('missing', 'One') - 0.5;
     shep.head.rotation.set(0.25 * (1 - ramp(t, tFace, tFace + 0.4)), 0, 0);
@@ -200,7 +200,7 @@ function updateHills(t, mode) {
     staff.visible = false;
     const tLift = F('found', 'he lays') - 0.2, kneel = ramp(t, B.found, B.found + 0.5) * (1 - ramp(t, tLift + 0.9, tLift + 1.4));
     shep.group.position.y = -0.22 * kneel; shep.group.rotation.x = 0.12 * kneel;
-    const lift = easeInOut((t - (tLift - 0.3)) / 0.65); // finished before the cut to his face
+    const tCut = tLift - 0.3, lift = t >= tCut ? 1 : 0; // hard cut: sheep in the lamplight, then already on his shoulders (never floating)
     const tq = new THREE.Quaternion(), k = carryTarget(shep, tmp, tq);
     lost.position.lerpVectors(lostFound, tmp, lift); lost.position.y += 0.25 * Math.sin(Math.PI * clamp(lift)); // lifted up and over
     lost.quaternion.setFromEuler(new THREE.Euler(0, -0.6, 0)).slerp(tq, clamp(lift)); lost.scale.setScalar(lerp(0.95, k, clamp(lift)));
@@ -208,10 +208,10 @@ function updateHills(t, mode) {
     shep.head.rotation.set(0.25 * (1 - lift), 0, 0);
     const hp = new THREE.Vector3(); shep.head.getWorldPosition(hp);
     applyShot(H.cam, [
-      { t0: B.found, t1: tLift + 0.4, pos: [L(shep, 1.9, 1.2, 1.6), L(shep, 1.8, 1.15, 1.45)], look: [[lostFound.x, 0.45, lostFound.z], [lostFound.x, 0.55, lostFound.z]], fov: 40 },
-      { t0: tLift + 0.4, t1: B.village, pos: [L(shep, 0.7, 2.15, 2.3), L(shep, 0.65, 2.1, 2.1)], look: [L(shep, 0, 1.28, -0.12), L(shep, 0, 1.3, -0.12)], fov: 40 }, // front, a little above: face and the sheep across his shoulders
+      { t0: B.found, t1: tCut, pos: [L(shep, 1.9, 1.2, 1.6), L(shep, 1.8, 1.15, 1.45)], look: [[lostFound.x, 0.45, lostFound.z], [lostFound.x, 0.55, lostFound.z]], fov: 40 },
+      { t0: tCut, t1: B.village, pos: [L(shep, 0.7, 2.15, 2.3), L(shep, 0.65, 2.1, 2.1)], look: [L(shep, 0, 1.28, -0.12), L(shep, 0, 1.3, -0.12)], fov: 40 }, // front, a little above: face and the sheep across his shoulders
     ], t);
-    exposure = 1.5; bloom = 0.45; dof = t < tLift + 0.4 ? { target: lostFound, aperture: 0.0025 } : null; // no blur on the carry close-up
+    exposure = 1.5; bloom = 0.45; dof = t < tCut ? { target: lostFound, aperture: 0.0025 } : null; // no blur on the carry close-up
   } else if (mode === 'dawn') {
     hillsMode('dawn');
     lost.position.set(0.9, 0, -2.2); lost.rotation.y = -0.4;
@@ -234,7 +234,7 @@ function updateHills(t, mode) {
     hillsMode('dawn');
     H.key.intensity = 0.6; H.hemi.intensity = 0.35;
     const u = clamp((t - B.close) / (B.end - B.close));
-    shep.group.position.set(lerp(-1.2, -0.4, u), 3.25, -24); shep.group.rotation.y = Math.PI / 2;
+    shep.group.position.set(lerp(-1.2, -0.4, u), 3.25, -24); shep.group.rotation.y = Math.PI / 2 + 0.75; // walking on, turned a little away: we see the back of his cloth and the sheep
     carryPose(shep); placeCarried(shep, lost); // silhouette: sheep across his shoulders
     staff.visible = false;
     applyShot(H.cam, [{ t0: B.close, t1: B.end, pos: [[-0.8, 2.6, -15.5], [-0.75, 2.65, -16.2]], look: [[-0.8, 4.0, -24], [-0.75, 4.0, -24]], fov: 30 }], t);
