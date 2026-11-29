@@ -90,9 +90,9 @@ function updateHook(t) {
 function buildWord() {
   const scene = new THREE.Scene(); scene.background = C.gradientTexture([[0, '#0b1030'], [1, '#2a2050']]);
   scene.add(C.stars(700, 60, 33, -1));
-  const a = C.buildTile('Christmas', 0.3), b = C.buildTile('Christ’s Mass', 0.26, { plate: '#fff3d6' }), y = C.buildTile('1000 years ago', 0.24, { plate: '#fff3d6' });
+  const a = C.buildTile('Christmas', 0.3), b = C.buildTile('Christ’s Mass', 0.26, { plate: '#fff3d6' }), y = C.buildTile('About 1,000 years ago', 0.2, { plate: '#fff3d6' });
   scene.add(a, b, y);
-  const fh = C.halo(2.2, 'rgba(255,225,150,0.5)', 'rgba(255,190,90,0)'); fh.position.set(0, 0.9, -0.3); scene.add(fh);
+  const tileL = new THREE.PointLight(0xffc070, 0.7, 4, 1.6); tileL.position.set(0, 2.4, 1.8); scene.add(tileL); // warm light on the tiles themselves (no glow disc)
   scene.add(new THREE.HemisphereLight(0xcfd8ff, 0x302040, 0.7));
   const key = new THREE.DirectionalLight(0xfff0dc, 2.2); key.position.set(3, 3, 5); scene.add(key);
   const rim = new THREE.DirectionalLight(0xffc890, 1.5); rim.position.set(-4, 2, -3); scene.add(rim);
@@ -127,8 +127,8 @@ function buildNativity() {
   const r = C.rng(41);
   for (let i = 0; i < 70; i++) scene.add(mesh(capsule(0.01, 0.14), clay('#d9b45a'), { pos: [(r() - 0.5) * 3, 0.01, (r() - 0.5) * 2], rot: [Math.PI / 2, 0, r() * 3], shadow: false }));
   const mg = C.buildMangerWithBaby(); scene.add(mg.group);
-  const mary = C.buildFigure({ h: 0.66, skin: '#9c6a45', robe: '#3f6fb5', trim: '#2c4f8a', cover: '#f6f2ea', band: null, sash: '#f0ebe0', beard: null, eyesDown: true, seed: 9, faceGap: 1.9, drape: [[0.254, 0.02], [0.262, -0.14], [0.285, -0.27], [0.31, -0.37]] });
-  mary.group.position.set(-0.5, 0, 0.35); mary.group.rotation.y = 0.25; scene.add(mary.group);
+  const mary = C.buildFigure({ h: 0.66, skin: '#9c6a45', robe: '#3f6fb5', trim: '#2c4f8a', cover: '#f6f2ea', band: null, sash: '#f0ebe0', beard: null, adult: true, cheeks: false, seed: 9, faceGap: 1.9, drape: [[0.254, 0.02], [0.262, -0.14], [0.285, -0.27], [0.31, -0.37]] });
+  mary.group.position.set(-0.5, 0, 0.35); mary.group.rotation.y = 0.4; scene.add(mary.group);
   mary.arms[0].rotation.set(-0.8, 0, 0.42); mary.arms[1].rotation.set(-0.8, 0, -0.42); // hands gently clasped
   const joseph = C.buildFigure({ h: 1, skin: '#8d5f3e', robe: '#6b4a2e', trim: '#4a3220', cover: '#cbb48e', band: '#5a3e26', beard: '#2a1d14', eyesDown: true, seed: 13 });
   joseph.group.position.set(0.62, 0, -0.42); joseph.group.rotation.y = -0.8; scene.add(joseph.group);
@@ -246,19 +246,27 @@ function buildEnd() {
   const scene = new THREE.Scene(); scene.background = C.gradientTexture([[0, '#fff3dc'], [0.6, '#f6d79e'], [1, '#e9a860']]);
   scene.add(mesh(new THREE.CylinderGeometry(2.2, 2.2, 0.1, 64), clay('#d9a86a'), { pos: [0, -0.05, 0] }));
   const lumi = C.buildLumi(); scene.add(lumi.group);
-  const book = C.buildBook(); book.scale.setScalar(0.48); scene.add(book);
+  const book = C.buildBook(); book.scale.setScalar(0.48); book.visible = false; scene.add(book);
+  const lan = C.buildLantern(); lan.group.scale.setScalar(0.42); lan.group.position.y = -0.76 * 0.42 + 0.03; // ring sits in the hand
+  const holder = new THREE.Group(); holder.add(lan.group); lumi.arms[0].userData.hand.add(holder); lan.holder = holder; // Lumi carries the lantern in her right hand
   const tiles = NAMES.map((n) => { const tl = C.buildTile(n, 0.15); scene.add(tl); return tl; });
   scene.add(new THREE.HemisphereLight(0xfff0dd, 0x7a5030, 0.9));
   const key = new THREE.DirectionalLight(0xffe6c8, 2.2); key.position.set(2, 4, 4); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
   Object.assign(key.shadow.camera, { left: -2.5, right: 2.5, top: 3, bottom: -1 }); scene.add(key);
-  return { scene, cam: C.camera(), lumi, book, tiles };
+  return { scene, cam: C.camera(), lumi, book, tiles, lan };
 }
 const endc = buildEnd();
 const ctaPill = pill('Favorite part? Comment 💬', 'cta');
 function updateEnd(t) {
   const { lumi, book, tiles } = endc;
   lumi.setMouth(lumiMouth(t)); lumi.setBlink(C.blink(t, 2));
-  lumi.arms[0].rotation.set(-1.24, 0, 0.08); lumi.arms[1].rotation.set(-1.24, 0, -0.08);
+  const fT = F('end', 'follow'), wave = ramp(t, fT - 0.5, fT);
+  lumi.arms[0].rotation.set(-0.55, 0, -0.75); // right arm out to the side a little, lantern held beside her
+  lumi.arms[1].rotation.set(0, 0, 0.12 + wave * (2.5 + 0.25 * Math.sin(t * 9))); // waves at "follow"
+  endc.lan.holder.rotation.set(0.55, 0, 0.75); // cancel the arm's tilt so the lantern hangs straight down
+  endc.lan.group.rotation.y = 0.5 + 0.1 * Math.sin(t * 0.8);
+  const pulse = 0.5 * ramp(t, B[4], B[4] + 0.6) + 0.9 * ramp(t, fT - 0.3, fT + 0.5) * (0.85 + 0.15 * Math.sin(t * 5)); // warm pulse at the call to action
+  C.flicker(endc.lan.flame, t, 8); endc.lan.light.intensity = 0.5 + 0.7 * pulse; endc.lan.flame.scale.setScalar(1 + 0.35 * pulse);
   lumi.head.rotation.set(0.05 + 0.06 * Math.sin(t * 2.2) * ramp(t, B[4], B[4] + 1), 0.08 * Math.sin(t * 0.8), 0);
   book.position.set(0, 0.705 + 0.01 * Math.sin(t * 1.5), 0.36); book.rotation.set(1.2, 0, 0);
   tiles.forEach((tl, i) => {
@@ -268,7 +276,7 @@ function updateEnd(t) {
     tl.visible = false;
   });
   applyShot(endc.cam, [{ t0: B[4], t1: TOTAL, pos: [[0.05, 1.05, 4.0], [0.05, 1.0, 3.6]], look: [[0.05, 0.9, 0], [0.05, 0.9, 0]], fov: 38 }], t);
-  return { exposure: 1.0, bloom: 0.3 };
+  return { exposure: 1.0, bloom: 0.3 + 0.12 * pulse };
 }
 
 // ======================= MASTER =======================
@@ -280,7 +288,7 @@ window.renderAt = (t) => {
   const [obj, upd] = scenes[i];
   const opts = upd(t);
   R.render(obj.scene, obj.cam, opts);
-  let fade = ramp(t, TOTAL - 0.6, TOTAL);
+  let fade = 0; // hold the bright end card to the last frame
   for (let k = 1; k < B.length; k++) fade = Math.max(fade, 1 - Math.abs(t - B[k]) / 0.22);
   fadeEl.style.opacity = String(clamp(fade));
   logoEl.style.opacity = String(ramp(t, B[4] + 0.2, B[4] + 0.8));

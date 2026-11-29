@@ -17,7 +17,12 @@ BOT = ("lampandclay-bot", "lampandclay-bot@users.noreply.github.com")
 
 
 def sh(*a, cwd=None, check=True):
-    return subprocess.run(a, cwd=cwd, check=check, text=True, capture_output=True)
+    r = subprocess.run(a, cwd=cwd, text=True, capture_output=True)
+    if check and r.returncode:                          # show git's own reason, with any token hidden
+        err = r.stderr.strip()[-600:]
+        tok = os.environ.get("GITHUB_TOKEN")
+        raise SystemExit(f"{' '.join(a[:3])} failed: {err.replace(tok, '***') if tok else err}")
+    return r
 
 
 def _url():
@@ -53,7 +58,12 @@ def _publish(tmp):
     sh("git", "config", "user.email", BOT[1], cwd=tmp)
     sh("git", "add", "-A", cwd=tmp)
     sh("git", "commit", "-q", "-m", "media queue", "--allow-empty", cwd=tmp)
-    sh("git", "push", "-q", "-f", url, "media", cwd=tmp)
+    for i in range(3):                                  # large pushes sometimes drop on the first try
+        r = sh("git", "push", "-q", "-f", url, "media", cwd=tmp, check=(i == 2))
+        if r.returncode == 0:
+            break
+        print("push failed, retrying:", r.stderr.strip()[-200:])
+        time.sleep(15)
 
 
 def add(vid, video, cover):

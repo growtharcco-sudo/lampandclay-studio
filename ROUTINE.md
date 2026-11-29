@@ -45,6 +45,9 @@ US daylight saving starts 8 Mar 2027 and ends 7 Nov 2027: in that period use 22:
    3. `ffmpeg -i videos/<folder>/mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=7 -ar 48000 videos/<folder>/audio.wav`
    4. `scene.html`: copy the closest previous scene and adapt it. Use medium shots for bearded figures.
       Captions sit below mouths, and pills never cover faces.
+      Tested parts that already passed review (copy them, don't rebuild): the end card from
+      `videos/03-the-word-christmas/scene.html` (`buildEnd`/`updateEnd`: Lumi holds the lantern in her hand, glow pulse
+      at "follow"); Mary from the same file (`adult: true, cheeks: false`, no `eyesDown`, `rotation.y = 0.4`).
    5. Visual QA: `node render.mjs videos/<folder>/scene.html <secs> --stills <every 1.5 s> --outdir videos/<folder>/qa`.
       Read the stills as one contact sheet (ffmpeg tile) plus full-resolution crops of every face, and fix every
       `00-format-rules.md` Visual QA item.

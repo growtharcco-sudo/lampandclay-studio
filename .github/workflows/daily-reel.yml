@@ -37,9 +37,9 @@ jobs:
       - name: Python packages (CPU-only torch for the Kokoro voice)
         run: |
           pip install -q torch --index-url https://download.pytorch.org/whl/cpu
-          pip install -q "kokoro>=0.9.4" soundfile numpy scipy faster-whisper requests google-api-python-client google-auth
+          pip install -q "kokoro>=0.9.4" soundfile numpy scipy faster-whisper "av<19" requests google-api-python-client google-auth
       - uses: actions/cache@v4
-        with: { path: ~/.cache/huggingface, key: hf-models-v1 }
+        with: { path: ~/.cache/huggingface, key: hf-models-v2 }   # v2: also keeps the Whisper model the reviewer uses
       - name: Git identity
         run: git config user.name lampandclay-bot && git config user.email lampandclay-bot@users.noreply.github.com
       - name: Smoke test (voice + 2 s render)
