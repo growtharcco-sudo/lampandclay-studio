@@ -34,6 +34,8 @@ US daylight saving starts 8 Mar 2027 and ends 7 Nov 2027: in that period use 22:
    - Label every claim: "The Bible says" / "Christian tradition holds" / "Historians think". Never invent quotes,
      statistics, miracles, names or "secret facts". If something can't be verified, cut it.
    - Non-denominational. Jesus never speaks words that aren't in the Gospels. God the Father is never a person.
+   - Never say "today", "tonight", "tomorrow" or "this week" in narration, captions or post text: viewers are in
+     other time zones and watch for weeks. Use fixed dates ("on Sunday, 29 November") or none.
    - 40 to 60 seconds of narration. Narrator `af_heart`. Lumi (`af_bella`, pitch 1.1) only in the hook and on the
      end card, never in a scene with Jesus, Mary or angels. About 1 in 4 Reels has no Lumi.
 4. **Script check (before animating):** call the `reel-reviewer` agent with the prompt
