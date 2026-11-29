@@ -22,7 +22,7 @@ US daylight saving starts 8 Mar 2027 and ends 7 Nov 2027: in that period use 22:
    (Reels made ahead of time on the Mac sit in `queue/`, so on those days the cloud does nothing and uses no credits.)
    **Held Reel first:** if there is an open GitHub issue titled `[held] <folder>` (`gh issue list --search "[held] in:title"`)
    and `videos/<folder>/` exists, finish that Reel today instead of a new topic: rebuild audio from its `script.json`,
-   fix the blockers listed in the issue and in `reviews/<folder>/`, then continue from step 5.5 (Visual QA) with up to
+   fix the blockers listed in the issue and in `reviews/<folder>/`, then continue from step 5.2 (a Reel made before the kit has no brief: write one first, step 5.1) with up to
    3 fresh review rounds. Set its times to today's slots (Instagram 23:30 today, YouTube 05:30 tomorrow). When it is
    queued, close the `[held]` issue with a comment. If it is still RED, comment on the issue and leave it open; the next
    day makes a new topic (a Reel gets at most one retry).
@@ -48,27 +48,29 @@ US daylight saving starts 8 Mar 2027 and ends 7 Nov 2027: in that period use 22:
 4. **Script check (before animating):** call the `reel-reviewer` agent with the prompt
    `Check the script and fact sheet in <file> only (no video yet): verify every quote and fact against primary sources and report BLOCKERS.`
    Fix every blocker. If a quote or fact still can't be verified, cut it.
-5. **Build** `videos/<NN>-<slug>/`:
-   1. `script.json` → `python tts.py build videos/<folder>/script.json af_heart videos/<folder>`
-   2. `python music.py videos/<folder> original` (or `veni` / `silent` for public-domain hymn tunes)
-   3. `ffmpeg -i videos/<folder>/mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=7 -ar 48000 videos/<folder>/audio.wav`
-   4. `scene.html`: copy the closest previous scene and adapt it. Use medium shots for bearded figures.
-      Captions sit below mouths, and pills never cover faces.
-      Tested parts that already passed review (copy them, don't rebuild): the end card from
-      `videos/03-the-word-christmas/scene.html` (`buildEnd`/`updateEnd`: Lumi holds the lantern in her hand, glow pulse
-      at "follow"); Mary from the same file (`adult: true, cheeks: false`, no `eyesDown`, `rotation.y = 0.4`).
-   5. Visual QA: `node render.mjs videos/<folder>/scene.html <secs> --stills <every 1.5 s> --outdir videos/<folder>/qa`.
-      Read the stills as one contact sheet (ffmpeg tile) plus full-resolution crops of every face, and fix every
-      `00-format-rules.md` Visual QA item.
-   6. Render the MP4: `node render.mjs videos/<folder>/scene.html <secs> videos/<folder>/LampAndClay_<NN>_<Title>.mp4 videos/<folder>/audio.wav`.
-      This takes about 50 minutes on the cloud machine, so render only once QA is clean.
-   7. Make `thumbnail.jpg` (a clean frame plus 2 big words, like earlier videos).
+5. **Build with the Reel kit** (saves usage: never hand-write a scene.html or scene coordinates):
+   1. Write the brief `briefs/<NN>-<slug>.json` (`id` = the video folder name). Templates:
+      `briefs/000_kit_example.json` (Day 3) and `briefs/000_kit_test_all_kinds.json` (every scene kind).
+      One beat per spoken phrase; a beat with `show` starts a scene. Kinds and fields are listed at the top of
+      `pipeline/kit.py`: `hook_book`, `tiles`, `prophet`, `nativity`, `shepherds`, `end_card`. Put the post
+      text in `post` (format below). Choose topics whose scenes these kinds can tell; if a topic truly needs a set
+      the kit doesn't have, pick another topic for the daily run (new sets are made on the Mac, then added to the kit).
+   2. `python pipeline/kit.py briefs/<id>.json` writes `videos/<id>/` (script.json, kit.json, scene.html,
+      post.json). If it prints LAYOUT PROBLEMS, fix the brief (shorter text, a word that is really spoken) and rerun.
+   3. `python tts.py build videos/<id>/script.json af_heart videos/<id>`
+   4. `python music.py videos/<id> <music>` (`original`, or `veni` / `silent` for public-domain hymn tunes), then
+      `ffmpeg -i videos/<id>/mix.wav -af loudnorm=I=-14:TP=-1.5:LRA=7 -ar 48000 videos/<id>/audio.wav`
+   5. Visual check: `node render.mjs videos/<id>/scene.html --sheet` makes ONE image, `videos/<id>/sheet.png`
+      (frame 0, the end of every scene, the cover) and `thumbnail.jpg`. Read that one image once. Check: text
+      readable and inside the frame, verse labels match the script, the hook frame is bright, nothing covers a face.
+   6. Render the MP4: `node render.mjs videos/<id>/scene.html <secs> videos/<id>/LampAndClay_<NN>_<Title>.mp4 videos/<id>/audio.wav`
+      (`<secs>` = `duration` in `videos/<id>/timings.json`). About 50 minutes on the cloud machine.
 6. **Release gate:** call the `reel-reviewer` agent with only `Review videos/<folder>`. Fix every [BLOCKER],
    re-render, and use a fresh reviewer each round, at most 3 rounds. Still RED: queue nothing, and open an issue
    `[held] <folder>` listing what is left.
-7. **Post file:** `videos/<folder>/post.json` (format below). Run `python tools/check_post.py videos/<folder>/post.json` until it prints OK.
+7. **Post file:** `videos/<folder>/post.json` comes from the brief's `post` (format below). Run `python tools/check_post.py videos/<folder>/post.json` until it prints OK.
 8. **Queue:** `python tools/queue_video.py videos/<folder>`, then
-   `git add -A queue videos/<folder> reviews/<folder>/APPROVED.json 0*-video*.md && git commit -m "queue <folder>" && git pull --rebase && git push`,
+   `git add -A queue briefs videos/<folder> reviews/<folder>/APPROVED.json 0*-video*.md && git commit -m "queue <folder>" && git pull --rebase && git push`,
    then `gh workflow run post.yml` (pushes from Actions don't start it by themselves).
 9. **Tell the owner:** `gh issue create --title "[reel] <folder> <title>" --body "<...>"` with:
    - @growtharcco-sudo

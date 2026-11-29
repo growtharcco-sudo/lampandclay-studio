@@ -73,6 +73,8 @@ jobs:
           name: reel-work-${{ github.run_id }}
           path: |
             videos/*/stills*/**
+            videos/*/sheet.png
+            briefs/*.json
             reviews/**/REVIEW.md
             reviews/**/sheet_01.png
           if-no-files-found: ignore

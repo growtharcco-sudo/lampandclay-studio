@@ -19,3 +19,8 @@ reviews/*/_crops/
 reviews/*/REVIEW*.md
 # brand working files
 brand/youtube-banner-2560x1440.png
+
+# Reel kit: check sheets and test builds
+videos/*/sheet.png
+videos/*/_sheet/
+videos/000-*/

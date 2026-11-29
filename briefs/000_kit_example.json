@@ -1,0 +1,137 @@
+{
+ "id": "000-kit-example",
+ "title": "Is Christmas in the Bible?",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... is the word Christmas even in the Bible?",
+   "cap": "Wait… is the word Christmas even in the Bible?",
+   "pause": 0.6,
+   "lumi": true,
+   "show": {
+    "kind": "hook_book",
+    "tile": "Christmas?",
+    "pills": [
+     {
+      "text": "Is “Christmas” in the Bible? 🎄",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "answer",
+   "say": "Surprisingly, no. The word Christmas never appears in the Bible.",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Christmas"
+     },
+     {
+      "text": "Christ’s Mass",
+      "at": "English"
+     },
+     {
+      "text": "About 1,000 years ago",
+      "at": "thousand"
+     }
+    ]
+   }
+  },
+  {
+   "id": "origin",
+   "say": "It comes from Old English, and means Christ's Mass. It was first written down about a thousand years ago.",
+   "cap": "It comes from Old English, and means “Christ’s Mass.” It was first written down about a thousand years ago.",
+   "pause": 0.6
+  },
+  {
+   "id": "twice",
+   "say": "But the story behind it is there. In fact, the Bible tells it twice, in Matthew and in Luke.",
+   "show": {
+    "kind": "nativity",
+    "close_at": 2,
+    "pills": [
+     {
+      "text": "Luke 2:7 (KJV)",
+      "from": "And she"
+     }
+    ]
+   }
+  },
+  {
+   "id": "matthew",
+   "say": "Matthew tells it mostly through Joseph, and the wise men who came from the east."
+  },
+  {
+   "id": "luke",
+   "say": "Luke tells it mostly through Mary. He writes: And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger.",
+   "cap": "Luke tells it mostly through Mary. He writes: “And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger.”",
+   "pause": 0.6
+  },
+  {
+   "id": "shepherds",
+   "say": "And Luke says an angel told shepherds: For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+   "cap": "And Luke says an angel told shepherds: “For unto you is born this day in the city of David a Saviour, which is Christ the Lord.”",
+   "pause": 0.6,
+   "show": {
+    "kind": "shepherds",
+    "angel_at": "angel",
+    "quote_at": "For unto you",
+    "pills": [
+     {
+      "text": "Luke 2:11 (KJV)",
+      "from": "For unto you",
+      "to": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "close",
+   "say": "So Christmas is a later name, for the day many Christians celebrate that very story.",
+   "pause": 0.6
+  },
+  {
+   "id": "end",
+   "say": "What is your favorite part of the Christmas story? Comment below, and follow for all of Advent.",
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Favorite part? Comment 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "IS IT IN",
+   "THE BIBLE?"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-02T05:30:00+05:30",
+  "ig_post_at": "2026-12-01T23:30:00+05:30",
+  "youtube_title": "Is \"Christmas\" in the Bible? The Surprising Answer 🎄",
+  "youtube_description": "The word Christmas never appears in the Bible. It comes from Old English and means \"Christ's Mass\", first written down about a thousand years ago. But the story behind it is in the Bible, told twice: in Matthew and in Luke.\n\nSources:\n• Luke 2:7 and Luke 2:11, King James Version\n• Matthew 1:18-2:12 and Luke 1:26-2:20\n• Catholic Encyclopedia, \"Christmas\" (New Advent), on the origin of the word\n\nAngel shown with wings, following traditional Christian art.\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoices: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Christmas #BibleFacts #Shorts",
+  "youtube_tags": [
+   "Christmas",
+   "Is Christmas in the Bible",
+   "Luke 2",
+   "Matthew 1",
+   "Nativity",
+   "Advent",
+   "Bible facts",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Is the word \"Christmas\" in the Bible? 🎄\n\nSurprisingly, no. It comes from Old English and means \"Christ's Mass\", first written down about a thousand years ago. But the birth story behind it is in the Bible, told twice: in Matthew and in Luke (Luke 2:7, KJV).\n\nFollow @thelampandclay for a Bible story every day.\n\nWhat is your favorite part of the Christmas story?\n\n#lampandclay #Christmas #Advent #Nativity #BibleFacts"
+ }
+}

@@ -1,0 +1,134 @@
+{
+ "id": "000-kit-test-day2",
+ "title": "Unto Us a Child Is Born",
+ "music": "veni",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... a baby called, The Prince of Peace? Who is that?",
+   "cap": "Wait… a baby called \"The Prince of Peace\"? Who is that?",
+   "pause": 0.6,
+   "lumi": true,
+   "show": {
+    "kind": "hook_book",
+    "tile": "The Prince of Peace",
+    "pills": [
+     {
+      "text": "Who is “The Prince of Peace”? 👶✨",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "isaiah",
+   "say": "About seven hundred years before Jesus, Isaiah wrote:",
+   "cap": "About 700 years before Jesus, Isaiah wrote:",
+   "pause": 0.45,
+   "show": {
+    "kind": "prophet",
+    "read_at": 1,
+    "names": [
+     {
+      "text": "Wonderful",
+      "at": "Wonderful"
+     },
+     {
+      "text": "Counsellor",
+      "at": "Counsellor"
+     },
+     {
+      "text": "The mighty God",
+      "at": "mighty God"
+     },
+     {
+      "text": "The everlasting Father",
+      "at": "everlasting"
+     },
+     {
+      "text": "The Prince of Peace",
+      "at": "Prince of Peace"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Isaiah 9:6 (KJV)",
+      "from": 1,
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "verse",
+   "say": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
+   "cap": "\"For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.\"",
+   "pause": 0.75
+  },
+  {
+   "id": "nativity",
+   "say": "Christians believe this promise came true in Jesus, born in Bethlehem.",
+   "pause": 0.6,
+   "show": {
+    "kind": "nativity"
+   }
+  },
+  {
+   "id": "shepherds",
+   "say": "When he was born, an angel appeared to shepherds at night and said: For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+   "cap": "When he was born, an angel appeared to shepherds at night and said: \"For unto you is born this day in the city of David a Saviour, which is Christ the Lord.\"",
+   "pause": 0.75,
+   "show": {
+    "kind": "shepherds",
+    "angel_at": "angel",
+    "quote_at": "For unto you",
+    "pills": [
+     {
+      "text": "Luke 2:11 (KJV)",
+      "from": "For unto you"
+     }
+    ]
+   }
+  },
+  {
+   "id": "merge",
+   "say": "Unto us... unto you. The promise is for everyone.",
+   "cap": "Unto us… unto you. The promise is for everyone.",
+   "pause": 0.6,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "unto us",
+      "plate": "gold"
+     },
+     {
+      "text": "unto you",
+      "at": "unto you"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "Which name means the most to you? Comment below, and follow for all of Advent.",
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Which name? Comment 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "WHO IS",
+   "THIS BABY?"
+  ]
+ }
+}
