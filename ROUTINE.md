@@ -19,6 +19,13 @@ US daylight saving starts 8 Mar 2027 and ends 7 Nov 2027: in that period use 22:
 
 ## Cloud daily run (GitHub Actions, about 07:00 IST)
 1. **One Reel a day.** If `queue/` already holds a Reel whose `ig_post_at` is today (IST), stop: say so in one line.
+   (Reels made ahead of time on the Mac sit in `queue/`, so on those days the cloud does nothing and uses no credits.)
+   **Held Reel first:** if there is an open GitHub issue titled `[held] <folder>` (`gh issue list --search "[held] in:title"`)
+   and `videos/<folder>/` exists, finish that Reel today instead of a new topic: rebuild audio from its `script.json`,
+   fix the blockers listed in the issue and in `reviews/<folder>/`, then continue from step 5.5 (Visual QA) with up to
+   3 fresh review rounds. Set its times to today's slots (Instagram 23:30 today, YouTube 05:30 tomorrow). When it is
+   queued, close the `[held]` issue with a comment. If it is still RED, comment on the issue and leave it open; the next
+   day makes a new topic (a Reel gets at most one retry).
 2. **Pick today's topic.**
    - Use the calendar in `01-channel-plan.md` for today's date if it has a row.
    - Otherwise use section 2a: alternate **teaching videos** (holidays, verses, Bible vs tradition, myths) and
