@@ -45,10 +45,38 @@ const pill = (txt, cls) => { const p = C.pill(txt, cls); p.dataset.base = 'trans
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 
 const SHEP = { h: 1, skin: '#a06e48', robe: '#8a6a48', trim: '#5a4430', cover: '#ddcfae', band: '#5a3e26', sash: '#6b5034', beard: null, adult: true, seed: 41, drape: false }; // cloth cap with a band, no side panels (they read as stiff boards and crossed the carried sheep)
-function carryPose(fig) { // the sheep rests over his left shoulder; that hand holds its legs, the other arm is relaxed
-  fig.arms[1].rotation.set(-1.45, 0, 0.42); fig.arms[0].rotation.set(-0.45, 0, -0.15); // hand holding the sheep's front legs at his shoulder
+// ---- carrying the sheep across his shoulders (Luke 15:5), with arms that bend at the elbow ----
+// The clay figures' own arms are one straight piece, so for the carry they are hidden and two-part arms are posed
+// instead: shoulder -> elbow -> hand, hands holding the sheep's legs in front of his chest.
+const _q = new THREE.Quaternion(), _up = new THREE.Vector3(0, 1, 0);
+function limb(m, a, b) { const d = new THREE.Vector3().subVectors(b, a), L = d.length(); m.position.addVectors(a, b).multiplyScalar(0.5); m.quaternion.setFromUnitVectors(_up, d.normalize()); m.scale.set(1, L / 0.3, 1); }
+function addCarryRig(fig) {
+  const robe = clay(SHEP.robe), skin = clay(SHEP.skin), rig = new THREE.Group(); fig.group.add(rig);
+  const arms = [-1, 1].map((sx) => {
+    const up = mesh(new THREE.CylinderGeometry(0.066, 0.066, 0.3, 16), robe), lo = mesh(new THREE.CylinderGeometry(0.062, 0.07, 0.3, 16), robe);
+    const el = mesh(sphere(0.068, 16), robe), sh = mesh(sphere(0.07, 16), robe), hand = mesh(sphere(0.058, 14), skin);
+    rig.add(up, lo, el, sh, hand); return { sx, up, lo, el, sh, hand };
+  });
+  rig.visible = false; fig.carry = { rig, arms };
 }
-function carryPos(fig, out) { return fig.group.localToWorld(out.set(0.27, 0.93, 0.1)); } // on his left shoulder, front legs at his hand
+const CARRY = { pivot: new THREE.Vector3(0, 1.23, -0.16), scale: 1.32 }; // sheep body centre behind his neck
+function carryPose(fig) { // hide the straight arms, pose the bent ones: elbows out and down, hands at the sheep's legs
+  fig.arms.forEach((a) => (a.visible = false)); fig.carry.rig.visible = true;
+  for (const A of fig.carry.arms) {
+    const S = new THREE.Vector3(0.22 * A.sx, 1.15, 0.02), H = new THREE.Vector3(0.16 * A.sx, 1.18, 0.17);
+    const E = new THREE.Vector3(0.33 * A.sx, 1.0, 0.16); // elbow
+    limb(A.up, S, E); limb(A.lo, E, H); A.el.position.copy(E); A.sh.position.copy(S); A.hand.position.copy(H);
+  }
+}
+function uncarry(fig) { fig.arms.forEach((a) => (a.visible = true)); if (fig.carry) fig.carry.rig.visible = false; }
+const _m = new THREE.Matrix4(), _m2 = new THREE.Matrix4(), _s = new THREE.Vector3();
+function carryTarget(fig, pos, quat) { // across the shoulders: length side to side, legs rolled forward over his shoulders
+  fig.group.updateMatrixWorld(true);
+  _m.copy(fig.group.matrixWorld).multiply(_m2.makeTranslation(CARRY.pivot.x, CARRY.pivot.y, CARRY.pivot.z))
+    .multiply(_m2.makeRotationX(-1.15)).multiply(_m2.makeScale(CARRY.scale, CARRY.scale, CARRY.scale)).multiply(_m2.makeTranslation(-0.04, -0.3, 0));
+  _m.decompose(pos, quat, _s); return _s.x;
+}
+function placeCarried(fig, sheep) { const k = carryTarget(fig, sheep.position, sheep.quaternion); sheep.scale.setScalar(k); }
 
 // ======================= HILLS (dusk / night / dawn) =======================
 const SKY = {
@@ -75,7 +103,7 @@ function buildHills() {
   // counting sheep that walk past the staff
   const walkers = []; for (let i = 0; i < 5; i++) { const s = C.buildSheep(300 + i); s.rotation.y = 0; scene.add(s); walkers.push(s); }
   const lost = C.buildSheep(7); lost.scale.setScalar(0.95); scene.add(lost);
-  const shep = C.buildFigure(SHEP); scene.add(shep.group);
+  const shep = C.buildFigure(SHEP); scene.add(shep.group); addCarryRig(shep);
   const staff = C.buildStaff(); scene.add(staff);
   const lamp = C.buildOilLamp(0); lamp.position.set(0.04, -0.06, 0.04); shep.arms[1].userData.hand.add(lamp);
   const groundLamp = C.buildOilLamp(0); scene.add(groundLamp);
@@ -110,7 +138,7 @@ function updateHills(t, mode) {
   animFlock(t);
   const { shep, staff, lamp, groundLamp, lost, walkers, spot } = H;
   shep.setBlink(C.blink(t, 4, 3.9));
-  shep.group.rotation.set(0, 0, 0); shep.group.position.set(0, 0, 0); shep.group.visible = true;
+  shep.group.rotation.set(0, 0, 0); shep.group.position.set(0, 0, 0); shep.group.visible = true; uncarry(shep); lost.scale.setScalar(0.95); lost.quaternion.identity();
   shep.arms[0].rotation.set(-0.5, 0, -0.12); shep.arms[1].rotation.set(-0.15, 0, 0.15);
   shep.head.rotation.set(0, 0, 0);
   staff.visible = true; lamp.visible = false; lamp.userData.light.intensity = 0; groundLamp.visible = false; groundLamp.userData.light.intensity = 0;
@@ -172,18 +200,18 @@ function updateHills(t, mode) {
     staff.visible = false;
     const tLift = F('found', 'he lays') - 0.2, kneel = ramp(t, B.found, B.found + 0.5) * (1 - ramp(t, tLift + 0.9, tLift + 1.4));
     shep.group.position.y = -0.22 * kneel; shep.group.rotation.x = 0.12 * kneel;
-    const lift = easeInOut((t - tLift) / 1.0);
-    carryPos(shep, tmp);
-    lost.position.lerpVectors(lostFound, tmp, lift);
-    lost.rotation.set(0, lerp(-0.6, shep.group.rotation.y - Math.PI / 2, lift), 0);
-    if (lift > 0.02) { carryPose(shep); } else { shep.arms[0].rotation.set(-0.9, 0, -0.2); shep.arms[1].rotation.set(-0.9, 0, 0.2); } // near arm stays low so it never crosses his face
+    const lift = easeInOut((t - (tLift - 0.3)) / 0.65); // finished before the cut to his face
+    const tq = new THREE.Quaternion(), k = carryTarget(shep, tmp, tq);
+    lost.position.lerpVectors(lostFound, tmp, lift); lost.position.y += 0.25 * Math.sin(Math.PI * clamp(lift)); // lifted up and over
+    lost.quaternion.setFromEuler(new THREE.Euler(0, -0.6, 0)).slerp(tq, clamp(lift)); lost.scale.setScalar(lerp(0.95, k, clamp(lift)));
+    if (lift > 0.02) carryPose(shep); else { shep.arms[0].rotation.set(-0.9, 0, -0.2); shep.arms[1].rotation.set(-0.9, 0, 0.2); } // reaching down to the sheep
     shep.head.rotation.set(0.25 * (1 - lift), 0, 0);
     const hp = new THREE.Vector3(); shep.head.getWorldPosition(hp);
     applyShot(H.cam, [
       { t0: B.found, t1: tLift + 0.4, pos: [L(shep, 1.9, 1.2, 1.6), L(shep, 1.8, 1.15, 1.45)], look: [[lostFound.x, 0.45, lostFound.z], [lostFound.x, 0.55, lostFound.z]], fov: 40 },
       { t0: tLift + 0.4, t1: B.village, pos: [L(shep, 0.7, 2.15, 2.3), L(shep, 0.65, 2.1, 2.1)], look: [L(shep, 0, 1.28, -0.12), L(shep, 0, 1.3, -0.12)], fov: 40 }, // front, a little above: face and the sheep across his shoulders
     ], t);
-    exposure = 1.5; bloom = 0.45; dof = { target: t < tLift + 0.4 ? lostFound : hp, aperture: 0.0025 };
+    exposure = 1.5; bloom = 0.45; dof = t < tLift + 0.4 ? { target: lostFound, aperture: 0.0025 } : null; // no blur on the carry close-up
   } else if (mode === 'dawn') {
     hillsMode('dawn');
     lost.position.set(0.9, 0, -2.2); lost.rotation.y = -0.4;
@@ -207,8 +235,7 @@ function updateHills(t, mode) {
     H.key.intensity = 0.6; H.hemi.intensity = 0.35;
     const u = clamp((t - B.close) / (B.end - B.close));
     shep.group.position.set(lerp(-1.2, -0.4, u), 3.25, -24); shep.group.rotation.y = Math.PI / 2;
-    shep.arms[0].rotation.set(-2.45, 0, -0.45); shep.arms[1].rotation.set(-2.45, 0, 0.45); // silhouette: sheep across both shoulders
-    shep.group.localToWorld(tmp.set(0, 1.14, -0.26)); lost.position.copy(tmp); lost.rotation.set(0, shep.group.rotation.y + Math.PI / 2, 0);
+    carryPose(shep); placeCarried(shep, lost); // silhouette: sheep across his shoulders
     staff.visible = false;
     applyShot(H.cam, [{ t0: B.close, t1: B.end, pos: [[-0.8, 2.6, -15.5], [-0.75, 2.65, -16.2]], look: [[-0.8, 4.0, -24], [-0.75, 4.0, -24]], fov: 30 }], t);
     H.sun.position.set(1.2, 4.6, -45); H.sunH.position.copy(H.sun.position); H.sunH.scale.setScalar(22);
@@ -225,7 +252,7 @@ function buildVillage() {
   const spots = [[-2.6, -2.2], [-0.6, -3.2], [1.6, -2.4], [3.4, -3.6], [-3.8, -4.6], [0.8, -5.6]];
   spots.forEach(([x, z], i) => { const hs = C.buildHouse(1.3 + r() * 0.5, 0.95 + r() * 0.3, 1.0, cols[i % 4], 500 + i, false); hs.position.set(x, 0, z); hs.rotation.y = (r() - 0.5) * 0.3; scene.add(hs); });
   scene.add(C.hills([[-10, -18, 12, 3, 6, '#9a926c'], [10, -20, 12, 3.6, 7, '#8e8a62']]));
-  const shep = C.buildFigure(SHEP); scene.add(shep.group);
+  const shep = C.buildFigure(SHEP); scene.add(shep.group); addCarryRig(shep);
   const carried = C.buildSheep(7); carried.scale.setScalar(0.95); scene.add(carried);
   const nb = [
     C.buildFigure({ h: 0.95, skin: '#9c6a45', robe: '#a0603e', trim: '#6e3f28', cover: '#efe6d4', band: null, sash: '#e0c58e', beard: null, seed: 51 }),
@@ -244,7 +271,7 @@ function updateVillage(t) {
   const { shep, carried, nb } = VL;
   const u = clamp((t - B.village) / 2.6);
   shep.group.position.set(lerp(-0.6, 0.0, u), 0.02 * Math.abs(Math.sin(t * 6)) * (u < 1 ? 1 : 0), lerp(1.6, 1.0, u)); shep.group.rotation.y = 0.25; // arriving home, facing us
-  carryPose(shep); carryPos(shep, tmp); carried.position.copy(tmp); carried.rotation.set(0, shep.group.rotation.y - Math.PI / 2, 0); // its face toward us, beside his
+  carryPose(shep); placeCarried(shep, carried); // across his shoulders, hands holding its legs
   shep.setBlink(C.blink(t, 4, 3.9));
   const tCall = F('home', 'Rejoice') - 0.6;
   nb.forEach((f, i) => {
@@ -363,8 +390,8 @@ window.renderAt = (t) => {
   logoEl.style.opacity = String(ramp(t, B.end + 0.2, B.end + 0.8));
   logoEl.style.transform = `translateX(-50%) scale(${0.9 + 0.1 * backOut(clamp((t - B.end - 0.2) / 0.5))})`;
   OV.update(t);
-  const closeUp = t > F('missing', 'One') - 0.5 && t < B.hills; // the hook face close-up
-  document.querySelector('.caption').style.top = closeUp ? '1420px' : '1165px';
+  const closeUp = (t > F('missing', 'One') - 0.5 && t < B.hills) || (t >= B.village && t < B.dawn); // face close-up and the village (captions under the sheep)
+  document.querySelector('.caption').style.top = closeUp ? '1450px' : '1165px';
   for (const [el, a, b] of pills) C.show(el, t, a(), b());
   C.show(ctaPill, t, S('end').start, TOTAL + 1); // stays on to the last frame
 };
