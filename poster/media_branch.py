@@ -37,8 +37,17 @@ def _url():
 def _checkout():
     url = _url()
     tmp = tempfile.mkdtemp()
-    r = sh("git", "clone", "--depth", "1", "--branch", "media", url, tmp, check=False)
-    if r.returncode:                                    # first run: no media branch yet
+    for i in range(4):
+        r = sh("git", "clone", "--depth", "1", "--branch", "media", url, tmp, check=False)
+        if r.returncode == 0:
+            return tmp
+        shutil.rmtree(tmp, ignore_errors=True); os.makedirs(tmp)
+        time.sleep(10)
+    # Never start an empty branch just because a download failed: that would wipe every queued video.
+    exists = sh("git", "ls-remote", "--heads", url, "media", check=False)
+    if exists.returncode or exists.stdout.strip():
+        raise SystemExit("could not download the media branch (it exists); stopping so nothing is wiped")
+    if True:                                            # first run ever: no media branch yet
         shutil.rmtree(tmp)
         os.makedirs(tmp)
         sh("git", "init", "-q", cwd=tmp)
