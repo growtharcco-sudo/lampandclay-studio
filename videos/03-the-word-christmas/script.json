@@ -1,0 +1,64 @@
+{
+  "title": "Is Christmas in the Bible?",
+  "lead": 0.35,
+  "gap": 0.55,
+  "tail": 2.2,
+  "lines": [
+    {
+      "id": "hook",
+      "speaker": "lumi",
+      "voice": "af_bella",
+      "speed": 1.0,
+      "pitch": 1.1,
+      "say": "Wait... is the word Christmas even in the Bible?",
+      "caption": "Wait… is the word Christmas even in the Bible?",
+      "pause_after": 0.6
+    },
+    {
+      "id": "answer",
+      "say": "Surprisingly, no. The word Christmas never appears in the Bible.",
+      "caption": "Surprisingly, no. The word Christmas never appears in the Bible.",
+      "pause_after": 0.5
+    },
+    {
+      "id": "origin",
+      "say": "It comes from Old English, and means Christ's Mass. It was first written down about a thousand years ago.",
+      "caption": "It comes from Old English, and means “Christ’s Mass.” It was first written down about a thousand years ago.",
+      "pause_after": 0.6
+    },
+    {
+      "id": "twice",
+      "say": "But the story behind it is there. In fact, the Bible tells it twice, in Matthew and in Luke.",
+      "caption": "But the story behind it is there. In fact, the Bible tells it twice, in Matthew and in Luke.",
+      "pause_after": 0.5
+    },
+    {
+      "id": "matthew",
+      "say": "Matthew tells it mostly through Joseph, and the wise men who came from the east.",
+      "caption": "Matthew tells it mostly through Joseph, and the wise men who came from the east.",
+      "pause_after": 0.5
+    },
+    {
+      "id": "luke",
+      "say": "Luke tells it mostly through Mary. He writes: And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger.",
+      "caption": "Luke tells it mostly through Mary. He writes: “And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger.”",
+      "pause_after": 0.6
+    },
+    {
+      "id": "shepherds",
+      "say": "And Luke says an angel told shepherds: For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+      "caption": "And Luke says an angel told shepherds: “For unto you is born this day in the city of David a Saviour, which is Christ the Lord.”",
+      "pause_after": 0.6
+    },
+    {
+      "id": "close",
+      "say": "So Christmas is a later name, for the day many Christians celebrate that very story.",
+      "caption": "So Christmas is a later name, for the day many Christians celebrate that very story.",
+      "pause_after": 0.6
+    },
+    {
+      "id": "end",
+      "say": "What is your favorite part of the Christmas story? Comment below, and follow for all of Advent."
+    }
+  ]
+}

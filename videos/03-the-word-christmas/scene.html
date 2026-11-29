@@ -1,0 +1,304 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Is Christmas in the Bible</title>
+<style>
+  html,body{margin:0;background:#000;overflow:hidden;width:1080px;height:1920px}
+  canvas{position:absolute;left:0;top:0}
+  #overlay{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-events:none;font-family:'Arial Rounded MT Bold','Arial Rounded MT',sans-serif}
+  .caption{position:absolute;left:70px;width:840px;top:1165px;text-align:center;font-size:66px;line-height:1.17;color:#fff;
+    -webkit-text-stroke:13px #1c1222;paint-order:stroke fill;text-shadow:0 6px 18px rgba(0,0,0,.45);transform-origin:50% 50%}
+  .caption .q{color:#ffd56a}
+  .pill{position:absolute;top:250px;left:490px;padding:16px 38px;background:rgba(255,248,235,.94);color:#3a2346;border-radius:60px;
+    font-size:48px;white-space:nowrap;border:5px solid #f2b84b;box-shadow:0 10px 30px rgba(0,0,0,.35);display:none}
+  .cta{top:1470px}
+  #fade{position:absolute;inset:0;background:#000;opacity:0}
+  #flash{position:absolute;inset:0;opacity:0;background:radial-gradient(circle at 50% 45%,#fffaf0 0%,#ffe6b0 45%,#f5b860 100%)}
+  #logo{position:absolute;top:190px;left:490px;transform:translateX(-50%);text-align:center;opacity:0;color:#4a2a5a}
+  #logo .name{font-size:104px;white-space:nowrap;-webkit-text-stroke:14px #fff6e6;paint-order:stroke fill;text-shadow:0 8px 20px rgba(120,60,0,.35)}
+  #logo .sub{font-size:40px;color:#7a4a1c;margin-top:4px;white-space:nowrap}
+  #logo .cross{width:22px;height:84px;background:#c98a2e;margin:0 auto 14px;position:relative;border-radius:6px}
+  #logo .cross:after{content:'';position:absolute;left:-20px;top:20px;width:62px;height:22px;background:#c98a2e;border-radius:6px}
+</style>
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<div id="flash"></div><div id="fade"></div>
+<div id="overlay"><div id="logo"><div class="cross"></div><div class="name">Lamp &amp; Clay</div><div class="sub">A new video every day of Advent</div></div></div>
+<script type="module">
+import * as C from '/lib/clay3d.js';
+const { THREE, clay, glow, mesh, sphere, rbox, applyShot, ramp, clamp, lerp, smooth, backOut, easeInOut } = C;
+
+let ready; window.sceneReady = new Promise((r) => (ready = r));
+const timings = await (await fetch('timings.json')).json();
+const R = C.createRenderer(document.body);
+document.body.insertBefore(R.renderer.domElement, document.body.firstChild);
+const OV = C.setupOverlay(timings);
+const envL = timings.envelope_lumi;
+const lumiMouth = (t) => envL[Math.min(envL.length - 1, Math.max(0, Math.floor(t * 30)))] || 0;
+const S = (id) => OV.seg(id); const F = (id, w) => OV.find(id, w).start;
+const TOTAL = timings.duration;
+// scene boundaries: hook | word (answer+origin) | nativity (twice, matthew, luke) | shepherds (+close) | end
+const mid = (a, b) => (S(a).end + S(b).start) / 2;
+const B = [0, mid('hook', 'answer'), mid('origin', 'twice'), mid('luke', 'shepherds'), mid('close', 'end')];
+const fadeEl = document.getElementById('fade'), logoEl = document.getElementById('logo');
+const NAMES = [];
+const pill = (txt, cls) => { const p = C.pill(txt, cls); p.dataset.base = 'translateX(-50%)'; return p; };
+
+// ======================= HOOK: Lumi with the storybook =======================
+function buildHook() {
+  const scene = new THREE.Scene(); scene.background = new THREE.Color('#2a1a14');
+  scene.add(mesh(new THREE.PlaneGeometry(14, 14), clay('#7a5238'), { rot: [-Math.PI / 2, 0, 0] }));
+  scene.add(mesh(new THREE.PlaneGeometry(14, 6), clay('#d9a878'), { pos: [0, 3, -1.6] }));
+  scene.add(mesh(new THREE.CylinderGeometry(1.1, 1.1, 0.03, 64), clay('#b5483a'), { pos: [0, 0.015, 0.1] }));
+  scene.add(mesh(new THREE.TorusGeometry(0.95, 0.03, 8, 64), clay('#f0b429'), { pos: [0, 0.035, 0.1], rot: [Math.PI / 2, 0, 0] }));
+  const shelf = new THREE.Group(); shelf.position.set(-1.25, 0, -1.35);
+  shelf.add(mesh(rbox(0.9, 1.6, 0.35, 0.04), clay('#7a5236'), { pos: [0, 0.8, 0] }));
+  const r = C.rng(4); const cols = ['#b5483a', '#2f8f8a', '#f0b429', '#5a6fb0', '#7a3b4f', '#e9dcc4'];
+  for (const y of [0.35, 0.85, 1.32]) { let x = -0.36; while (x < 0.34) { const w = 0.05 + r() * 0.05, h = 0.26 + r() * 0.12; shelf.add(mesh(rbox(w, h, 0.22, 0.012), clay(cols[Math.floor(r() * 6)]), { pos: [x + w / 2, y - 0.17 + h / 2, 0.08] })); x += w + 0.01; } }
+  scene.add(shelf);
+  const lamp = new THREE.Group(); lamp.position.set(1.15, 0, -1.2);
+  lamp.add(mesh(new THREE.CylinderGeometry(0.03, 0.05, 1.4, 12), clay('#4a3220'), { pos: [0, 0.7, 0] }));
+  lamp.add(mesh(new THREE.CylinderGeometry(0.16, 0.26, 0.3, 24, 1, true), new THREE.MeshStandardMaterial({ color: 0xffe0b0, emissive: 0xffb860, emissiveIntensity: 1.2, side: THREE.DoubleSide }), { pos: [0, 1.5, 0], shadow: false }));
+  scene.add(lamp);
+  const cush = mesh(sphere(1, 32), clay('#2f8f8a'), { pos: [0, 0.08, -0.15], scale: [0.36, 0.1, 0.3] }); scene.add(cush);
+  const lumi = C.buildLumi(); lumi.group.position.set(0, 0.16, -0.15); lumi.setSit(1); scene.add(lumi.group);
+  const book = C.buildBook(); book.position.set(0, 0.36, 0.3); book.rotation.x = 0.55; book.scale.setScalar(0.62); scene.add(book);
+  const tile = C.buildTile('Christmas?', 0.075); scene.add(tile);
+  const tl = new THREE.PointLight(0xffc870, 0, 3, 1.5); tile.add(tl); tile.userData.light = tl;
+  scene.add(new THREE.HemisphereLight(0xffe2c0, 0x3a2418, 0.5));
+  const key = new THREE.SpotLight(0xffd7a8, 18, 10, 0.7, 0.6, 1.2); key.position.set(1.6, 3.4, 2.4); key.target.position.set(0, 0.5, 0);
+  key.castShadow = true; key.shadow.mapSize.set(2048, 2048); scene.add(key, key.target);
+  return { scene, cam: C.camera(), lumi, tile, book };
+}
+const hook = buildHook();
+const hookPill = pill('Is “Christmas” in the Bible? 🎄', 'cta');
+function updateHook(t) {
+  const { lumi, tile } = hook;
+  lumi.setMouth(lumiMouth(t)); lumi.setBlink(C.blink(t, 1));
+  const rise = ramp(t, 0.45, 2.0), up = easeInOut(rise);
+  tile.visible = t > 0.4; tile.position.set(0, lerp(0.42, 1.6, up), lerp(0.36, 0.3, up)); tile.scale.setScalar(Math.max(0.01, lerp(0.35, 1, smooth(clamp(rise * 1.6)))));
+  tile.rotation.set(-0.2 * (1 - rise), 0.08 * Math.sin(t * 1.5), 0); tile.userData.light.intensity = 2.5 * rise;
+  const lookUp = ramp(t, 0.6, 1.4) * (1 - ramp(t, 1.9, 2.3));
+  lumi.head.rotation.set(lerp(0.25, -0.35, lookUp), 0, 0.12 * Math.sin(t * 2) * ramp(t, 2.0, 2.4));
+  lumi.arms[0].rotation.set(-0.75, 0, -0.32); lumi.arms[1].rotation.set(-0.75 - 1.0 * ramp(t, 2.0, 2.4), 0, 0.32 + 0.25 * ramp(t, 2.0, 2.4));
+  applyShot(hook.cam, [
+    { t0: 0, t1: 1.2, pos: [[1.0, 1.05, 2.4], [0.85, 1.05, 2.2]], look: [[0, 0.75, 0], [0, 0.8, 0]], fov: 40 },
+    { t0: 1.2, t1: B[1], pos: [[0.05, 1.02, 2.85], [0.04, 1.02, 2.65]], look: [[0, 1.0, -0.1], [0, 1.0, -0.1]], fov: 38 },
+  ], t);
+  return { exposure: 1.0, bloom: 0.35 };
+}
+
+// ======================= WORD: Christmas / Christ's Mass / 1038 =======================
+function buildWord() {
+  const scene = new THREE.Scene(); scene.background = C.gradientTexture([[0, '#0b1030'], [1, '#2a2050']]);
+  scene.add(C.stars(700, 60, 33, -1));
+  const a = C.buildTile('Christmas', 0.3), b = C.buildTile('Christ’s Mass', 0.26, { plate: '#fff3d6' }), y = C.buildTile('1000 years ago', 0.24, { plate: '#fff3d6' });
+  scene.add(a, b, y);
+  const fh = C.halo(2.2, 'rgba(255,225,150,0.5)', 'rgba(255,190,90,0)'); fh.position.set(0, 0.9, -0.3); scene.add(fh);
+  scene.add(new THREE.HemisphereLight(0xcfd8ff, 0x302040, 0.7));
+  const key = new THREE.DirectionalLight(0xfff0dc, 2.2); key.position.set(3, 3, 5); scene.add(key);
+  const rim = new THREE.DirectionalLight(0xffc890, 1.5); rim.position.set(-4, 2, -3); scene.add(rim);
+  return { scene, cam: C.camera(), a, b, y };
+}
+const wrd = buildWord();
+function updateWord(t) {
+  const tB = F('origin', 'English') - 0.2, tY = F('origin', 'thousand') - 0.4;
+  const ea = ramp(t, B[1] + 0.1, B[1] + 0.8), eb = ramp(t, tB, tB + 0.7), ey = ramp(t, tY, tY + 0.6);
+  wrd.a.visible = ea > 0.01; wrd.a.scale.setScalar(Math.max(0.01, backOut(ea))); wrd.a.position.set(0, 2.1 + 0.03 * Math.sin(t * 1.4), 0.2); wrd.a.rotation.y = 0.05 * Math.sin(t);
+  wrd.b.visible = eb > 0.01; wrd.b.scale.setScalar(Math.max(0.01, backOut(eb))); wrd.b.position.set(lerp(-0.5, 0, easeInOut(eb)), 1.6 + 0.03 * Math.sin(t * 1.3 + 1), 0.2);
+  wrd.y.visible = ey > 0.01; wrd.y.scale.setScalar(Math.max(0.01, backOut(ey))); wrd.y.position.set(lerp(0.5, 0, easeInOut(ey)), 1.1 + 0.03 * Math.sin(t * 1.2 + 2), 0.2);
+  applyShot(wrd.cam, [{ t0: B[1], t1: B[2], pos: [[0, 0.9, 5.2], [0, 0.85, 4.6]], look: [[0, 0.9, 0], [0, 0.87, 0]], fov: 40 }], t);
+  return { exposure: 1.0, bloom: 0.45 };
+}
+
+// ======================= NATIVITY =======================
+function buildNativity() {
+  const scene = new THREE.Scene(); scene.background = new THREE.Color('#120c0a');
+  const stone = clay('#9c8a72', { bump: 2.2 });
+  scene.add(mesh(new THREE.PlaneGeometry(10, 10), clay('#6b5442', { bump: 2 }), { rot: [-Math.PI / 2, 0, 0] }));
+  scene.add(mesh(rbox(6, 3.2, 0.3, 0.1), stone, { pos: [0, 1.6, -1.6] }));
+  scene.add(mesh(rbox(0.3, 3.2, 4, 0.1), stone, { pos: [-2.4, 1.6, 0.2] }), mesh(rbox(0.3, 3.2, 4, 0.1), stone, { pos: [2.4, 1.6, 0.2] }));
+  // small window with night sky
+  const wn = new THREE.Group(); wn.position.set(1.2, 2.1, -1.44);
+  wn.add(mesh(new THREE.PlaneGeometry(0.5, 0.42), new THREE.MeshBasicMaterial({ map: C.gradientTexture([[0, '#0a1030'], [1, '#1d2552']]) }), { shadow: false }));
+  const wf = clay('#6e4a2c');
+  wn.add(mesh(rbox(0.6, 0.06, 0.06, 0.02), wf, { pos: [0, 0.24, 0.02] }), mesh(rbox(0.6, 0.06, 0.06, 0.02), wf, { pos: [0, -0.24, 0.02] }));
+  wn.add(mesh(rbox(0.06, 0.48, 0.06, 0.02), wf, { pos: [0.28, 0, 0.02] }), mesh(rbox(0.06, 0.48, 0.06, 0.02), wf, { pos: [-0.28, 0, 0.02] }));
+  const wr = C.rng(88); for (let i = 0; i < 9; i++) wn.add(mesh(sphere(0.007 + wr() * 0.006, 6), glow(3, 3, 2.6), { pos: [(wr() - 0.5) * 0.44, (wr() - 0.5) * 0.36, 0.01], shadow: false }));
+  scene.add(wn);
+  const r = C.rng(41);
+  for (let i = 0; i < 70; i++) scene.add(mesh(capsule(0.01, 0.14), clay('#d9b45a'), { pos: [(r() - 0.5) * 3, 0.01, (r() - 0.5) * 2], rot: [Math.PI / 2, 0, r() * 3], shadow: false }));
+  const mg = C.buildMangerWithBaby(); scene.add(mg.group);
+  const mary = C.buildFigure({ h: 0.66, skin: '#9c6a45', robe: '#3f6fb5', trim: '#2c4f8a', cover: '#f6f2ea', band: null, sash: '#f0ebe0', beard: null, eyesDown: true, seed: 9, faceGap: 1.9, drape: [[0.254, 0.02], [0.262, -0.14], [0.285, -0.27], [0.31, -0.37]] });
+  mary.group.position.set(-0.5, 0, 0.35); mary.group.rotation.y = 0.25; scene.add(mary.group);
+  mary.arms[0].rotation.set(-0.8, 0, 0.42); mary.arms[1].rotation.set(-0.8, 0, -0.42); // hands gently clasped
+  const joseph = C.buildFigure({ h: 1, skin: '#8d5f3e', robe: '#6b4a2e', trim: '#4a3220', cover: '#cbb48e', band: '#5a3e26', beard: '#2a1d14', eyesDown: true, seed: 13 });
+  joseph.group.position.set(0.62, 0, -0.42); joseph.group.rotation.y = -0.8; scene.add(joseph.group);
+  joseph.arms[0].rotation.set(-0.4, 0, -0.2); joseph.arms[1].rotation.set(-0.15, 0, 0.15);
+  const lampG = new THREE.Group(); lampG.position.set(-1.6, 1.25, -1.3);
+  lampG.add(mesh(rbox(0.5, 0.06, 0.3, 0.02), stone, { pos: [0, -0.06, 0.05] }));
+  lampG.add(mesh(sphere(1, 20), clay('#b5653a'), { scale: [0.1, 0.045, 0.075] }));
+  const lf = C.flame(0.9); lf.position.set(-0.13, 0.03, 0); lampG.add(lf);
+  const ll = new THREE.PointLight(0xffa34d, 4.5, 6, 1.4); ll.position.set(-0.1, 0.3, 0.3); lampG.add(ll); scene.add(lampG);
+  const babyL = new THREE.PointLight(0xffd9a0, 0.9, 1.6, 1.5); babyL.position.set(0, 1.0, 0.25); scene.add(babyL);
+  scene.add(new THREE.HemisphereLight(0xffd8b0, 0x2a1a10, 0.35));
+  const key = new THREE.SpotLight(0xffcf98, 9, 10, 0.6, 0.7, 1.2); key.position.set(-1.2, 3.2, 2.4); key.target.position.set(0, 0.5, 0);
+  key.castShadow = true; key.shadow.mapSize.set(2048, 2048); scene.add(key, key.target);
+  return { scene, cam: C.camera(), mary, joseph, lf, ll };
+}
+function capsule(r, l) { return new THREE.CapsuleGeometry(r, l, 6, 12); }
+const nat = buildNativity();
+function updateNativity(t) {
+  C.flicker(nat.lf, t, 5); nat.ll.intensity = 4.5 * (0.93 + 0.07 * Math.sin(t * 9));
+  nat.mary.setBlink(C.blink(t, 5, 3.8)); nat.joseph.setBlink(C.blink(t, 7, 4.4));
+  nat.mary.head.rotation.set(0.28, 0.2, 0); // looking toward the baby nat.joseph.head.rotation.x = 0.3;
+  const mid2 = S('luke').start - 0.3;
+  applyShot(nat.cam, [
+    { t0: B[2], t1: mid2, pos: [[0.05, 1.75, 4.9], [-0.05, 1.6, 4.3]], look: [[-0.05, 0.95, 0], [-0.05, 0.9, 0]], fov: 40 },
+    { t0: mid2, t1: B[3], pos: [[0.95, 1.2, 1.35], [0.8, 1.08, 1.05]], look: [[0.08, 0.58, 0], [0.1, 0.57, 0]], fov: 34 },
+  ], t);
+  return { exposure: 1.1, bloom: 0.35 };
+}
+
+// ======================= SHEPHERDS + ANGEL =======================
+function buildShep() {
+  const scene = new THREE.Scene();
+  scene.background = C.gradientTexture([[0, '#060a20'], [0.6, '#151d46'], [1, '#2c2a55']]);
+  scene.add(mesh(new THREE.PlaneGeometry(80, 80), clay('#3f4a34', { bump: 2 }), { rot: [-Math.PI / 2, 0, 0] }));
+  scene.add(C.hills([[0, -6, 6, 1.6, 4, '#45503a'], [-9, -14, 9, 3, 6, '#323b2e'], [9, -16, 10, 3.5, 6, '#2d362b']]));
+  scene.add(C.stars(800, 70, 15, 0.08));
+  const fire = new THREE.Group(); fire.position.set(0.1, 0, 0.6);
+  const r = C.rng(19);
+  for (let i = 0; i < 8; i++) { const a = (i / 8) * Math.PI * 2; fire.add(mesh(sphere(1, 12), clay('#6f6a62'), { pos: [Math.cos(a) * 0.22, 0.04, Math.sin(a) * 0.22], scale: [0.08, 0.06, 0.08] })); }
+  for (let i = 0; i < 3; i++) fire.add(mesh(capsule(0.025, 0.25), clay('#5a3a24'), { pos: [0, 0.05, 0], rot: [Math.PI / 2, i * 1.05, 0] }));
+  const ff = C.flame(2.6); ff.position.y = 0.06; fire.add(ff);
+  const fl = new THREE.PointLight(0xff9a40, 9, 8, 1.3); fl.position.y = 0.45; fire.add(fl); scene.add(fire);
+  const shep = [
+    C.buildFigure({ skin: '#8d5f3e', robe: '#8a6a48', cover: '#d8c9a8', band: '#4a3220', beard: '#d6d0c6', seed: 21 }), // shorter rounded beard that follows the jaw
+    C.buildFigure({ skin: '#a5704a', robe: '#6e5a40', cover: '#bfa98a', band: '#3e2c1c', beard: '#2a1d14', seed: 22 }),
+    C.buildFigure({ h: 0.85, skin: '#9c6a45', robe: '#7d6346', cover: '#e0d4bc', band: '#5a3e26', beard: null, hair: '#2a1d14', seed: 23 }),
+  ];
+  const sp = [[-0.85, 0, 0.6, 0.9], [0.95, 0, 0.35, -0.25], [0.15, 0, -0.2, 0.1]];
+  shep.forEach((s, i) => { s.group.position.set(sp[i][0], sp[i][1], sp[i][2]); s.group.rotation.y = sp[i][3] + Math.PI * 0; scene.add(s.group); });
+  const staffs = [0].map((i) => { const st = C.buildStaff(); scene.add(st); return st; });
+  const sheep = [];
+  for (let i = 0; i < 8; i++) { const s = C.buildSheep(50 + i); s.position.set((r() - 0.5) * 4.5, 0, -0.8 - r() * 2.2); s.rotation.y = r() * 6; s.scale.setScalar(0.9 + r() * 0.3); scene.add(s); sheep.push(s); }
+  // angel: adult face, short wavy light-brown hair, gold-trimmed white robe with gold sash, luminous wings (traditional Christian art)
+  const angel = C.buildFigure({ h: 1.1, skin: '#c08a62', robe: '#f7f3ea', trim: '#d4a843', sash: '#d4a843', robeGlow: 0.3, hairCap: '#6e4524', hairWavy: true, eyeR: 0.042, adult: true, eyesDown: true, sleeves: true, headScale: 1.15, beard: null, seed: 31 });
+  angel.group.position.set(0, 0.7, -3.2); angel.group.rotation.y = -0.32; angel.group.scale.setScalar(1.35); scene.add(angel.group);
+  const wings = C.buildWings(1.05); wings.position.set(0, 1.28, -0.14); angel.group.add(wings); angel.group.userData.wings = wings;
+  const rimL = new THREE.PointLight(0xffc860, 0, 3.5, 1.2); rimL.position.set(0, 1.7, -0.9); angel.group.add(rimL); angel.group.userData.rimL = rimL; // faint gold rim light
+  const faceL = new THREE.PointLight(0xfff0d8, 0, 3, 1.2); faceL.position.set(0, 1.95, 0.7); angel.group.add(faceL); angel.group.userData.faceL = faceL;
+  const raysG = new THREE.Group(); raysG.position.set(0, 2.2, -3.6);
+  const rc = document.createElement('canvas'); rc.width = 64; rc.height = 512; const rgc = rc.getContext('2d');
+  const grd = rgc.createLinearGradient(0, 0, 0, 512); grd.addColorStop(0, 'rgba(255,240,200,0.95)'); grd.addColorStop(1, 'rgba(255,215,140,0)');
+  rgc.fillStyle = grd; rgc.beginPath(); rgc.moveTo(28, 0); rgc.lineTo(36, 0); rgc.lineTo(64, 512); rgc.lineTo(0, 512); rgc.fill();
+  const rtex = new THREE.CanvasTexture(rc);
+  for (let i = 0; i < 14; i++) { const p = new THREE.Mesh(new THREE.PlaneGeometry(1.1, 7), new THREE.MeshBasicMaterial({ map: rtex, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false, opacity: 0 })); p.geometry.translate(0, -3.5, 0); p.rotation.z = (i / 14) * Math.PI * 2; raysG.add(p); }
+  scene.add(raysG);
+  const glory = new THREE.DirectionalLight(0xfff1d0, 0); glory.position.set(0, 5, -4); glory.target.position.set(0, 0, 0.5);
+  glory.castShadow = true; glory.shadow.mapSize.set(2048, 2048); Object.assign(glory.shadow.camera, { left: -4, right: 4, top: 4, bottom: -4 });
+  const gloryHalo = C.halo(1, 'rgba(255,246,220,0.95)', 'rgba(255,220,160,0)'); gloryHalo.position.set(0, 2.1, -3.7);
+  const hemi = new THREE.HemisphereLight(0x6a7ac0, 0x2a2018, 0.8);
+  const moon = new THREE.DirectionalLight(0xa9bcff, 0.45); moon.position.set(-4, 7, 4);
+  const camFill = new THREE.DirectionalLight(0xffd2a0, 0.7); camFill.position.set(3, 2, 5); scene.add(camFill); // soft warm fill so every face reads
+  scene.add(glory, glory.target, gloryHalo, hemi, moon);
+  return { scene, cam: C.camera(), shep, staffs, angel, glory, gloryHalo, ff, fl, sheep, raysG };
+}
+const shp = buildShep();
+const lukePill = pill('Luke 2:11 (KJV)'); const luke7Pill = pill('Luke 2:7 (KJV)');
+function updateShep(t) {
+  const angelT = F('shepherds', 'angel') - 0.3, quoteT = F('shepherds', 'For unto you');
+  const a = ramp(t, angelT + 0.6, angelT + 1.6); // angel appears on the cut, never peeking in at the corner
+  shp.angel.group.visible = a > 0.01; shp.angel.group.scale.setScalar(1.35 * Math.max(0.01, backOut(clamp(a * 1.4)) * 0.98 + 0.02 * a));
+  shp.angel.group.position.y = 0.7 + 0.05 * Math.sin(t * 1.3); // hovering above the ground
+  const gA = smooth(a); // gentle greeting: arms lowered and slightly open, right hand raised a little
+  shp.angel.arms[0].rotation.set(-0.2 * gA, 0, -0.1 - 0.3 * gA); shp.angel.arms[1].rotation.set(-0.5 * gA, 0, 0.1 + 0.38 * gA + 0.03 * Math.sin(t * 1.5)); shp.angel.group.userData.rimL.intensity = 4 * a;
+  shp.angel.group.userData.wings.userData.wings.forEach((w, i) => (w.rotation.z = (i ? 1 : -1) * (0.08 + 0.05 * Math.sin(t * 1.2))));
+  shp.angel.setBlink(C.blink(t, 17, 4.6)); shp.angel.head.rotation.x = 0.12; shp.angel.group.userData.faceL.intensity = 2.2 * a;
+  shp.raysG.rotation.z = t * 0.06; shp.raysG.children.forEach((p) => (p.material.opacity = 0.3 * a));
+  shp.glory.intensity = 1.6 * a; shp.gloryHalo.scale.setScalar(0.5 + 3.6 * a); shp.gloryHalo.material.opacity = 0.4 * a;
+  C.flicker(shp.ff, t, 9); shp.fl.intensity = 9 * (0.9 + 0.1 * Math.sin(t * 13)) * (1 - 0.4 * a);
+  const shield = ramp(t, angelT + 0.2, angelT + 0.8) * (1 - ramp(t, quoteT - 0.2, quoteT + 0.8));
+  shp.shep.forEach((s, i) => {
+    s.setBlink(C.blink(t, 10 + i, 3.7));
+    const toAngel = Math.atan2(0 - s.group.position.x, -3.2 - s.group.position.z);
+    s.group.rotation.y = lerp([0.9, -0.25, 0.1][i], toAngel, ramp(t, angelT + 0.1, angelT + 1.0));
+    s.head.rotation.x = lerp(0.15, -0.3, a);
+    s.arms[1].rotation.set(lerp(-0.2, -2.3, shield), 0, 0.15 + 0.4 * shield);
+    s.arms[0].rotation.set(i < 2 ? -0.55 : -0.1, 0, -0.15);
+  });
+  shp.staffs.forEach((st, i) => { const hp = new THREE.Vector3(); shp.shep[i].arms[i === 1 ? 1 : 0].userData.hand.getWorldPosition(hp); st.position.set(hp.x, 0, hp.z); st.rotation.y = shp.shep[i].group.rotation.y; }); // tall shepherd holds his staff on his outer side
+  shp.sheep.forEach((s, i) => (s.rotation.z = 0.02 * Math.sin(t * 2 + i)));
+  const s0 = shp.shep[0], hp = new THREE.Vector3(); s0.head.getWorldPosition(hp);
+  const dir = new THREE.Vector3(0 - hp.x, 0, -3.2 - hp.z).normalize();
+  const rc1 = hp.clone().addScaledVector(dir, 4.4).add(new THREE.Vector3(0.5, -0.3, 0.5)), rc2 = hp.clone().addScaledVector(dir, 4.1).add(new THREE.Vector3(0.45, -0.32, 0.45)); // medium shot
+  const tR0 = quoteT + 0.6, tR1 = quoteT + 3.6;
+  applyShot(shp.cam, [
+    { t0: B[3], t1: angelT + 0.6, pos: [[2.9, 1.5, 4.4], [2.3, 1.45, 3.8]], look: [[0, 0.8, 0], [0, 0.9, -0.3]], fov: 40 },
+    { t0: angelT + 0.08, t1: tR0, pos: [[-2.7, 0.5, 1.7], [-2.45, 0.45, 1.35]], look: [[0, 2.15, -3.2], [0, 2.25, -3.2]], fov: 46 }, // cut to the sky before the shepherds turn
+    { t0: tR0, t1: tR1, pos: [[rc1.x, rc1.y, rc1.z], [rc2.x, rc2.y, rc2.z]], look: [[hp.x, hp.y - 0.15, hp.z], [hp.x, hp.y - 0.15, hp.z]], fov: 36 },
+    { t0: tR1, t1: B[4], pos: [[-2.3, 0.55, 0.7], [-1.85, 0.62, 0.05]], look: [[0, 2.25, -3.2], [0, 2.35, -3.2]], fov: 46 },
+  ], t);
+  return { exposure: 1.1, bloom: 0.3 };
+}
+
+// ======================= END CARD =======================
+function buildEnd() {
+  const scene = new THREE.Scene(); scene.background = C.gradientTexture([[0, '#fff3dc'], [0.6, '#f6d79e'], [1, '#e9a860']]);
+  scene.add(mesh(new THREE.CylinderGeometry(2.2, 2.2, 0.1, 64), clay('#d9a86a'), { pos: [0, -0.05, 0] }));
+  const lumi = C.buildLumi(); scene.add(lumi.group);
+  const book = C.buildBook(); book.scale.setScalar(0.48); scene.add(book);
+  const tiles = NAMES.map((n) => { const tl = C.buildTile(n, 0.15); scene.add(tl); return tl; });
+  scene.add(new THREE.HemisphereLight(0xfff0dd, 0x7a5030, 0.9));
+  const key = new THREE.DirectionalLight(0xffe6c8, 2.2); key.position.set(2, 4, 4); key.castShadow = true; key.shadow.mapSize.set(2048, 2048);
+  Object.assign(key.shadow.camera, { left: -2.5, right: 2.5, top: 3, bottom: -1 }); scene.add(key);
+  return { scene, cam: C.camera(), lumi, book, tiles };
+}
+const endc = buildEnd();
+const ctaPill = pill('Favorite part? Comment 💬', 'cta');
+function updateEnd(t) {
+  const { lumi, book, tiles } = endc;
+  lumi.setMouth(lumiMouth(t)); lumi.setBlink(C.blink(t, 2));
+  lumi.arms[0].rotation.set(-1.24, 0, 0.08); lumi.arms[1].rotation.set(-1.24, 0, -0.08);
+  lumi.head.rotation.set(0.05 + 0.06 * Math.sin(t * 2.2) * ramp(t, B[4], B[4] + 1), 0.08 * Math.sin(t * 0.8), 0);
+  book.position.set(0, 0.705 + 0.01 * Math.sin(t * 1.5), 0.36); book.rotation.set(1.2, 0, 0);
+  tiles.forEach((tl, i) => {
+    const a = (i / tiles.length) * Math.PI * 2 + (t - B[4]) * 0.6;
+    tl.position.set(Math.cos(a) * 0.78, 0.95 + 0.42 * Math.sin(a * 1.0 + 0.5) * 0.6 + 0.12 * Math.sin(t + i), Math.sin(a) * 0.5 + 0.1);
+    tl.rotation.y = 0; tl.lookAt(endc.cam.position.x, tl.position.y, endc.cam.position.z);
+    tl.visible = false;
+  });
+  applyShot(endc.cam, [{ t0: B[4], t1: TOTAL, pos: [[0.05, 1.05, 4.0], [0.05, 1.0, 3.6]], look: [[0.05, 0.9, 0], [0.05, 0.9, 0]], fov: 38 }], t);
+  return { exposure: 1.0, bloom: 0.3 };
+}
+
+// ======================= MASTER =======================
+const scenes = [
+  [hook, updateHook], [wrd, updateWord], [nat, updateNativity], [shp, updateShep], [endc, updateEnd],
+];
+window.renderAt = (t) => {
+  let i = 0; for (let k = 1; k < B.length; k++) if (t >= B[k]) i = k;
+  const [obj, upd] = scenes[i];
+  const opts = upd(t);
+  R.render(obj.scene, obj.cam, opts);
+  let fade = ramp(t, TOTAL - 0.6, TOTAL);
+  for (let k = 1; k < B.length; k++) fade = Math.max(fade, 1 - Math.abs(t - B[k]) / 0.22);
+  fadeEl.style.opacity = String(clamp(fade));
+  logoEl.style.opacity = String(ramp(t, B[4] + 0.2, B[4] + 0.8));
+  logoEl.style.transform = `translateX(-50%) scale(${0.9 + 0.1 * backOut(clamp((t - B[4] - 0.2) / 0.5))})`;
+  OV.update(t);
+  document.querySelector('.caption').style.top = t < B[1] ? '1300px' : '1165px'; // hook: caption below Lumi's mouth, above the pill
+  C.show(hookPill, t, 0.1, B[1] - 0.1);
+  C.show(luke7Pill, t, F('luke', 'And she') - 0.2, B[3] - 0.15);
+  C.show(lukePill, t, F('shepherds', 'For unto you') - 0.2, S('shepherds').end + 0.3);
+  C.show(ctaPill, t, S('end').start, TOTAL - 0.3);
+};
+if (location.search.includes('thumb')) {
+  document.getElementById('overlay').style.display = 'none';
+  const th = document.createElement('div');
+  th.innerHTML = '<div style="font-size:150px;color:#fff">IS IT IN</div><div style="font-size:150px;color:#f2b84b">THE BIBLE?</div>';
+  th.style.cssText = "position:absolute;top:1400px;left:490px;transform:translateX(-50%);text-align:center;line-height:1.02;white-space:nowrap;font-family:'Arial Rounded MT Bold';-webkit-text-stroke:22px #2e1c3d;paint-order:stroke fill;text-shadow:0 10px 24px rgba(0,0,0,.5)";
+  document.body.appendChild(th);
+}
+window.renderAt(0.5);
+ready();
+</script></body></html>
