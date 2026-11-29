@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
     inputs:
       setup_only: { description: "1 = only install and smoke-test (voice + 2 s render), no Claude", default: "0" }
+      target_date: { description: "Build the Reel for this date (YYYY-MM-DD, IST). Empty = today", default: "" }
 
 concurrency: { group: daily-reel, cancel-in-progress: false }
 permissions: { contents: write, issues: write, actions: write }
@@ -57,8 +58,9 @@ jobs:
         if: inputs.setup_only != '1'
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          TARGET_DATE: ${{ inputs.target_date }}
         run: |
-          claude -p "You are running unattended in GitHub Actions (Linux, no GPU, no human online). Read CLAUDE.md, then follow ROUTINE.md section 'Cloud daily run' exactly, from step 1 to the end. Today is $(date +%F) (IST). Use 'python' (not .venv/bin/python) and 'node render.mjs'. Never post directly; never print or store secrets." \
+          claude -p "You are running unattended in GitHub Actions (Linux, no GPU, no human online). Read CLAUDE.md, then follow ROUTINE.md section 'Cloud daily run' exactly, from step 1 to the end. Today is ${TARGET_DATE:-$(date +%F)} (IST): treat this date as "today" for the topic, the one-Reel check and the post times. Use 'python' (not .venv/bin/python) and 'node render.mjs'. Never post directly; never print or store secrets." \
             --dangerously-skip-permissions --verbose 2>&1 | tail -n 400
       - name: Upload work files for inspection
         if: always() && inputs.setup_only != '1'
