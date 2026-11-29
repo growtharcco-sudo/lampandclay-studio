@@ -15,7 +15,7 @@ Calendar slot: Day 20, Fri 18 Dec 2026 (Parables pillar) · Length ≈ 65 s · M
 | 1 | **HOOK.** Close-up: sheep walk one by one under the shepherd's staff at dusk, blurred hills behind. | "Ninety-seven… ninety-eight… ninety-nine." |
 | 2 | Close-up of the shepherd's face. He stops counting and looks worried. | "One is missing." |
 | 3 | Wide shot: one small figure and a resting flock on huge dusk hills. | "Jesus told a story about a shepherd with a hundred sheep, who loses just one." |
-| 4 | The flock dozing; then far away a tiny sheep alone on a rocky ledge. | "One out of a hundred. Is it worth the search? Jesus asked: which of you would not go after it?" |
+| 4 | The flock dozing; then far away a tiny sheep alone on a rocky ledge. | "One out of a hundred. Is it worth the search? Jesus asked who among them would not go after it." |
 | 5 | Night falls. He lights a small clay oil lamp and walks out into the hills. A series of short searching shots: rocks, a ravine, moonlight. | "So the shepherd leaves the ninety-nine in the wilderness, and goes after the one that is lost, until he finds it." |
 | 6 | The lamp's light finds the sheep. He kneels and lifts it onto his shoulders, smiling. | "And when he finds it, he lays it on his shoulders, rejoicing." |
 | 7 | Dawn. He walks into a stone village. Neighbours come out of their doorways, happy. | "Back home he calls his friends and neighbours: 'Rejoice with me; for I have found my sheep which was lost.'" |
@@ -30,7 +30,7 @@ Calendar slot: Day 20, Fri 18 Dec 2026 (Parables pillar) · Length ≈ 65 s · M
 |---|---|---|---|---|
 | 1 | Jesus told this story | **The Bible says** | Luke 15:3 "And he spake this parable unto them" (also Matthew 18:12–14) | ✅ Verified |
 | 2 | A shepherd with a hundred sheep loses one | **The Bible says** (paraphrase) | Luke 15:4 "having an hundred sheep, if he lose one of them" | ✅ Verified |
-| 3 | "Jesus asked: which of you would not go after it?" | **The Bible says** (paraphrase) | Luke 15:4 "What man of you… doth not leave the ninety and nine… and go after that which is lost" | ✅ Verified (a faithful paraphrase that keeps Jesus' question; deliberately **not** "most people would let it go", which would contradict his point) |
+| 3 | "Jesus asked who among them would not go after it." | **The Bible says** (indirect speech, not a quote) | Luke 15:4 "What man of you… doth not leave the ninety and nine… and go after that which is lost" | ✅ Verified (reported as indirect speech after review round 1, so it is not presented as a quote; it keeps Jesus' question; deliberately **not** "most people would let it go", which would contradict his point) |
 | 4 | He leaves the ninety-nine in the wilderness and goes after the lost one until he finds it | **The Bible says** (close paraphrase) | Luke 15:4 (KJV) | ✅ Verified |
 | 5 | He lays it on his shoulders, rejoicing | **The Bible says** (close paraphrase) | Luke 15:5 (KJV) | ✅ Verified |
 | 6 | "Rejoice with me; for I have found my sheep which was lost." | **The Bible says** (exact quote) | Luke 15:6 (KJV), checked word for word | ✅ Verified |
