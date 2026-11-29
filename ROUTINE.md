@@ -28,8 +28,8 @@ US daylight saving starts 8 Mar 2027 and ends 7 Nov 2027: in that period use 22:
    day makes a new topic (a Reel gets at most one retry).
 2. **Pick today's topic.**
    - Use the calendar in `01-channel-plan.md` for today's date if it has a row.
-   - Otherwise use section 2a: alternate **teaching videos** (holidays, verses, Bible vs tradition, myths) and
-     **story-first wisdom stories** (parables and Bible stories in the format of `05-video20-the-lost-sheep.md`:
+   - Otherwise follow the weekday in section 2b (weekly rhythm) of `01-channel-plan.md`; section 2a explains the
+     two styles: **teaching videos** (holidays, verses, Bible vs tradition, myths) and **story-first wisdom stories** (parables and Bible stories in the format of `05-video20-the-lost-sheep.md`:
      hook in the first second, story with tension, the lesson in one line, three everyday moments, a short closing line).
    - Never repeat a topic from `posted/`, `queue/` or the `0N-video*.md` files of the last 60 days.
    - Prefer topics whose scenes can reuse tested sets and characters in `lib/clay3d.js`

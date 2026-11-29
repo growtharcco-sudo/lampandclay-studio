@@ -31,6 +31,24 @@ There are two sources:
 
 **Mix:** about half teaching and half wisdom stories. Track views and comments for 3–4 weeks, then shift toward whatever performs. No view counts are promised; virality can't be guaranteed.
 
+### 2b. Weekly rhythm (30 Nov 2026, approved by the owner)
+Holy days and seasons always come first (Advent, Christmas, Epiphany, Lent, Holy Week, Easter, Pentecost; the
+section 5 calendar wins on its dates). On other days, follow the weekday:
+
+| Day | Type | Example topics |
+|---|---|---|
+| Mon | **When you feel…**: one verse for a feeling, gently explained | anxious (Philippians 4:6-7), afraid (Psalm 23:4), lonely, grieving, tired (Matthew 11:28) |
+| Tue | **Is it in the Bible?**: myth vs. what the text says (like Day 3) | three wise men?, an apple in Eden?, "God helps those who help themselves"? |
+| Wed | **Bible story** | Noah, Jonah, Daniel and the lions, Joseph |
+| Thu | **Bible people in 60 seconds** (numbered series "Bible People #N") | Ruth, Esther, Peter, Mary Magdalene, Moses |
+| Fri | **Wisdom story** (The Lost Sheep format) | parables, or general wisdom rebuilt with our own plot and a real verse |
+| Sat | **Bible story** | David and Goliath, the Good Samaritan, Zacchaeus |
+| Sun | **Sunday / holy-day topic** | what a feast means, a well-known verse or prayer |
+
+Series names help people follow: "Advent, Day N of 25", "Bible People #N". Never mark videos "Made for Kids".
+Long video: from mid-December, one per month (10 to 15 of the month's Shorts joined into an 8 to 10 minute video),
+first one about 20 Dec ("The Christmas Story"), then decide by results.
+
 **Rules that stay:** script and fact sheet approval before animation; KJV/WEB only; "The Bible says" vs. "tradition" vs. "historians"; the sacred-figure rules; the release-gate reviewer.
 
 ## 2. Content pillars
