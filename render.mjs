@@ -107,8 +107,11 @@ if (sheet) {
     }
   }
   proc.stdin.end();
-  await new Promise((r) => proc.on('close', r));
-  console.log('done:', outFile);
+  const code = await new Promise((r) => proc.on('close', r));
+  const { spawnSync } = await import('node:child_process');
+  const dur = parseFloat(spawnSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', outFile]).stdout?.toString() || '0');
+  if (code !== 0 || !(dur >= seconds - 0.5)) { console.error(`RENDER INCOMPLETE: ${dur.toFixed(2)} s of ${seconds} s (ffmpeg exit ${code}). Render again.`); process.exit(1); }
+  console.log('done:', outFile, `(${dur.toFixed(2)} s)`);
 }
 await browser.close();
 server.close();

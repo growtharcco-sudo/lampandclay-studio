@@ -1,0 +1,142 @@
+{
+ "id": "04-zechariah",
+ "title": "Zechariah Meets an Angel",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "An old priest met an angel in the Temple, and then he could not speak for months.",
+   "pause": 0.6,
+   "show": {
+    "kind": "temple",
+    "pills": [
+     {
+      "text": "Why couldn’t he speak? 🤐",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "intro",
+   "say": "It began with Zacharias and his wife Elisabeth. They had no child, and they were both old.",
+   "pause": 0.6,
+   "show": {
+    "kind": "home"
+   }
+  },
+  {
+   "id": "angel",
+   "say": "One day, as he burned incense in the Temple, an angel of the Lord appeared beside the altar, and fear fell upon him.",
+   "cap": "One day, as he burned incense in the Temple, an angel of the Lord appeared beside the altar, and “fear fell upon him.”",
+   "pause": 0.5,
+   "show": {
+    "kind": "temple",
+    "angel_at": "an angel",
+    "quote_at": "Fear not",
+    "doubt_at": "When Zacharias",
+    "gabriel_at": "I am Gabriel",
+    "pills": [
+     {
+      "text": "Luke 1:12 (KJV)",
+      "from": "fear fell",
+      "to": 0
+     },
+     {
+      "text": "Luke 1:13 (KJV)",
+      "from": "Fear not",
+      "to": 1
+     },
+     {
+      "text": "Luke 1:19 (KJV)",
+      "from": "I am Gabriel",
+      "to": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "quote",
+   "say": "The angel said: Fear not, Zacharias: for thy prayer is heard; and thy wife Elisabeth shall bear thee a son, and thou shalt call his name John.",
+   "cap": "The angel said: “Fear not, Zacharias: for thy prayer is heard; and thy wife Elisabeth shall bear thee a son, and thou shalt call his name John.”",
+   "pause": 0.6
+  },
+  {
+   "id": "gabriel",
+   "say": "When Zacharias doubted, the angel said: I am Gabriel. And he could not speak until it came true.",
+   "cap": "When Zacharias doubted, the angel said: “I am Gabriel.” And he could not speak until it came true.",
+   "pause": 0.6
+  },
+  {
+   "id": "outside",
+   "say": "Outside, he could only make signs to the people.",
+   "pause": 0.6,
+   "show": {
+    "kind": "temple_court"
+   }
+  },
+  {
+   "id": "conceived",
+   "say": "And after those days his wife Elisabeth conceived.",
+   "cap": "“And after those days his wife Elisabeth conceived.”",
+   "pause": 0.5,
+   "show": {
+    "kind": "home",
+    "joy": true,
+    "pills": [
+     {
+      "text": "Luke 1:24 (KJV)",
+      "to": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "son",
+   "say": "Their son was John the Baptist.",
+   "pause": 0.7
+  },
+  {
+   "id": "end",
+   "say": "Have you ever waited a long time for a prayer to be answered? Tell us below, and follow for all of Advent.",
+   "show": {
+    "kind": "end_card",
+    "lumi": false,
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 15.5,
+  "lines": [
+   "HE MET",
+   "AN ANGEL"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-03T05:30:00+05:30",
+  "ig_post_at": "2026-12-02T23:30:00+05:30",
+  "youtube_title": "An Angel Appeared in the Temple, and He Couldn't Speak",
+  "youtube_description": "An old priest named Zacharias was burning incense in the Temple when the angel Gabriel appeared beside the altar. He and his wife Elisabeth had no child and were both old, but the angel told Zacharias his prayer was heard. Because Zacharias doubted, he could not speak until it came true, and their son was John the Baptist.\n\nSources:\n• Luke 1:5-25, King James Version\n• Luke 1:57-64, King James Version\n• Luke 3:2, King James Version\n\nAngel shown with wings, following traditional Christian art.\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Advent #BibleStory #Shorts",
+  "youtube_tags": [
+   "Zechariah",
+   "Zacharias",
+   "Elisabeth",
+   "Gabriel",
+   "John the Baptist",
+   "Luke 1",
+   "Advent",
+   "Bible story",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "He met an angel in the Temple, and then he could not speak. 🕯️\n\nZacharias and Elisabeth had no child and were both old. Then the angel Gabriel told him: \"Fear not, Zacharias: for thy prayer is heard\" (Luke 1:13, KJV). Their son was John the Baptist.\n\nFollow @thelampandclay for a Bible story every day.\n\nHave you ever waited a long time for a prayer to be answered?\n\n#lampandclay #Advent #BibleStory #Gabriel #Faith"
+ }
+}

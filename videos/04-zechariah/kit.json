@@ -1,0 +1,104 @@
+{
+ "id": "04-zechariah",
+ "title": "Zechariah Meets an Angel",
+ "cover": {
+  "t": 15.5,
+  "lines": [
+   "HE MET",
+   "AN ANGEL"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "temple",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "pills": [
+     {
+      "text": "Why couldn’t he speak? 🤐",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "home",
+   "beats": [
+    "intro"
+   ],
+   "f": {}
+  },
+  {
+   "kind": "temple",
+   "beats": [
+    "angel",
+    "quote",
+    "gabriel"
+   ],
+   "f": {
+    "angel_at": "an angel",
+    "quote_at": "Fear not",
+    "doubt_at": "When Zacharias",
+    "gabriel_at": "I am Gabriel",
+    "pills": [
+     {
+      "text": "Luke 1:12 (KJV)",
+      "from": "fear fell",
+      "to": 0
+     },
+     {
+      "text": "Luke 1:13 (KJV)",
+      "from": "Fear not",
+      "to": 1
+     },
+     {
+      "text": "Luke 1:19 (KJV)",
+      "from": "I am Gabriel",
+      "to": 2
+     }
+    ]
+   }
+  },
+  {
+   "kind": "temple_court",
+   "beats": [
+    "outside"
+   ],
+   "f": {}
+  },
+  {
+   "kind": "home",
+   "beats": [
+    "conceived",
+    "son"
+   ],
+   "f": {
+    "joy": true,
+    "pills": [
+     {
+      "text": "Luke 1:24 (KJV)",
+      "to": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "lumi": false,
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

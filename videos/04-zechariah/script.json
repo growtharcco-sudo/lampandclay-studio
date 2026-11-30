@@ -1,0 +1,61 @@
+{
+ "title": "Zechariah Meets an Angel",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "An old priest met an angel in the Temple, and then he could not speak for months.",
+   "caption": "An old priest met an angel in the Temple, and then he could not speak for months.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "intro",
+   "say": "It began with Zacharias and his wife Elisabeth. They had no child, and they were both old.",
+   "caption": "It began with Zacharias and his wife Elisabeth. They had no child, and they were both old.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "angel",
+   "say": "One day, as he burned incense in the Temple, an angel of the Lord appeared beside the altar, and fear fell upon him.",
+   "caption": "One day, as he burned incense in the Temple, an angel of the Lord appeared beside the altar, and “fear fell upon him.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "quote",
+   "say": "The angel said: Fear not, Zacharias: for thy prayer is heard; and thy wife Elisabeth shall bear thee a son, and thou shalt call his name John.",
+   "caption": "The angel said: “Fear not, Zacharias: for thy prayer is heard; and thy wife Elisabeth shall bear thee a son, and thou shalt call his name John.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "gabriel",
+   "say": "When Zacharias doubted, the angel said: I am Gabriel. And he could not speak until it came true.",
+   "caption": "When Zacharias doubted, the angel said: “I am Gabriel.” And he could not speak until it came true.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "outside",
+   "say": "Outside, he could only make signs to the people.",
+   "caption": "Outside, he could only make signs to the people.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "conceived",
+   "say": "And after those days his wife Elisabeth conceived.",
+   "caption": "“And after those days his wife Elisabeth conceived.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "son",
+   "say": "Their son was John the Baptist.",
+   "caption": "Their son was John the Baptist.",
+   "pause_after": 0.7
+  },
+  {
+   "id": "end",
+   "say": "Have you ever waited a long time for a prayer to be answered? Tell us below, and follow for all of Advent.",
+   "caption": "Have you ever waited a long time for a prayer to be answered? Tell us below, and follow for all of Advent."
+  }
+ ]
+}

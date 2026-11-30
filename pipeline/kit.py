@@ -23,7 +23,11 @@ Scene kinds and fields ("ref" = a word/phrase spoken in this scene, or a number 
   prophet    names=[{text, at: ref}] (0 to 5), read_at: ref (optional), pills
   nativity   close_at: ref (optional, cut to the manger close-up), pills
   shepherds  angel_at: ref (required), quote_at: ref (optional), pills
-  end_card   sub (line under the logo), wave_at: ref (default "follow"), pills
+  end_card   sub (line under the logo), wave_at: ref (default "follow"), lumi: false (lantern alone, "no Lumi" days), pills
+  temple     the sanctuary (Luke 1): Zacharias at the golden altar of incense; with angel_at the angel (Gabriel)
+             appears; quote_at / doubt_at / gabriel_at cut to the angel / to Zacharias / to the angel. pills
+  temple_court  the people wait outside the Temple; Zacharias comes out and can only make signs. pills
+  home       Zacharias and Elisabeth in their house; joy: true = they turn to each other, warm light. pills
   pills = [{text, from: ref, to: ref, place: top|bottom}]  (verse labels at the top, hook/CTA at the bottom;
           from defaults to the scene start, to to the scene end; a number "to" means the end of that beat)
 Beat 0 must have a show; the hook's pills are on screen from frame 0.
@@ -36,7 +40,8 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT = os.path.join(ROOT, "node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff")
 LUMI_KINDS = {"hook_book", "end_card"}          # format rule: Lumi only in the hook and on the end card
-REQUIRED = {"hook_book": ["tile"], "tiles": ["tiles"], "prophet": [], "nativity": [], "shepherds": ["angel_at"], "end_card": ["sub"]}
+REQUIRED = {"hook_book": ["tile"], "tiles": ["tiles"], "prophet": [], "nativity": [], "shepherds": ["angel_at"], "end_card": ["sub"],
+            "temple": [], "temple_court": [], "home": []}
 # visible frame width (world units) where each kind's tiles sit, at the tightest camera position
 TILE_ROOM = {"tiles": 1.80, "prophet": 2.58}
 TILE_SIZE = {"tiles": [0.3, 0.26, 0.2]}
@@ -96,7 +101,7 @@ def layout_check(brief, script, kit):
                 return
             if str(ref).lower() not in text:
                 probs.append(f'scene {n} ({kind}): {what} "{ref}" is not in this scene\'s captions')
-        for key in ("close_at", "angel_at", "quote_at", "read_at", "wave_at"):
+        for key in ("close_at", "angel_at", "quote_at", "read_at", "wave_at", "doubt_at", "gabriel_at"):
             if key in f: ref_ok(f[key], key)
         if kind == "end_card" and "wave_at" not in f and "follow" not in text:
             probs.append(f'scene {n} (end_card): no "follow" in the captions; set wave_at')
