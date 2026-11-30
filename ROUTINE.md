@@ -41,6 +41,8 @@ US daylight saving starts 8 Mar 2027 and ends 7 Nov 2027: in that period use 22:
    - Label every claim: "The Bible says" / "Christian tradition holds" / "Historians think". Never invent quotes,
      statistics, miracles, names or "secret facts". If something can't be verified, cut it.
    - Non-denominational. Jesus never speaks words that aren't in the Gospels. God the Father is never a person.
+   - End card line under the logo (`end_card` `sub`): "A new video every day of Advent" only for Reels posted
+     29 Nov to 24 Dec 2026; from 25 Dec use "Bible stories, told in clay" (timeless, promises nothing).
    - Never say "today", "tonight", "tomorrow" or "this week" in narration, captions or post text: viewers are in
      other time zones and watch for weeks. Use fixed dates ("on Sunday, 29 November") or none.
    - 40 to 60 seconds of narration. Narrator `af_heart`. Lumi (`af_bella`, pitch 1.1) only in the hook and on the
