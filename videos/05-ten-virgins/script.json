@@ -1,0 +1,75 @@
+{
+ "title": "The Ten Virgins",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... why were five of them shut out of the wedding?",
+   "caption": "Wait... why were five of them shut out of the wedding?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.6
+  },
+  {
+   "id": "intro",
+   "say": "Jesus told a story about ten young women, waiting at night to meet a bridegroom, each with a lamp.",
+   "caption": "Jesus told a story about ten young women, waiting at night to meet a bridegroom, each with a lamp.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "wise",
+   "say": "Five were wise, and took extra oil. Five were foolish, and took none.",
+   "caption": "Five were wise, and took extra oil. Five were foolish, and took none.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "slept",
+   "say": "The bridegroom was late, and they all fell asleep.",
+   "caption": "The bridegroom was late, and they all fell asleep.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "cry",
+   "say": "At midnight there was a cry: Behold, the bridegroom cometh; go ye out to meet him.",
+   "caption": "At midnight there was a cry: “Behold, the bridegroom cometh; go ye out to meet him.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "out",
+   "say": "The foolish said their lamps had gone out, and went to buy more oil.",
+   "caption": "The foolish said their lamps had gone out, and went to buy more oil.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "shut",
+   "say": "While they were gone, the bridegroom came. Those who were ready went in with him, and the door was shut.",
+   "caption": "While they were gone, the bridegroom came. Those who were ready went in with him, “and the door was shut.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "watch",
+   "say": "Jesus said: Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.",
+   "caption": "Jesus said: “Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "close",
+   "say": "So be ready, every day.",
+   "caption": "So be ready, every day.",
+   "pause_after": 0.7
+  },
+  {
+   "id": "end",
+   "say": "What helps you stay ready? Tell us below, and follow for all of Advent.",
+   "caption": "What helps you stay ready? Tell us below, and follow for all of Advent.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}

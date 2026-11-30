@@ -1,0 +1,137 @@
+{
+ "id": "05-ten-virgins",
+ "title": "The Ten Virgins",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... why were five of them shut out of the wedding?",
+   "pause": 0.6,
+   "show": {
+    "kind": "hook_book",
+    "tile": "Midnight?",
+    "pills": [
+     {
+      "text": "Why were five shut out? 🪔",
+      "place": "bottom"
+     }
+    ]
+   },
+   "lumi": true
+  },
+  {
+   "id": "intro",
+   "say": "Jesus told a story about ten young women, waiting at night to meet a bridegroom, each with a lamp.",
+   "pause": 0.55,
+   "show": {
+    "kind": "wedding_night",
+    "foolish_at": "Five were foolish",
+    "sleep_at": "The bridegroom was late",
+    "cry_at": "At midnight",
+    "out_at": "The foolish said",
+    "leave_at": "went to buy",
+    "come_at": "While they were gone",
+    "shut_at": "door was shut",
+    "watch_at": "Jesus said",
+    "pills": [
+     {
+      "text": "Matthew 25:6 (KJV)",
+      "from": "Behold",
+      "to": 3
+     },
+     {
+      "text": "Matthew 25:10 (KJV)",
+      "from": "door was shut",
+      "to": 5
+     },
+     {
+      "text": "Matthew 25:13 (KJV)",
+      "from": "Watch",
+      "to": 6
+     }
+    ],
+    "wise_at": "Five were wise"
+   }
+  },
+  {
+   "id": "wise",
+   "say": "Five were wise, and took extra oil. Five were foolish, and took none.",
+   "pause": 0.55
+  },
+  {
+   "id": "slept",
+   "say": "The bridegroom was late, and they all fell asleep.",
+   "pause": 0.55
+  },
+  {
+   "id": "cry",
+   "say": "At midnight there was a cry: Behold, the bridegroom cometh; go ye out to meet him.",
+   "cap": "At midnight there was a cry: “Behold, the bridegroom cometh; go ye out to meet him.”",
+   "pause": 0.6
+  },
+  {
+   "id": "out",
+   "say": "The foolish said their lamps had gone out, and went to buy more oil.",
+   "pause": 0.55
+  },
+  {
+   "id": "shut",
+   "say": "While they were gone, the bridegroom came. Those who were ready went in with him, and the door was shut.",
+   "cap": "While they were gone, the bridegroom came. Those who were ready went in with him, “and the door was shut.”",
+   "pause": 0.6
+  },
+  {
+   "id": "watch",
+   "say": "Jesus said: Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.",
+   "cap": "Jesus said: “Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.”",
+   "pause": 0.6
+  },
+  {
+   "id": "close",
+   "say": "So be ready, every day.",
+   "pause": 0.7
+  },
+  {
+   "id": "end",
+   "say": "What helps you stay ready? Tell us below, and follow for all of Advent.",
+   "pause": 0.55,
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   },
+   "lumi": true
+  }
+ ],
+ "cover": {
+  "t": 23.9,
+  "lines": [
+   "FIVE RAN",
+   "OUT OF OIL"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-04T05:30:00+05:30",
+  "ig_post_at": "2026-12-03T23:30:00+05:30",
+  "youtube_title": "Why Were Five of Them Shut Out? The Ten Virgins",
+  "youtube_description": "In Matthew 25, Jesus tells of ten young women waiting at night with their lamps to meet a bridegroom. Five took extra oil and five took none. At midnight came the cry; while the foolish five went to buy oil, the bridegroom came, those who were ready went in, and the door was shut. Jesus said: \"Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.\"\n\nSources:\n• Matthew 25:1-13, King James Version\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoices: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Parable #Advent #Shorts",
+  "youtube_tags": [
+   "Ten Virgins",
+   "Parable of the Ten Virgins",
+   "Matthew 25",
+   "Jesus parables",
+   "Be ready",
+   "Advent",
+   "Bible story",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Ten lamps. Five ran out of oil. ✨\n\nIn Matthew 25, Jesus tells of ten young women waiting for a bridegroom. While the foolish five went to buy oil, he came, and those who were ready went in, \"and the door was shut\" (Matthew 25:10, KJV). Jesus said: \"Watch therefore, for ye know neither the day nor the hour wherein the Son of man cometh.\"\n\nFollow @thelampandclay for a Bible story every day.\n\nWhat helps you stay ready?\n\n#lampandclay #Parable #Advent #BibleStory #Faith"
+ }
+}

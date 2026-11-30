@@ -1,0 +1,84 @@
+{
+ "id": "05-ten-virgins",
+ "title": "The Ten Virgins",
+ "cover": {
+  "t": 23.9,
+  "lines": [
+   "FIVE RAN",
+   "OUT OF OIL"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "Midnight?",
+    "pills": [
+     {
+      "text": "Why were five shut out? 🪔",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "wedding_night",
+   "beats": [
+    "intro",
+    "wise",
+    "slept",
+    "cry",
+    "out",
+    "shut",
+    "watch",
+    "close"
+   ],
+   "f": {
+    "foolish_at": "Five were foolish",
+    "sleep_at": "The bridegroom was late",
+    "cry_at": "At midnight",
+    "out_at": "The foolish said",
+    "leave_at": "went to buy",
+    "come_at": "While they were gone",
+    "shut_at": "door was shut",
+    "watch_at": "Jesus said",
+    "pills": [
+     {
+      "text": "Matthew 25:6 (KJV)",
+      "from": "Behold",
+      "to": 3
+     },
+     {
+      "text": "Matthew 25:10 (KJV)",
+      "from": "door was shut",
+      "to": 5
+     },
+     {
+      "text": "Matthew 25:13 (KJV)",
+      "from": "Watch",
+      "to": 6
+     }
+    ],
+    "wise_at": "Five were wise"
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}
