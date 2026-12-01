@@ -51,6 +51,12 @@ first one about 20 Dec ("The Christmas Story"), then decide by results.
 
 **Rules that stay:** script and fact sheet approval before animation; KJV/WEB only; "The Bible says" vs. "tradition" vs. "historians"; the sacred-figure rules; the release-gate reviewer.
 
+### 2c. Re-cuts of earlier Reels (owner-approved, 1 Dec 2026)
+- **Day 2 re-cut, about 21 Dec:** "Who is the Prince of Peace?". Same Isaiah 9:6 story with a NEW hook, a new opening
+  shot and a new cover/title, so it is a fresh video, not a duplicate (Day 2 got low reach while the Instagram account
+  was briefly restricted). Make it on a Mac batch day; it replaces or joins that week's calendar slot. Never delete
+  and re-upload the same file.
+
 ## 2. Content pillars
 | # | Pillar | Format | Share of posts |
 |---|---|---|---|
