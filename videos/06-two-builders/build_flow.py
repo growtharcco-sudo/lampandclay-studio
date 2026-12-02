@@ -111,6 +111,12 @@ def main():
     da.rounded_rectangle([968, 1836, 1031, 1879], radius=21, fill=(240, 240, 240, 150))
     fa = ImageFont.truetype(FONT, 26); tw = da.textlength("AI", font=fa)
     da.text((999.5 - tw / 2, 1842), "AI", font=fa, fill=(70, 70, 70, 235))
+    # channel logo over Flow's sparkle mark (owner's decision, 2 Dec 2026); an "AI" label stays on screen throughout
+    BUG = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    bl = Image.open(LOGO).convert("RGB").resize((96, 96), Image.LANCZOS)
+    bm = Image.new("L", (96, 96), 0); ImageDraw.Draw(bm).ellipse([0, 0, 95, 95], fill=255)
+    ImageDraw.Draw(BUG).ellipse([848, 1688, 952, 1792], fill=(255, 214, 130, 255))
+    BUG.paste(bl, (852, 1692), bm)
     crop_a, crop_b = cuts[4], (seg["fellnot"]["end"] + seg["fell"]["start"]) / 2
     EB, EG = Image.open(eb), Image.open(eg)
     cap_imgs = []
@@ -140,10 +146,10 @@ def main():
             e = EB.copy()
             e.putalpha(e.getchannel("A").point(lambda v: int(v * fade)))
             im.alpha_composite(e)
+        im.alpha_composite(BUG)
         if t < pill_end:
             im.alpha_composite(PILL)
-        if crop_a <= t < crop_b:
-            im.alpha_composite(AIB)
+        im.alpha_composite(AIB)  # our own AI label on every shot (some Flow clips have none, the crop shot loses it)
         for (a, b, _), ci in zip(caps2, cap_imgs):
             if a <= t < b:
                 im.alpha_composite(ci)
@@ -155,7 +161,7 @@ def main():
     keys, imgs, durs = [], [], []
     def key(t):
         cap = next((k for k, (a, b, _) in enumerate(caps2) if a <= t < b), -1)
-        return (cap, t < pill_end, crop_a <= t < crop_b, round(glow_level(t), 2), round(min(1.0, max(0.0, (t - END_CARD) / 0.4)), 2))
+        return (cap, t < pill_end, round(glow_level(t), 2), round(min(1.0, max(0.0, (t - END_CARD) / 0.4)), 2))
     for t in times:
         k = key(t)
         if keys and keys[-1] == k:
