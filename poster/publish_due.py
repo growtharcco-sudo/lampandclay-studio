@@ -9,7 +9,11 @@ media branch <id>/video.mp4 and <id>/cover.jpg, served at $PAGES_BASE/<id>/...
 
 Release gate: the video served from Pages is downloaded and hashed BEFORE anything is posted. If it does not
 match APPROVED.json byte for byte, nothing is posted and the run fails loudly.
-Safe to re-run: what was already posted is recorded in queue/<id>/result.json and never posted twice.
+Never posts twice (4 Dec 2026: a lost save once let a second run post the same Reel again):
+  1. result.json is committed and pushed straight after EACH platform post (save_now, with retries);
+     if that push fails, the run stops at once and does not restart itself.
+  2. Before posting, Instagram (same caption, last 72 h) and YouTube (same title among recent uploads) are
+     asked whether the Reel is already live; if it is, that post is recorded instead of posting again.
 """
 import datetime as dt
 import hashlib
@@ -19,6 +23,7 @@ import shutil
 import sys
 import tempfile
 import time
+import subprocess
 import urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -66,6 +71,30 @@ def gate(d, local_video):
         raise GateError(f"video does not match the approved file (approved {rec.get('sha256', '')[:12]}, "
                            f"served {got[:12]}). Re-review needed.")
     return got
+
+
+class SaveError(RuntimeError):
+    """result.json could not be pushed: stop, so no later run can post the same Reel again."""
+
+
+def save_now(msg):
+    """Commit and push queue/ and posted/ right away; retry through races with other pushes."""
+    if DRY or not os.environ.get("GITHUB_ACTIONS"):
+        return
+    g = lambda *a: subprocess.run(["git", "-c", "user.name=lampandclay-bot", "-c", "user.email=lampandclay-bot@users.noreply.github.com", *a],
+                                 cwd=ROOT, capture_output=True, text=True)
+    g("add", "-A", "queue", "posted")
+    if g("diff", "--cached", "--quiet").returncode == 0:
+        return
+    g("commit", "-q", "-m", msg)
+    for i in range(6):
+        if g("pull", "-q", "--rebase", "origin", "main").returncode != 0:
+            g("rebase", "--abort")
+        if g("push", "-q", "origin", "HEAD:main").returncode == 0:
+            print("  saved:", msg)
+            return
+        time.sleep(5 + 5 * i)
+    raise SaveError("could not push result.json after 6 tries")
 
 
 def main():
@@ -117,9 +146,16 @@ def main():
             print("  release gate: GREEN (served video matches the approved file)")
             if yt_due:
                 import youtube
+                found = youtube.find_recent(post["youtube_title"])
+                if isinstance(found, dict):
+                    print("  YouTube: already live, not posting again:", found["yt_url"])
+                    res.update(found); json.dump(res, open(rp, "w"), indent=1); save_now(f"{vid}: YouTube already live")
+                    yt_due = False
+            if yt_due:
                 res.update(youtube.upload_short(local, post["youtube_title"], post["youtube_description"],
                                                 post.get("youtube_tags")))
                 json.dump(res, open(rp, "w"), indent=1)
+                save_now(f"{vid}: posted to YouTube")
                 print("  YouTube:", res["yt_url"], res.get("yt_privacy"))
                 try:                                     # thumbnail = the cover; never blocks the post
                     cov = os.path.join(tempfile.gettempdir(), f"{vid}_cover.jpg")
@@ -131,8 +167,14 @@ def main():
                 json.dump(res, open(rp, "w"), indent=1)
             if ig_due:
                 import instagram
-                res.update(instagram.publish_reel(video_url, post["instagram_caption"], cover_url))
+                found = instagram.find_recent(post["instagram_caption"])
+                if found:
+                    print("  Instagram: already live, not posting again:", found["ig_permalink"])
+                    res.update(found)
+                else:
+                    res.update(instagram.publish_reel(video_url, post["instagram_caption"], cover_url))
                 json.dump(res, open(rp, "w"), indent=1)
+                save_now(f"{vid}: posted to Instagram")
                 print("  Instagram:", res.get("ig_permalink"))
             changed = True
             if "yt_video_id" in res and "ig_media_id" in res:
@@ -143,6 +185,11 @@ def main():
                 except Exception:
                     pass
                 shutil.move(d, os.path.join(ROOT, "posted", vid))
+        except SaveError as e:                           # never carry on: a later run might post it again
+            print(f"  STOPPED: {e}")
+            open(os.path.join(ROOT, ".changed"), "w").write("1")
+            open(os.path.join(ROOT, ".save_failed"), "w").write(str(e))
+            sys.exit(2)
         except Exception as e:                           # record and keep going; the run is marked failed at the end
             failures += 1
             res["last_error"] = f"{now.isoformat()} {e}"

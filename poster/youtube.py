@@ -45,6 +45,24 @@ def upload_short(path, title, description, tags=None, privacy=None):
             "yt_privacy": resp.get("status", {}).get("privacyStatus")}
 
 
+def find_recent(title, n=15):
+    """Duplicate guard: a recent upload on the channel with this exact title, or None.
+    Returns "unknown" if the token can't list uploads (upload-only scope); the caller then relies on result.json."""
+    try:
+        yt = _client()
+        ch = yt.channels().list(part="contentDetails", mine=True).execute()
+        up = ch["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+        items = yt.playlistItems().list(part="snippet", playlistId=up, maxResults=n).execute().get("items", [])
+    except Exception:
+        return "unknown"
+    for it in items:
+        sn = it["snippet"]
+        if sn.get("title", "").strip() == title[:100].strip():
+            vid = sn["resourceId"]["videoId"]
+            return {"yt_video_id": vid, "yt_url": f"https://youtube.com/shorts/{vid}", "yt_privacy": "found existing"}
+    return None
+
+
 def set_thumbnail(video_id, image_path, tries=8, wait=45):
     """Use the cover as the Short's thumbnail. YouTube only applies it once the video has processed, so retry.
     Custom Shorts thumbnails are not enabled for every channel yet; a refusal never blocks the post."""

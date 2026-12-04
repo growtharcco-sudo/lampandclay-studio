@@ -60,6 +60,22 @@ def publish_reel(video_url, caption, cover_url=None, ai_label=True, token=None, 
     return {"ig_media_id": mid, "ig_permalink": link}
 
 
+def find_recent(caption, hours=72, token=None, user_id=None):
+    """Duplicate guard: the Reel already on the account with this exact caption, posted in the last `hours`.
+    Returns {"ig_media_id", "ig_permalink"} or None. Raises if Instagram can't be asked (then nothing is posted)."""
+    import datetime as dt
+    token = token or _env("IG_TOKEN"); user_id = user_id or _env("IG_USER_ID")
+    r = _check(requests.get(f"{_base(token)}/{user_id}/media", timeout=30,
+                            params={"fields": "id,caption,permalink,timestamp", "limit": 25, "access_token": token}))
+    since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=hours)
+    want = " ".join((caption or "").split())
+    for m in r.get("data", []):
+        ts = dt.datetime.strptime(m["timestamp"], "%Y-%m-%dT%H:%M:%S%z")
+        if ts >= since and " ".join((m.get("caption") or "").split()) == want:
+            return {"ig_media_id": m["id"], "ig_permalink": m.get("permalink")}
+    return None
+
+
 def refresh_token(token):
     """Instagram-login tokens last 60 days; refreshing returns a fresh 60-day token.
     Facebook/system-user tokens (EAA...) are refreshed differently or never expire, so they are returned unchanged."""
