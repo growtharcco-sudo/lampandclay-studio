@@ -22,5 +22,5 @@
   .verse.tablet .vt{font-size:60px;line-height:1.22;color:#3a1808;text-shadow:0 2px 1px rgba(255,226,190,.6),0 -1px 1px rgba(40,14,4,.55)}
   .verse.tablet .vr{margin-top:30px;font-size:27px;letter-spacing:3px;color:#5a2e14;text-shadow:0 2px 1px rgba(255,226,190,.5)}
   .pill.headline{top:170px;width:960px;padding:0;background:none;border:none;box-shadow:none;white-space:normal;text-align:center;
-    font-size:92px;line-height:1.08;color:#fff;-webkit-text-stroke:15px #1c1222;paint-order:stroke fill;text-shadow:0 8px 22px rgba(0,0,0,.5)}
+    font-size:82px;line-height:1.1;color:#fff;-webkit-text-stroke:14px #1c1222;paint-order:stroke fill;text-shadow:0 8px 22px rgba(0,0,0,.5)}
   .pill.headline .q{color:#ffd56a}

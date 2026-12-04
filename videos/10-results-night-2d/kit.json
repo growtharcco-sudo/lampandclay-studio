@@ -1,0 +1,136 @@
+{
+ "id": "10-results-night",
+ "title": "Results Night",
+ "cover": {
+  "t": 1.6,
+  "lines": [
+   "NO SLEEP?",
+   "READ THIS."
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "night_room",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "shot": "wide",
+    "clock": "1:12",
+    "notes": [
+     [
+      "Results",
+      "Published at 9:00 AM"
+     ],
+     [
+      "Class group chat",
+      "47 new messages"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "Refreshing the results page <span class=\"q\">at 1&nbsp;a.m.?</span>",
+      "place": "headline"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "phone_screen",
+   "beats": [
+    "phone"
+   ],
+   "f": {
+    "clock": "1:12",
+    "date": "",
+    "notes": [
+     [
+      "Results",
+      "Published at 9:00 AM"
+     ],
+     [
+      "Class group chat",
+      "47 new messages"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "One verse for your moment · No. 1"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "night_room",
+   "beats": [
+    "checked"
+   ],
+   "f": {
+    "shot": "close",
+    "clock": "1:12",
+    "notes": [
+     [
+      "Results",
+      "Published at 9:00 AM"
+     ],
+     [
+      "Class group chat",
+      "47 new messages"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "“...casting all your worries on him, because he cares for you.”",
+    "ref": "1 PETER 5:7 · WORLD ENGLISH BIBLE"
+   }
+  },
+  {
+   "kind": "night_room",
+   "beats": [
+    "simple"
+   ],
+   "f": {
+    "shot": "wide",
+    "clock": "1:12",
+    "calm_at": "Look closely",
+    "notes": [
+     [
+      "Results",
+      "Published at 9:00 AM"
+     ],
+     [
+      "Class group chat",
+      "47 new messages"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "What it means for you"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "wave_at": "follow",
+    "pills": [
+     {
+      "text": "Send to a friend waiting on results",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

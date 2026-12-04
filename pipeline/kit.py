@@ -159,9 +159,14 @@ STUB = """<!doctype html>
 <div id="flash"></div><div id="fade"></div>
 <div id="overlay"><div id="logo"><div class="cross"></div><div class="name">Lamp &amp; Clay</div><div class="sub"></div></div></div>
 <!-- Built by pipeline/kit.py from briefs/{id}.json. Edit the brief, not this file. -->
-<script type="module">import {{ runKit }} from '/lib/kit.js'; await runKit();</script>
+<script type="module">{runner}</script>
 </body></html>
 """
+
+
+RUN3D = "import { runKit } from '/lib/kit.js'; await runKit();"
+RUN2D = "import { runKit2D } from '/lib/kit2d.js'; await runKit2D();"  # brief "style": "2d" (lib/kit2d.js)
+KINDS_2D = {"night_room", "phone_screen", "verse_card", "end_card"}
 
 
 def main():
@@ -170,11 +175,13 @@ def main():
     brief = json.load(open(sys.argv[1]))
     script, kit = build(brief)
     probs = layout_check(brief, script, kit)
+    if brief.get("style") == "2d":
+        probs += [f"scene {n}: no 2D version of '{sc['kind']}' yet" for n, sc in enumerate(kit["scenes"]) if sc["kind"] not in KINDS_2D]
     out = os.path.join(ROOT, "videos", brief["id"]) if "--out" not in sys.argv else sys.argv[sys.argv.index("--out") + 1]
     os.makedirs(out, exist_ok=True)
     json.dump(script, open(os.path.join(out, "script.json"), "w"), indent=1, ensure_ascii=False)
     json.dump(kit, open(os.path.join(out, "kit.json"), "w"), indent=1, ensure_ascii=False)
-    open(os.path.join(out, "scene.html"), "w").write(STUB.format(title=brief["title"].replace("<", ""), id=brief["id"]))
+    open(os.path.join(out, "scene.html"), "w").write(STUB.format(title=brief["title"].replace("<", ""), id=brief["id"], runner=RUN2D if brief.get("style") == "2d" else RUN3D))
     if "post" in brief:
         json.dump(brief["post"], open(os.path.join(out, "post.json"), "w"), indent=1, ensure_ascii=False)
     print("wrote", os.path.relpath(out, ROOT), "(script.json, kit.json, scene.html" + (", post.json)" if "post" in brief else ")"))

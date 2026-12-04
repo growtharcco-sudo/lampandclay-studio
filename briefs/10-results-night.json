@@ -5,7 +5,7 @@
  "beats": [
   {
    "id": "hook",
-   "say": "Refreshing the results page at 1 a.m.? Put the worry down for a moment. This verse is for you.",
+   "say": "Results in the morning, and you can't sleep? The Bible has one verse for that.",
    "pause": 0.5,
    "show": {
     "kind": "night_room",
@@ -14,7 +14,7 @@
     "notes": [
      [
       "Results",
-      "Published at 9:00 AM"
+      "Out at 9:00 AM"
      ],
      [
       "Class group chat",
@@ -23,7 +23,7 @@
     ],
     "pills": [
      {
-      "text": "Refreshing the results page <span class=\"q\">at 1&nbsp;a.m.?</span>",
+      "text": "Results in the morning? <span class=\"q\">Can't sleep?</span>",
       "place": "headline"
      }
     ]
@@ -31,7 +31,7 @@
   },
   {
    "id": "phone",
-   "say": "Mateo's results go online at nine. He has refreshed the page eleven times.",
+   "say": "It's past 1 a.m. Mateo's results come out at nine, but he can't stop checking his phone.",
    "pause": 0.45,
    "show": {
     "kind": "phone_screen",
@@ -40,7 +40,7 @@
     "notes": [
      [
       "Results",
-      "Published at 9:00 AM"
+      "Out at 9:00 AM"
      ],
      [
       "Class group chat",
@@ -65,7 +65,7 @@
     "notes": [
      [
       "Results",
-      "Published at 9:00 AM"
+      "Out at 9:00 AM"
      ],
      [
       "Class group chat",
@@ -87,7 +87,7 @@
   },
   {
    "id": "simple",
-   "say": "Look closely: all your worries, not just the small ones. Your answers are already written. Refreshing won't change a single mark. So hand every what if to God, and rest. He cares for you, whatever the results say.",
+   "say": "Look closely: all your worries, not just the small ones. Your answers are already written. Checking your phone won't change a single mark. So hand every what if to God, and rest. He cares for you, whatever the results say.",
    "pause": 0.9,
    "show": {
     "kind": "night_room",
@@ -97,7 +97,7 @@
     "notes": [
      [
       "Results",
-      "Published at 9:00 AM"
+      "Out at 9:00 AM"
      ],
      [
       "Class group chat",
@@ -139,8 +139,8 @@
   "breaking": false,
   "post_at": "2026-12-09T05:30:00+05:30",
   "ig_post_at": "2026-12-08T23:30:00+05:30",
-  "youtube_title": "Refreshing the Results Page at 1 a.m.? One Bible Verse for That",
-  "youtube_description": "Mateo's results go online at nine, and the what ifs won't stop. One verse for that moment: \"casting all your worries on him, because he cares for you\" (1 Peter 5:7, World English Bible). It says all your worries, not just the small ones. Your answers are already written, so hand every what if to God and rest.\n\nOne verse for your moment, No. 1. Mateo is a fictional character.\n\nSources:\n• 1 Peter 5:7, World English Bible\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#BibleVerse #ExamStress #Shorts",
+  "youtube_title": "Results in the Morning and You Can't Sleep? One Bible Verse for That",
+  "youtube_description": "It's past 1 a.m., Mateo's results come out at nine, and the what ifs won't stop. One verse for that moment: \"casting all your worries on him, because he cares for you\" (1 Peter 5:7, World English Bible). It says all your worries, not just the small ones. Your answers are already written, so hand every what if to God and rest.\n\nOne verse for your moment, No. 1. Mateo is a fictional character.\n\nSources:\n• 1 Peter 5:7, World English Bible\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#BibleVerse #ExamStress #Shorts",
   "youtube_tags": [
    "1 Peter 5:7",
    "cast all your worries on him",
@@ -152,5 +152,6 @@
    "Lamp and Clay"
   ],
   "instagram_caption": "Results at nine. Rest right now. 🌙\n\n\"casting all your worries on him, because he cares for you.\" (1 Peter 5:7, WEB)\n\nAll your worries. Not just the small ones.\n\nOne verse for your moment, No. 1. Know someone waiting on results? Send them this.\n\nWhat are you waiting to hear back about?\n\n#lampandclay #BibleVerse #ExamStress #Anxiety #Faith"
- }
+ },
+ "style": "2d"
 }

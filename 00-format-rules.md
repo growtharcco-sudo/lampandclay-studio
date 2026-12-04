@@ -30,7 +30,7 @@ These apply from Day 3 on, alongside `00-sacred-figures-guidelines.md`. Days 1 a
 | **Joy** | a friend from Europe or North America | warm, practical | rounds out the cast | January (after the Advent series) |
 
 - **Represent Christians worldwide.** Together the cast covers Africa (Lumi, Nana), Asia (Kai), Latin America (Mateo) and Europe/North America (Joy), so viewers everywhere see someone like themselves. Every character is a real personality, never a stereotype: no accent jokes, no clichés, no costume-style "national dress".
-- **One locked design each.** Every character gets one design, built as a reusable builder function in `lib/clay3d.js` (like `buildLumi`) on their debut day and reused unchanged after that.
+- **One locked design each.** Every character gets one design, built as a reusable builder function in `lib/clay3d.js` (like `buildLumi`) on their debut day and reused unchanged after that. In 2D Reels the matching locked drawings are `drawMateo` / `drawLumi` in `lib/kit2d.js` (same look, same outfit).
 - **Modern framing only.** Cast members appear only in the hook and end card, never in Bible scenes. The mascot screen-time limit applies to the whole cast together: **about 10–15% of runtime**.
 - Bible figures are always Middle Eastern and historically accurate (sacred-figures rule 7), and kept separate from the modern cast.
 
@@ -41,8 +41,14 @@ lamp (`verse_card`: exact KJV or WEB text with reference and translation), then 
 explanation, always labelled, never presented as the verse; point at the verse's own words), then a share line and
 follow. Kit kinds: `night_room`, `phone_screen`, `verse_card`, `end_card`.
 - **Our own version, not a copy** (owner, 4 Dec 2026): the format idea came from another faith page. Never reuse that
-  page's hooks, story details, labels or share lines word for word; write every hook, detail and line fresh.
-- **Keep the clay look.** It is what makes us recognisable. Borrow structure (hook, story, verse, meaning, share), not visuals.
+  page's story details, labels or share lines word for word. The hook may follow its proven pattern ("<moment>, and you
+  can't sleep? The Bible has one verse for that."; owner OK'd it 4 Dec 2026); write everything after the hook fresh.
+- **Drawn in 2D** (owner's decision in chat, 4 Dec 2026, after a side-by-side clay vs 2D test of "Results Night": "2D is
+  still better"). This series uses `lib/kit2d.js` (brief `"style": "2d"`): flat illustration with soft light. The 2D
+  designs are locked like the clay ones: Mateo = `drawMateo`, Lumi = `drawLumi` in `lib/kit2d.js`, same character,
+  colours and outfit as the clay builders. The verse sits on a flat-drawn clay tablet lit by a clay oil lamp.
+  Bible-story Reels stay in clay until the owner decides otherwise.
+- Clocks and times on screen must match the story beat (night at 1:12, morning at dawn).
 - **Exception to the cast rule:** in this series a cast member carries the story for most of the runtime. It has no Bible
   scenes and no sacred figures, so the reason for the "hook and end card only" limit does not apply. Lumi stays on the
   end card only. Mateo debuts here (4 Dec 2026, `buildMateo` in `lib/clay3d.js`, locked design).
