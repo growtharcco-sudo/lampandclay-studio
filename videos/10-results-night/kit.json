@@ -1,0 +1,130 @@
+{
+ "id": "10-results-night",
+ "title": "Results Night",
+ "cover": {
+  "t": 1.6,
+  "lines": [
+   "NO SLEEP?",
+   "READ THIS."
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "night_room",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "shot": "wide",
+    "clock": "1:00",
+    "notes": [
+     [
+      "Reminder",
+      "Results out at 9:00 AM"
+     ],
+     [
+      "Mum",
+      "Everyone is praying for you!"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "One verse for your moment · No. 1"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "phone_screen",
+   "beats": [
+    "phone"
+   ],
+   "f": {
+    "clock": "1:00",
+    "date": "",
+    "notes": [
+     [
+      "Reminder",
+      "Results out at 9:00 AM"
+     ],
+     [
+      "Mum",
+      "Everyone is praying for you!"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "night_room",
+   "beats": [
+    "checked"
+   ],
+   "f": {
+    "shot": "close",
+    "clock": "1:00",
+    "notes": [
+     [
+      "Reminder",
+      "Results out at 9:00 AM"
+     ],
+     [
+      "Mum",
+      "Everyone is praying for you!"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "“...casting all your worries on him, because he cares for you.”",
+    "ref": "1 PETER 5:7 · WORLD ENGLISH BIBLE"
+   }
+  },
+  {
+   "kind": "night_room",
+   "beats": [
+    "simple"
+   ],
+   "f": {
+    "shot": "wide",
+    "clock": "1:00",
+    "calm_at": "In simple words",
+    "notes": [
+     [
+      "Reminder",
+      "Results out at 9:00 AM"
+     ],
+     [
+      "Mum",
+      "Everyone is praying for you!"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "In simple words"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "wave_at": "follow",
+    "pills": [
+     {
+      "text": "Send to someone waiting for results",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -100,7 +100,7 @@ Each video has its own scene, set, camera work and music, so the channel is neve
 | 7 | Sat 5 Dec | Fact | The real Nicholas of Myra: what history knows vs. legend | historical sources |
 | 8 | Sun 6 Dec | Seasons | Advent week 2 and the story of the Advent wreath | Wichern, 1839 |
 | 9 | Mon 7 Dec | Story | Gabriel visits Mary 🎬 *no Lumi* | Luke 1:26–38 |
-| 10 | Tue 8 Dec | Verse | "For with God nothing shall be impossible" 👵 *Nana debuts* | Luke 1:37 |
+| 10 | Tue 8 Dec | Verse | **One verse for your moment No. 1: "Results Night"** (owner test, 4 Dec; Mateo debuts). Luke 1:37 and Nana's debut move to a later verse day | 1 Pet 5:7 |
 | 11 | Wed 9 Dec | Story | Mary visits Elizabeth | Luke 1:39–56 |
 | 12 | Thu 10 Dec | Fact | Bethlehem means "house of bread" 🧒 *Kai debuts* | Hebrew *Beit Lechem*; John 6:35 |
 | 13 | Fri 11 Dec | Story | Joseph's dream 🎬 *no Lumi* | Matt 1:18–25 |
@@ -114,7 +114,7 @@ Each video has its own scene, set, camera work and music, so the channel is neve
 | 21 | Sat 19 Dec | Family Q | The shepherds hurry to Bethlehem | Luke 2:15–20 |
 | 22 | Sun 20 Dec | Seasons | Advent week 4: Love | John 3:16 |
 | 23 | Mon 21 Dec | Story | Simeon and Anna meet baby Jesus 🎬 *no Lumi* | Luke 2:25–38 |
-| 24 | Tue 22 Dec | Fact | Why 25 December? (and why many Orthodox celebrate on 7 January) 🧑 *Mateo debuts* | church history |
+| 24 | Tue 22 Dec | Fact | Why 25 December? (and why many Orthodox celebrate on 7 January) | church history |
 | 25 | Wed 23 Dec | Verse | Emmanuel: "God with us" | Matt 1:23 |
 | 26 | Thu 24 Dec | Story | **The Christmas story in 60 seconds** (hero video) 🎬 *no Lumi* | Luke 2:1–20 |
 | 27 | Fri 25 Dec | Seasons | "Glory to God in the highest", with our own arrangement of *Silent Night* | Luke 2:14 |
@@ -124,7 +124,7 @@ Each video has its own scene, set, camera work and music, so the channel is neve
 
 Coming next: Epiphany (6 Jan) and Orthodox Christmas (7 Jan), then a "Parables of Jesus" series in January.
 🎬 **no Lumi** = 7 of 30 days (about 1 in 4). These open straight on a Bible scene with a strong visual hook, and the end card shows only the logo and lantern. Days 1 and 2 were made before the Lumi rules and stay as they are.
-👵🧒🧑 = a supporting-cast member's first appearance (Nana Day 10, Kai Day 12, Mateo Day 24; Joy in January). See `00-format-rules.md`.
+👵🧒🧑 = a supporting-cast member's first appearance (Nana Day 10, Kai Day 12, Mateo Day 10; Joy in January). See `00-format-rules.md`.
 
 Every topic gets its own fact sheet and your approval before animation.
 

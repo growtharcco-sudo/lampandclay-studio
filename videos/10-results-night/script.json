@@ -1,0 +1,43 @@
+{
+ "title": "Results Night",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Results come out in the morning, and you can't sleep? The Bible has one verse for that.",
+   "caption": "Results come out in the morning, and you can't sleep? The Bible has one verse for that.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "phone",
+   "say": "It's 1 a.m. Mateo's exam results come out at nine.",
+   "caption": "It's 1 a.m. Mateo's exam results come out at nine.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "checked",
+   "say": "He's checked the website twenty times, and his mum has already told the whole family.",
+   "caption": "He's checked the website twenty times, and his mum has already told the whole family.",
+   "pause_after": 1.0
+  },
+  {
+   "id": "verse",
+   "say": "First Peter five, verse seven: casting all your worries on him, because he cares for you.",
+   "caption": "1 Peter 5:7: “casting all your worries on him, because he cares for you.”",
+   "pause_after": 1.0
+  },
+  {
+   "id": "simple",
+   "say": "In simple words: the hard work is already done. Checking again won't change a single grade. It only costs you sleep. Hand the worry to God. He cares about you, whatever the results say.",
+   "caption": "In simple words: the hard work is already done. Checking again won't change a single grade. It only costs you sleep. Hand the worry to God. He cares about you, whatever the results say.",
+   "pause_after": 0.9
+  },
+  {
+   "id": "end",
+   "say": "Send this to someone waiting for results, and follow for one verse for every moment.",
+   "caption": "Send this to someone waiting for results, and follow for one verse for every moment."
+  }
+ ]
+}

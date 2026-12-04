@@ -26,13 +26,25 @@ These apply from Day 3 on, alongside `00-sacred-figures-guidelines.md`. Days 1 a
 |---|---|---|---|---|
 | **Nana** | Lumi's grandmother (same family as Lumi, from Africa) | warm, wise, patient, gentle humour | "verse meaning" videos | Day 10, Tue 8 Dec ("nothing shall be impossible") |
 | **Kai** | Lumi's best friend, Filipino | curious, a little skeptical, asks "but how do we know?" | "Did you know?" videos | Day 12, Thu 10 Dec ("Bethlehem means house of bread") |
-| **Mateo** | Lumi's teen cousin, Brazilian | thoughtful, older-audience questions | older-audience topics | Day 24, Tue 22 Dec ("Why 25 December?") |
+| **Mateo** | Lumi's teen cousin, Brazilian | thoughtful, older-audience questions | older-audience topics | Day 10, Tue 8 Dec ("Results Night", One verse for your moment No. 1; moved up 4 Dec 2026) |
 | **Joy** | a friend from Europe or North America | warm, practical | rounds out the cast | January (after the Advent series) |
 
 - **Represent Christians worldwide.** Together the cast covers Africa (Lumi, Nana), Asia (Kai), Latin America (Mateo) and Europe/North America (Joy), so viewers everywhere see someone like themselves. Every character is a real personality, never a stereotype: no accent jokes, no clichés, no costume-style "national dress".
 - **One locked design each.** Every character gets one design, built as a reusable builder function in `lib/clay3d.js` (like `buildLumi`) on their debut day and reused unchanged after that.
 - **Modern framing only.** Cast members appear only in the hook and end card, never in Bible scenes. The mascot screen-time limit applies to the whole cast together: **about 10–15% of runtime**.
 - Bible figures are always Middle Eastern and historically accurate (sacred-figures rule 7), and kept separate from the modern cast.
+
+## Series: "One verse for your moment" (owner's decision, 4 Dec 2026; a test, judged after 2 weeks)
+A modern-life Reel of about 40 s, built on a format that worked for a similar faith channel: hook on a specific moment
+("Results come out in the morning, and you can't sleep? The Bible has one verse for that."), 2 or 3 short story beats
+about a named, fictional cast member, the verse card (exact KJV or WEB text with reference and translation), then
+"In simple words:" (our explanation, always labelled, never presented as the verse), then a share line ("Send this to
+someone who...") and follow. Kit kinds: `night_room`, `phone_screen`, `verse_card`, `end_card`.
+- **Exception to the cast rule:** in this series a cast member carries the story for most of the runtime. It has no Bible
+  scenes and no sacred figures, so the reason for the "hook and end card only" limit does not apply. Lumi stays on the
+  end card only. Mateo debuts here (4 Dec 2026, `buildMateo` in `lib/clay3d.js`, locked design).
+- Number the series ("One verse for your moment · No. N"). The description says the character is fictional.
+- A verse that starts mid-sentence is shown with a leading "..." and is never capitalised or completed.
 
 ## Visual QA (every video)
 Before the final render, review stills every ~1.5 s, plus full-resolution crops of every character close-up, and fix anything below. Report each item to the user as **pass** or **fix**.

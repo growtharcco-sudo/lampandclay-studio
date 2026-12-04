@@ -1,0 +1,86 @@
+{
+ "id": "10-results-night",
+ "title": "Results Night",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Results come out in the morning, and you can't sleep? The Bible has one verse for that.",
+   "pause": 0.5,
+   "show": {
+    "kind": "night_room",
+    "shot": "wide",
+    "clock": "1:00",
+    "notes": [["Reminder", "Results out at 9:00 AM"], ["Mum", "Everyone is praying for you!"]],
+    "pills": [{"text": "One verse for your moment · No. 1"}]
+   }
+  },
+  {
+   "id": "phone",
+   "say": "It's 1 a.m. Mateo's exam results come out at nine.",
+   "pause": 0.45,
+   "show": {
+    "kind": "phone_screen",
+    "clock": "1:00",
+    "date": "",
+    "notes": [["Reminder", "Results out at 9:00 AM"], ["Mum", "Everyone is praying for you!"]]
+   }
+  },
+  {
+   "id": "checked",
+   "say": "He's checked the website twenty times, and his mum has already told the whole family.",
+   "pause": 1.0,
+   "show": {
+    "kind": "night_room",
+    "shot": "close",
+    "clock": "1:00",
+    "notes": [["Reminder", "Results out at 9:00 AM"], ["Mum", "Everyone is praying for you!"]]
+   }
+  },
+  {
+   "id": "verse",
+   "say": "First Peter five, verse seven: casting all your worries on him, because he cares for you.",
+   "cap": "1 Peter 5:7: “casting all your worries on him, because he cares for you.”",
+   "pause": 1.0,
+   "show": {
+    "kind": "verse_card",
+    "text": "“...casting all your worries on him, because he cares for you.”",
+    "ref": "1 PETER 5:7 · WORLD ENGLISH BIBLE"
+   }
+  },
+  {
+   "id": "simple",
+   "say": "In simple words: the hard work is already done. Checking again won't change a single grade. It only costs you sleep. Hand the worry to God. He cares about you, whatever the results say.",
+   "pause": 0.9,
+   "show": {
+    "kind": "night_room",
+    "shot": "wide",
+    "clock": "1:00",
+    "calm_at": "In simple words",
+    "notes": [["Reminder", "Results out at 9:00 AM"], ["Mum", "Everyone is praying for you!"]],
+    "pills": [{"text": "In simple words"}]
+   }
+  },
+  {
+   "id": "end",
+   "say": "Send this to someone waiting for results, and follow for one verse for every moment.",
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "wave_at": "follow",
+    "pills": [{"text": "Send to someone waiting for results", "place": "bottom"}]
+   }
+  }
+ ],
+ "cover": {"t": 1.6, "lines": ["NO SLEEP?", "READ THIS."]},
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-09T05:30:00+05:30",
+  "ig_post_at": "2026-12-08T23:30:00+05:30",
+  "youtube_title": "Results in the Morning and You Can't Sleep? One Bible Verse for That",
+  "youtube_description": "It's 1 a.m. and the results come out at nine. One verse for that moment: \"casting all your worries on him, because he cares for you\" (1 Peter 5:7, World English Bible). In simple words: the hard work is already done. Hand the worry to God. He cares about you, whatever the results say.\n\nOne verse for your moment, No. 1. Mateo is a fictional character.\n\nSources:\n• 1 Peter 5:7, World English Bible\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#BibleVerse #ExamStress #Shorts",
+  "youtube_tags": ["1 Peter 5:7", "cast all your worries on him", "Bible verse for anxiety", "exam results", "can't sleep", "exam stress", "Christian encouragement", "Lamp and Clay"],
+  "instagram_caption": "Results at nine. Rest right now. 🌙\n\n\"casting all your worries on him, because he cares for you.\" (1 Peter 5:7, WEB)\n\nOne verse for your moment, No. 1. Send this to someone waiting for results.\n\nWhat are you waiting to hear back about?\n\n#lampandclay #BibleVerse #ExamStress #Anxiety #Faith"
+ }
+}

@@ -30,6 +30,11 @@ Scene kinds and fields ("ref" = a word/phrase spoken in this scene, or a number 
   home       Zacharias and Elisabeth in their house; joy: true = they turn to each other, warm light. pills
   wedding_night  Matthew 25: ten young women with oil lamps by a wedding house at night (bridegroom never shown);
              refs foolish_at, sleep_at, cry_at, out_at, leave_at, come_at, shut_at, watch_at. pills
+  night_room "One verse for your moment" series: Mateo sitting up in bed at night with his phone. shot: wide|close,
+             clock (bedside clock text), notes=[[who, text]] (phone lock screen), calm_at: ref (warm dawn light,
+             he looks up and smiles; or calm: true for the whole scene), captionTop. pills
+  phone_screen  his phone face-up on the duvet, seen from above: clock, date, notes=[[who, text]] (max 3). pills
+  verse_card the dark gold verse card: text (the exact verse, HTML-escaped), ref ("1 PETER 5:7 (WEB)"); captions hidden.
   pills = [{text, from: ref, to: ref, place: top|bottom}]  (verse labels at the top, hook/CTA at the bottom;
           from defaults to the scene start, to to the scene end; a number "to" means the end of that beat)
 Beat 0 must have a show; the hook's pills are on screen from frame 0.
@@ -43,7 +48,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FONT = os.path.join(ROOT, "node_modules/@fontsource/nunito/files/nunito-latin-800-normal.woff")
 LUMI_KINDS = {"hook_book", "end_card"}          # format rule: Lumi only in the hook and on the end card
 REQUIRED = {"hook_book": ["tile"], "tiles": ["tiles"], "prophet": [], "nativity": [], "shepherds": ["angel_at"], "end_card": ["sub"],
-            "temple": [], "temple_court": [], "home": [], "wedding_night": []}
+            "temple": [], "temple_court": [], "home": [], "wedding_night": [],
+            "night_room": [], "phone_screen": ["notes"], "verse_card": ["text", "ref"]}
 # visible frame width (world units) where each kind's tiles sit, at the tightest camera position
 TILE_ROOM = {"tiles": 1.80, "prophet": 2.58}
 TILE_SIZE = {"tiles": [0.3, 0.26, 0.2]}
@@ -103,7 +109,7 @@ def layout_check(brief, script, kit):
                 return
             if str(ref).lower() not in text:
                 probs.append(f'scene {n} ({kind}): {what} "{ref}" is not in this scene\'s captions')
-        for key in ("close_at", "angel_at", "quote_at", "read_at", "wave_at", "doubt_at", "gabriel_at", "wise_at", "foolish_at", "sleep_at", "cry_at", "out_at", "leave_at", "come_at", "shut_at", "watch_at"):
+        for key in ("close_at", "angel_at", "quote_at", "read_at", "wave_at", "doubt_at", "gabriel_at", "wise_at", "foolish_at", "sleep_at", "cry_at", "out_at", "leave_at", "come_at", "shut_at", "watch_at", "calm_at"):
             if key in f: ref_ok(f[key], key)
         if kind == "end_card" and "wave_at" not in f and "follow" not in text:
             probs.append(f'scene {n} (end_card): no "follow" in the captions; set wave_at')

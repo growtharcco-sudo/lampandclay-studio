@@ -15,3 +15,6 @@
   #logo .sub{font-size:40px;color:#7a4a1c;margin-top:4px;white-space:nowrap}
   #logo .cross{width:22px;height:84px;background:#c98a2e;margin:0 auto 14px;position:relative;border-radius:6px}
   #logo .cross:after{content:'';position:absolute;left:-20px;top:20px;width:62px;height:22px;background:#c98a2e;border-radius:6px}
+  .verse{position:absolute;left:90px;width:900px;top:640px;text-align:center;display:none;transform-origin:50% 40%}
+  .verse .vt{font-family:Georgia,'Times New Roman',serif;font-size:78px;line-height:1.25;color:#f6c46a;text-shadow:0 0 30px rgba(246,180,80,.35),0 6px 18px rgba(0,0,0,.6)}
+  .verse .vr{margin-top:46px;font-family:'Arial Rounded MT Bold',sans-serif;font-size:36px;letter-spacing:6px;color:rgba(255,240,220,.72)}
