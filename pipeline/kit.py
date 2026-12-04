@@ -34,7 +34,8 @@ Scene kinds and fields ("ref" = a word/phrase spoken in this scene, or a number 
              clock (bedside clock text), notes=[[who, text]] (phone lock screen), calm_at: ref (warm dawn light,
              he looks up and smiles; or calm: true for the whole scene), captionTop. pills
   phone_screen  his phone face-up on the duvet, seen from above: clock, date, notes=[[who, text]] (max 3). pills
-  verse_card the dark gold verse card: text (the exact verse, HTML-escaped), ref ("1 PETER 5:7 (WEB)"); captions hidden.
+  verse_card the verse pressed into a clay tablet lit by a clay oil lamp: text (the exact verse, HTML-escaped),
+             ref ("1 PETER 5:7 (WEB)"); captions hidden. Keep the verse under about 110 characters.
   pills = [{text, from: ref, to: ref, place: top|bottom}]  (verse labels at the top, hook/CTA at the bottom;
           from defaults to the scene start, to to the scene end; a number "to" means the end of that beat)
 Beat 0 must have a show; the hook's pills are on screen from frame 0.
@@ -115,9 +116,11 @@ def layout_check(brief, script, kit):
             probs.append(f'scene {n} (end_card): no "follow" in the captions; set wave_at')
         for p in f.get("pills", []):
             w = pill_f.getlength(p["text"]) + 86
+            if p.get("place") == "headline":  # big hook headline, up to 2 lines of 960px at 92px
+                w = 0 if _font(92).getlength(__import__("html").unescape(re.sub(r"<[^>]+>", "", p["text"]))) + 60 <= 1800 else 9999
             if w > 940: probs.append(f'pill too wide ({int(w)}px > 940): "{p["text"]}"')
             ref_ok(p.get("from"), "pill from"); ref_ok(p.get("to"), "pill to")
-            if p.get("place", "top") not in ("top", "bottom"): probs.append(f'pill place must be top or bottom: "{p["text"]}"')
+            if p.get("place", "top") not in ("top", "bottom", "headline"): probs.append(f'pill place must be top, bottom or headline: "{p["text"]}"')
         if kind == "tiles":
             if not 1 <= len(f.get("tiles", [])) <= 3: probs.append(f"scene {n} (tiles): 1 to 3 tiles")
             for i, t in enumerate(f.get("tiles", [])[:3]):

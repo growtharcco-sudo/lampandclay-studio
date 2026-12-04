@@ -6,22 +6,24 @@ Narrator `af_heart`. Music: original. Quote: World English Bible (WEB).
 ## Script (narration as spoken, see `briefs/10-results-night.json`)
 | # | Visual | Narration |
 |---|---|---|
-| 1 | HOOK. Night bedroom: Mateo sits up in bed, lit by his phone. Pill "One verse for your moment · No. 1". | "Results come out in the morning, and you can't sleep? The Bible has one verse for that." |
-| 2 | His phone face-up on the duvet: 1:00, "Reminder: Results out at 9:00 AM", "Mum: Everyone is praying for you!" | "It's 1 a.m. Mateo's exam results come out at nine." |
-| 3 | Close on Mateo, worried, holding the phone. | "He's checked the website twenty times, and his mum has already told the whole family." |
-| 4 | The verse card: dark warm background, the verse in gold, "1 PETER 5:7 · WORLD ENGLISH BIBLE". | "First Peter five, verse seven: casting all your worries on him, because he cares for you." |
-| 5 | Back in the room: dawn light in the window, warm light on Mateo; he puts the phone down, looks up and smiles. Pill "In simple words". | "In simple words: the hard work is already done. Checking again won't change a single grade. It only costs you sleep. Hand the worry to God. He cares about you, whatever the results say." |
-| 6 | END CARD: Lumi with her lantern, logo; pill "Send to someone waiting for results". | "Send this to someone waiting for results, and follow for one verse for every moment." |
+| 1 | HOOK. Night bedroom: Mateo sits up in bed, lit by his phone. Big headline "Refreshing the results page at 1 a.m.?" | "Refreshing the results page at 1 a.m.? Put the worry down for a moment. This verse is for you." |
+| 2 | His phone face-up on the duvet: 1:12, "Results: Published at 9:00 AM", "Class group chat: 47 new messages". Pill "One verse for your moment · No. 1". | "Mateo's results go online at nine. He has refreshed the page eleven times." |
+| 3 | Close on Mateo, worried, holding the phone. | "And the what ifs won't stop. What if I failed? What will everyone say?" |
+| 4 | The verse pressed into a clay tablet, lit by a small clay oil lamp; "1 PETER 5:7 · WORLD ENGLISH BIBLE". | "First Peter five, verse seven: casting all your worries on him, because he cares for you." |
+| 5 | Back in the room: dawn light in the window, warm light on Mateo; he lowers the phone, looks up and smiles. Pill "What it means for you". | "Look closely: all your worries, not just the small ones. Your answers are already written. Refreshing won't change a single mark. So hand every what if to God, and rest. He cares for you, whatever the results say." |
+| 6 | END CARD: Lumi with her lantern, logo; pill "Send to a friend waiting on results". | "Know someone waiting on results? Send them this. And follow for one verse for every moment." |
+
+Rewritten 4 Dec 2026 (owner: "don't bluntly copy him"): own hook, own story details, own share line, and our own clay-tablet verse card.
 
 ## Fact sheet
 | # | Claim as spoken | Type | Source (fetched 2026-12-04) | Status |
 |---|---|---|---|---|
 | 1 | "casting all your worries on him, because he cares for you." | **The Bible says** (exact quote) | 1 Peter 5:7, World English Bible, https://ebible.org/eng-web/1PE05.htm ("7 casting all your worries on him, because he cares for you."). KJV for comparison: "Casting all your care upon him; for he careth for you." | ✅ |
 | 2 | The verse is 1 Peter 5:7 ("First Peter five, verse seven") | Reference | Same page, verse 7 | ✅ |
-| 3 | "In simple words: the hard work is already done ... He cares about you, whatever the results say." | Application (our explanation, labelled "In simple words", not a quote or a translation) | Drawn from 1 Peter 5:7 ("he cares for you"); the verse is a fragment of a sentence that begins in 5:6 ("Humble yourselves therefore under the mighty hand of God..."), shown on screen with a leading "..." so it is not presented as a full sentence | ✅ |
-| 4 | Mateo, his exam, 1 a.m., results at nine, "checked the website twenty times", his mum telling the family | Fiction (illustrative story) | Mateo is a fictional recurring character; the YouTube description says so | n/a |
+| 3 | "Look closely: all your worries, not just the small ones ... He cares for you, whatever the results say." | Application (our explanation, labelled "What it means for you", not a quote or a translation); "all your worries" repeats the WEB wording exactly | Drawn from 1 Peter 5:7 ("he cares for you"); the verse is a fragment of a sentence that begins in 5:6 ("Humble yourselves therefore under the mighty hand of God..."), shown on screen with a leading "..." so it is not presented as a full sentence | ✅ |
+| 4 | Mateo, 1 a.m. (clock 1:12), results online at nine, "refreshed the page eleven times", 47 group-chat messages, the "what ifs" | Fiction (illustrative story) | Mateo is a fictional recurring character; the YouTube description says so | n/a |
 
-**math:** "1 a.m." to "nine" is 8 hours; "twenty times" is part of the fictional story, not a claim.
+**math:** none spoken; 1:12, "eleven times" and 47 messages are fictional story details, not claims.
 **Not claimed:** that prayer changes results, or any promise about outcomes. The explanation says God cares "whatever the results say".
 
 ## Sacred-figure and format checklist

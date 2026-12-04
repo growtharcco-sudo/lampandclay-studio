@@ -6,20 +6,20 @@
  "lines": [
   {
    "id": "hook",
-   "say": "Results come out in the morning, and you can't sleep? The Bible has one verse for that.",
-   "caption": "Results come out in the morning, and you can't sleep? The Bible has one verse for that.",
+   "say": "Refreshing the results page at 1 a.m.? Put the worry down for a moment. This verse is for you.",
+   "caption": "Refreshing the results page at 1 a.m.? Put the worry down for a moment. This verse is for you.",
    "pause_after": 0.5
   },
   {
    "id": "phone",
-   "say": "It's 1 a.m. Mateo's exam results come out at nine.",
-   "caption": "It's 1 a.m. Mateo's exam results come out at nine.",
+   "say": "Mateo's results go online at nine. He has refreshed the page eleven times.",
+   "caption": "Mateo's results go online at nine. He has refreshed the page eleven times.",
    "pause_after": 0.45
   },
   {
    "id": "checked",
-   "say": "He's checked the website twenty times, and his mum has already told the whole family.",
-   "caption": "He's checked the website twenty times, and his mum has already told the whole family.",
+   "say": "And the what ifs won't stop. What if I failed? What will everyone say?",
+   "caption": "And the what ifs won't stop. What if I failed? What will everyone say?",
    "pause_after": 1.0
   },
   {
@@ -30,14 +30,14 @@
   },
   {
    "id": "simple",
-   "say": "In simple words: the hard work is already done. Checking again won't change a single grade. It only costs you sleep. Hand the worry to God. He cares about you, whatever the results say.",
-   "caption": "In simple words: the hard work is already done. Checking again won't change a single grade. It only costs you sleep. Hand the worry to God. He cares about you, whatever the results say.",
+   "say": "Look closely: all your worries, not just the small ones. Your answers are already written. Refreshing won't change a single mark. So hand every what if to God, and rest. He cares for you, whatever the results say.",
+   "caption": "Look closely: all your worries, not just the small ones. Your answers are already written. Refreshing won't change a single mark. So hand every what if to God, and rest. He cares for you, whatever the results say.",
    "pause_after": 0.9
   },
   {
    "id": "end",
-   "say": "Send this to someone waiting for results, and follow for one verse for every moment.",
-   "caption": "Send this to someone waiting for results, and follow for one verse for every moment."
+   "say": "Know someone waiting on results? Send them this. And follow for one verse for every moment.",
+   "caption": "Know someone waiting on results? Send them this. And follow for one verse for every moment."
   }
  ]
 }

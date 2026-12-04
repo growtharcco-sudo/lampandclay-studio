@@ -16,20 +16,21 @@
    ],
    "f": {
     "shot": "wide",
-    "clock": "1:00",
+    "clock": "1:12",
     "notes": [
      [
-      "Reminder",
-      "Results out at 9:00 AM"
+      "Results",
+      "Published at 9:00 AM"
      ],
      [
-      "Mum",
-      "Everyone is praying for you!"
+      "Class group chat",
+      "47 new messages"
      ]
     ],
     "pills": [
      {
-      "text": "One verse for your moment · No. 1"
+      "text": "Refreshing the results page <span class=\"q\">at 1&nbsp;a.m.?</span>",
+      "place": "headline"
      }
     ]
    }
@@ -40,17 +41,22 @@
     "phone"
    ],
    "f": {
-    "clock": "1:00",
+    "clock": "1:12",
     "date": "",
     "notes": [
      [
-      "Reminder",
-      "Results out at 9:00 AM"
+      "Results",
+      "Published at 9:00 AM"
      ],
      [
-      "Mum",
-      "Everyone is praying for you!"
+      "Class group chat",
+      "47 new messages"
      ]
+    ],
+    "pills": [
+     {
+      "text": "One verse for your moment · No. 1"
+     }
     ]
    }
   },
@@ -61,15 +67,15 @@
    ],
    "f": {
     "shot": "close",
-    "clock": "1:00",
+    "clock": "1:12",
     "notes": [
      [
-      "Reminder",
-      "Results out at 9:00 AM"
+      "Results",
+      "Published at 9:00 AM"
      ],
      [
-      "Mum",
-      "Everyone is praying for you!"
+      "Class group chat",
+      "47 new messages"
      ]
     ]
    }
@@ -91,21 +97,21 @@
    ],
    "f": {
     "shot": "wide",
-    "clock": "1:00",
-    "calm_at": "In simple words",
+    "clock": "1:12",
+    "calm_at": "Look closely",
     "notes": [
      [
-      "Reminder",
-      "Results out at 9:00 AM"
+      "Results",
+      "Published at 9:00 AM"
      ],
      [
-      "Mum",
-      "Everyone is praying for you!"
+      "Class group chat",
+      "47 new messages"
      ]
     ],
     "pills": [
      {
-      "text": "In simple words"
+      "text": "What it means for you"
      }
     ]
    }
@@ -120,7 +126,7 @@
     "wave_at": "follow",
     "pills": [
      {
-      "text": "Send to someone waiting for results",
+      "text": "Send to a friend waiting on results",
       "place": "bottom"
      }
     ]

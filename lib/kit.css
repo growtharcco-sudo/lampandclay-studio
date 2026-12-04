@@ -18,3 +18,9 @@
   .verse{position:absolute;left:90px;width:900px;top:640px;text-align:center;display:none;transform-origin:50% 40%}
   .verse .vt{font-family:Georgia,'Times New Roman',serif;font-size:78px;line-height:1.25;color:#f6c46a;text-shadow:0 0 30px rgba(246,180,80,.35),0 6px 18px rgba(0,0,0,.6)}
   .verse .vr{margin-top:46px;font-family:'Arial Rounded MT Bold',sans-serif;font-size:36px;letter-spacing:6px;color:rgba(255,240,220,.72)}
+  .verse.tablet{left:170px;width:740px;top:650px}
+  .verse.tablet .vt{font-size:60px;line-height:1.22;color:#3a1808;text-shadow:0 2px 1px rgba(255,226,190,.6),0 -1px 1px rgba(40,14,4,.55)}
+  .verse.tablet .vr{margin-top:30px;font-size:27px;letter-spacing:3px;color:#5a2e14;text-shadow:0 2px 1px rgba(255,226,190,.5)}
+  .pill.headline{top:170px;width:960px;padding:0;background:none;border:none;box-shadow:none;white-space:normal;text-align:center;
+    font-size:92px;line-height:1.08;color:#fff;-webkit-text-stroke:15px #1c1222;paint-order:stroke fill;text-shadow:0 8px 22px rgba(0,0,0,.5)}
+  .pill.headline .q{color:#ffd56a}

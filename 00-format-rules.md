@@ -35,11 +35,14 @@ These apply from Day 3 on, alongside `00-sacred-figures-guidelines.md`. Days 1 a
 - Bible figures are always Middle Eastern and historically accurate (sacred-figures rule 7), and kept separate from the modern cast.
 
 ## Series: "One verse for your moment" (owner's decision, 4 Dec 2026; a test, judged after 2 weeks)
-A modern-life Reel of about 40 s, built on a format that worked for a similar faith channel: hook on a specific moment
-("Results come out in the morning, and you can't sleep? The Bible has one verse for that."), 2 or 3 short story beats
-about a named, fictional cast member, the verse card (exact KJV or WEB text with reference and translation), then
-"In simple words:" (our explanation, always labelled, never presented as the verse), then a share line ("Send this to
-someone who...") and follow. Kit kinds: `night_room`, `phone_screen`, `verse_card`, `end_card`.
+A modern-life Reel of about 40 s: a big headline hook on one specific moment (`pills` with `place: "headline"`),
+2 or 3 short story beats about a named, fictional cast member, the verse pressed into a clay tablet lit by a clay oil
+lamp (`verse_card`: exact KJV or WEB text with reference and translation), then "What it means for you" (our
+explanation, always labelled, never presented as the verse; point at the verse's own words), then a share line and
+follow. Kit kinds: `night_room`, `phone_screen`, `verse_card`, `end_card`.
+- **Our own version, not a copy** (owner, 4 Dec 2026): the format idea came from another faith page. Never reuse that
+  page's hooks, story details, labels or share lines word for word; write every hook, detail and line fresh.
+- **Keep the clay look.** It is what makes us recognisable. Borrow structure (hook, story, verse, meaning, share), not visuals.
 - **Exception to the cast rule:** in this series a cast member carries the story for most of the runtime. It has no Bible
   scenes and no sacred figures, so the reason for the "hook and end card only" limit does not apply. Lumi stays on the
   end card only. Mateo debuts here (4 Dec 2026, `buildMateo` in `lib/clay3d.js`, locked design).
