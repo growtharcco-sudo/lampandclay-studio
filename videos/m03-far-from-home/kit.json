@@ -1,0 +1,104 @@
+{
+ "id": "m03-far-from-home",
+ "title": "Far From Home",
+ "cover": {
+  "t": 1.6,
+  "lines": [
+   "HOMESICK?",
+   "READ THIS."
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "small_flat",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "shot": "wide",
+    "pills": [
+     {
+      "text": "Far from home?<br><span class=\"q\">Missing family?</span>",
+      "place": "headline"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "phone_screen",
+   "beats": [
+    "phone"
+   ],
+   "f": {
+    "bg": "table",
+    "clock": "9:30",
+    "date": "",
+    "notes": [
+     [
+      "Family group",
+      "Mum sent 6 photos"
+     ],
+     [
+      "Mum",
+      "We miss you so much!"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "One verse for your moment · No. 3"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "small_flat",
+   "beats": [
+    "checked"
+   ],
+   "f": {
+    "shot": "close"
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "“...even there your hand will lead me, and your right hand will hold me.”",
+    "ref": "PSALM 139:10 · WORLD ENGLISH BIBLE"
+   }
+  },
+  {
+   "kind": "small_flat",
+   "beats": [
+    "simple"
+   ],
+   "f": {
+    "shot": "wide",
+    "calm_at": "Look closely",
+    "pills": [
+     {
+      "text": "What it means for you"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "One verse for your moment",
+    "wave_at": "follow",
+    "pills": [
+     {
+      "text": "Send to someone far from home",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

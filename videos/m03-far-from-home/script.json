@@ -1,0 +1,43 @@
+{
+ "title": "Far From Home",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Far from home in December, and missing your family? The Bible has one verse for that.",
+   "caption": "Far from home in December, and missing your family? The Bible has one verse for that.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "phone",
+   "say": "Mateo moved abroad to study. His family's dinner photos keep coming in.",
+   "caption": "Mateo moved abroad to study. His family's dinner photos keep coming in.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "checked",
+   "say": "Everyone is together at home, and he's eating dinner alone, thousands of kilometres away.",
+   "caption": "Everyone is together at home, and he's eating dinner alone, thousands of kilometres away.",
+   "pause_after": 1.0
+  },
+  {
+   "id": "verse",
+   "say": "Psalm one hundred thirty-nine, verse ten: even there your hand will lead me, and your right hand will hold me.",
+   "caption": "Psalm 139:10: “even there your hand will lead me, and your right hand will hold me.”",
+   "pause_after": 1.0
+  },
+  {
+   "id": "simple",
+   "say": "Look closely: the verse before it talks about the uttermost parts of the sea. Even there, God's hand holds you. Distance can't take you out of his hand. So call home, and remember you're held.",
+   "caption": "Look closely: the verse before it talks about the uttermost parts of the sea. Even there, God's hand holds you. Distance can't take you out of his hand. So call home, and remember you're held.",
+   "pause_after": 0.9
+  },
+  {
+   "id": "end",
+   "say": "Know someone far from home? Send them this. And follow for one verse for every moment.",
+   "caption": "Know someone far from home? Send them this. And follow for one verse for every moment."
+  }
+ ]
+}
