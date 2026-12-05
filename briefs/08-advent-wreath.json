@@ -1,0 +1,171 @@
+{
+ "id": "08-advent-wreath",
+ "title": "Who Invented the Advent Wreath",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... who invented the Advent wreath?",
+   "cap": "Wait… who invented the Advent wreath?",
+   "pause": 0.6,
+   "lumi": true,
+   "show": {
+    "kind": "hook_book",
+    "tile": "1839?",
+    "pills": [
+     {
+      "text": "Who invented the Advent wreath? 🕯️",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "who",
+   "say": "The Advent wreath as we know it began in 1839 in Hamburg, Germany, with a young Lutheran theologian named Johann Hinrich Wichern.",
+   "pause": 0.55,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "1839"
+     },
+     {
+      "text": "Hamburg",
+      "at": "Hamburg"
+     },
+     {
+      "text": "Johann Wichern",
+      "at": "theologian"
+     }
+    ]
+   }
+  },
+  {
+   "id": "home",
+   "say": "He ran a home for poor children, and he wanted to help them count the days until Christmas.",
+   "pause": 0.55,
+   "show": {
+    "kind": "wreath",
+    "style": "wheel",
+    "scale": 1.1,
+    "shot": "wide",
+    "wheel_from": "lit its candles",
+    "wheel_to": "closer"
+   }
+  },
+  {
+   "id": "wheel",
+   "say": "So he made a big wooden ring, about as large as a wagon wheel, and lit its candles as Christmas came closer.",
+   "pause": 0.55
+  },
+  {
+   "id": "smaller",
+   "say": "Over time the wreath grew smaller, and many families now light one candle on each Sunday of Advent.",
+   "pause": 0.55,
+   "show": {
+    "kind": "wreath",
+    "scale": 1.0,
+    "shot": "wide",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     }
+    ]
+   }
+  },
+  {
+   "id": "year",
+   "say": "For most Western churches, Advent began on Sunday, 29 November. On Sunday, 6 December, many families light the second candle.",
+   "pause": 0.6,
+   "show": {
+    "kind": "wreath",
+    "scale": 1.0,
+    "shot": "wide",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "second candle"
+     }
+    ]
+   }
+  },
+  {
+   "id": "light",
+   "say": "Jesus said: I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
+   "cap": "Jesus said: “I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.”",
+   "pause": 0.6,
+   "show": {
+    "kind": "verse_card",
+    "text": "I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
+    "ref": "JOHN 8:12 (KJV)"
+   }
+  },
+  {
+   "id": "close",
+   "say": "A small light, lit again each week, while we wait.",
+   "pause": 0.7,
+   "show": {
+    "kind": "wreath",
+    "scale": 1.0,
+    "shot": "close",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "start"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "How does your family count down to Christmas? Tell us below, and follow for all of Advent.",
+   "pause": 0.55,
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   },
+   "lumi": true
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "WHO LIT",
+   "THE FIRST?"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-07T05:30:00+05:30",
+  "ig_post_at": "2026-12-06T23:30:00+05:30",
+  "youtube_title": "Who Invented the Advent Wreath? The 1839 Story",
+  "youtube_description": "The Advent wreath as we know it began in 1839 in Hamburg, Germany, when young Lutheran theologian Johann Hinrich Wichern made a big wooden ring of candles to help the children in his care count the days until Christmas. Over time it grew smaller, and many families now light one candle on each Sunday of Advent. Jesus said: \"I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.\"\n\nSources:\n• John 8:12, King James Version\n• Wichern, Deutsche Biographie (deutsche-biographie.de)\n• Advent wreath, Wikipedia\n• Der Adventskranz wurde vor den Toren Hamburgs erfunden, evangelisch.de\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoices: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Advent #AdventWreath #Shorts",
+  "youtube_tags": [
+   "Advent wreath",
+   "Advent",
+   "Johann Hinrich Wichern",
+   "Advent history",
+   "Christmas traditions",
+   "Bible",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Who made the Advent wreath as we know it? 🕯️\n\nIt began in 1839 in Hamburg, when theologian Johann Hinrich Wichern made a wooden ring of candles, about as large as a wagon wheel, to help the children in his care count the days to Christmas. Jesus said: \"I am the light of the world\" (John 8:12, KJV).\n\nFollow @thelampandclay for a Bible story every day.\n\nHow does your family count down to Christmas?\n\n#lampandclay #Advent #AdventWreath #Christmas #Faith"
+ }
+}

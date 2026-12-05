@@ -1,0 +1,69 @@
+{
+ "title": "Who Invented the Advent Wreath",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... who invented the Advent wreath?",
+   "caption": "Wait… who invented the Advent wreath?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.6
+  },
+  {
+   "id": "who",
+   "say": "The Advent wreath as we know it began in 1839 in Hamburg, Germany, with a young Lutheran theologian named Johann Hinrich Wichern.",
+   "caption": "The Advent wreath as we know it began in 1839 in Hamburg, Germany, with a young Lutheran theologian named Johann Hinrich Wichern.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "home",
+   "say": "He ran a home for poor children, and he wanted to help them count the days until Christmas.",
+   "caption": "He ran a home for poor children, and he wanted to help them count the days until Christmas.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "wheel",
+   "say": "So he made a big wooden ring, about as large as a wagon wheel, and lit its candles as Christmas came closer.",
+   "caption": "So he made a big wooden ring, about as large as a wagon wheel, and lit its candles as Christmas came closer.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "smaller",
+   "say": "Over time the wreath grew smaller, and many families now light one candle on each Sunday of Advent.",
+   "caption": "Over time the wreath grew smaller, and many families now light one candle on each Sunday of Advent.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "year",
+   "say": "For most Western churches, Advent began on Sunday, 29 November. On Sunday, 6 December, many families light the second candle.",
+   "caption": "For most Western churches, Advent began on Sunday, 29 November. On Sunday, 6 December, many families light the second candle.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "light",
+   "say": "Jesus said: I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
+   "caption": "Jesus said: “I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "close",
+   "say": "A small light, lit again each week, while we wait.",
+   "caption": "A small light, lit again each week, while we wait.",
+   "pause_after": 0.7
+  },
+  {
+   "id": "end",
+   "say": "How does your family count down to Christmas? Tell us below, and follow for all of Advent.",
+   "caption": "How does your family count down to Christmas? Tell us below, and follow for all of Advent.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}

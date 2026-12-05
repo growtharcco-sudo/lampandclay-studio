@@ -1,0 +1,144 @@
+{
+ "id": "08-advent-wreath",
+ "title": "Who Invented the Advent Wreath",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "WHO LIT",
+   "THE FIRST?"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "1839?",
+    "pills": [
+     {
+      "text": "Who invented the Advent wreath? 🕯️",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "who"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "1839"
+     },
+     {
+      "text": "Hamburg",
+      "at": "Hamburg"
+     },
+     {
+      "text": "Johann Wichern",
+      "at": "theologian"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "wreath",
+   "beats": [
+    "home",
+    "wheel"
+   ],
+   "f": {
+    "style": "wheel",
+    "scale": 1.1,
+    "shot": "wide",
+    "wheel_from": "lit its candles",
+    "wheel_to": "closer"
+   }
+  },
+  {
+   "kind": "wreath",
+   "beats": [
+    "smaller"
+   ],
+   "f": {
+    "scale": 1.0,
+    "shot": "wide",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "wreath",
+   "beats": [
+    "year"
+   ],
+   "f": {
+    "scale": 1.0,
+    "shot": "wide",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "second candle"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "light"
+   ],
+   "f": {
+    "text": "I am the light of the world: he that followeth me shall not walk in darkness, but shall have the light of life.",
+    "ref": "JOHN 8:12 (KJV)"
+   }
+  },
+  {
+   "kind": "wreath",
+   "beats": [
+    "close"
+   ],
+   "f": {
+    "scale": 1.0,
+    "shot": "close",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "start"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

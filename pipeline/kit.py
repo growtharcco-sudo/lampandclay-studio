@@ -34,6 +34,7 @@ Scene kinds and fields ("ref" = a word/phrase spoken in this scene, or a number 
              clock (bedside clock text), notes=[[who, text]] (phone lock screen), calm_at: ref (warm dawn light,
              he looks up and smiles; or calm: true for the whole scene), captionTop. pills
   phone_screen  his phone face-up on the duvet, seen from above: clock, date, notes=[[who, text]] (max 3). pills
+  wreath     Advent wreath on a table, candles lit one by one: scale, lit=[{i: 0-3, at: ref|"start"}], shot: wide|close. pills
   verse_card the verse pressed into a clay tablet lit by a clay oil lamp: text (the exact verse, HTML-escaped),
              ref ("1 PETER 5:7 (WEB)"); captions hidden. Keep the verse under about 110 characters.
   pills = [{text, from: ref, to: ref, place: top|bottom}]  (verse labels at the top, hook/CTA at the bottom;
@@ -50,7 +51,7 @@ FONT = os.path.join(ROOT, "node_modules/@fontsource/nunito/files/nunito-latin-80
 LUMI_KINDS = {"hook_book", "end_card"}          # format rule: Lumi only in the hook and on the end card
 REQUIRED = {"hook_book": ["tile"], "tiles": ["tiles"], "prophet": [], "nativity": [], "shepherds": ["angel_at"], "end_card": ["sub"],
             "temple": [], "temple_court": [], "home": [], "wedding_night": [],
-            "night_room": [], "phone_screen": ["notes"], "verse_card": ["text", "ref"], "bus_stop": [], "small_flat": []}
+            "wreath": [], "night_room": [], "phone_screen": ["notes"], "verse_card": ["text", "ref"], "bus_stop": [], "small_flat": []}
 # visible frame width (world units) where each kind's tiles sit, at the tightest camera position
 TILE_ROOM = {"tiles": 1.80, "prophet": 2.58}
 TILE_SIZE = {"tiles": [0.3, 0.26, 0.2]}
