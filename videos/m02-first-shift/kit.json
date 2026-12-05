@@ -1,0 +1,104 @@
+{
+ "id": "m02-first-shift",
+ "title": "First Shift",
+ "cover": {
+  "t": 1.6,
+  "lines": [
+   "FIRST DAY?",
+   "READ THIS."
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "bus_stop",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "shot": "wide",
+    "pills": [
+     {
+      "text": "First day at a new job? <span class=\"q\">Nervous?</span>",
+      "place": "headline"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "phone_screen",
+   "beats": [
+    "phone"
+   ],
+   "f": {
+    "bg": "street",
+    "clock": "7:40",
+    "date": "",
+    "notes": [
+     [
+      "Café manager",
+      "See you at 8:00 AM!"
+     ],
+     [
+      "Mum",
+      "So proud of you!"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "One verse for your moment · No. 2"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "bus_stop",
+   "beats": [
+    "checked"
+   ],
+   "f": {
+    "shot": "close"
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "“When I am afraid, I will put my trust in you.”",
+    "ref": "PSALM 56:3 · WORLD ENGLISH BIBLE"
+   }
+  },
+  {
+   "kind": "bus_stop",
+   "beats": [
+    "simple"
+   ],
+   "f": {
+    "shot": "wide",
+    "calm_at": "Look closely",
+    "pills": [
+     {
+      "text": "What it means for you"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "One verse for your moment",
+    "wave_at": "follow",
+    "pills": [
+     {
+      "text": "Send to a nervous friend",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

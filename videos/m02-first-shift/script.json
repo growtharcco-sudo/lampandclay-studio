@@ -1,0 +1,43 @@
+{
+ "title": "First Shift",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "First day at a new job, and your stomach is in knots? The Bible has one verse for that.",
+   "caption": "First day at a new job, and your stomach is in knots? The Bible has one verse for that.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "phone",
+   "say": "It's twenty to eight. Mateo's first shift at the café starts at eight.",
+   "caption": "It's twenty to eight. Mateo's first shift at the café starts at eight.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "checked",
+   "say": "And his head won't stop. What if I mess up the orders? What if nobody likes me?",
+   "caption": "And his head won't stop. What if I mess up the orders? What if nobody likes me?",
+   "pause_after": 1.0
+  },
+  {
+   "id": "verse",
+   "say": "Psalm fifty-six, verse three: When I am afraid, I will put my trust in you.",
+   "caption": "Psalm 56:3: “When I am afraid, I will put my trust in you.”",
+   "pause_after": 1.0
+  },
+  {
+   "id": "simple",
+   "say": "Look closely: it doesn't say if I am afraid. It says when. Feeling nervous doesn't mean you're failing. It's the moment to trust. So take a breath, hand the what ifs to God, and walk in.",
+   "caption": "Look closely: it doesn't say if I am afraid. It says when. Feeling nervous doesn't mean you're failing. It's the moment to trust. So take a breath, hand the what ifs to God, and walk in.",
+   "pause_after": 0.9
+  },
+  {
+   "id": "end",
+   "say": "Know someone starting something new? Send them this. And follow for one verse for every moment.",
+   "caption": "Know someone starting something new? Send them this. And follow for one verse for every moment."
+  }
+ ]
+}

@@ -1,0 +1,125 @@
+{
+ "id": "m02-first-shift",
+ "title": "First Shift",
+ "music": "original",
+ "style": "2d",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "First day at a new job, and your stomach is in knots? The Bible has one verse for that.",
+   "pause": 0.5,
+   "show": {
+    "kind": "bus_stop",
+    "shot": "wide",
+    "pills": [
+     {
+      "text": "First day at a new job? <span class=\"q\">Nervous?</span>",
+      "place": "headline"
+     }
+    ]
+   }
+  },
+  {
+   "id": "phone",
+   "say": "It's twenty to eight. Mateo's first shift at the café starts at eight.",
+   "pause": 0.45,
+   "show": {
+    "kind": "phone_screen",
+    "bg": "street",
+    "clock": "7:40",
+    "date": "",
+    "notes": [
+     [
+      "Café manager",
+      "See you at 8:00 AM!"
+     ],
+     [
+      "Mum",
+      "So proud of you!"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "One verse for your moment · No. 2"
+     }
+    ]
+   }
+  },
+  {
+   "id": "checked",
+   "say": "And his head won't stop. What if I mess up the orders? What if nobody likes me?",
+   "pause": 1.0,
+   "show": {
+    "kind": "bus_stop",
+    "shot": "close"
+   }
+  },
+  {
+   "id": "verse",
+   "say": "Psalm fifty-six, verse three: When I am afraid, I will put my trust in you.",
+   "cap": "Psalm 56:3: “When I am afraid, I will put my trust in you.”",
+   "pause": 1.0,
+   "show": {
+    "kind": "verse_card",
+    "text": "“When I am afraid, I will put my trust in you.”",
+    "ref": "PSALM 56:3 · WORLD ENGLISH BIBLE"
+   }
+  },
+  {
+   "id": "simple",
+   "say": "Look closely: it doesn't say if I am afraid. It says when. Feeling nervous doesn't mean you're failing. It's the moment to trust. So take a breath, hand the what ifs to God, and walk in.",
+   "pause": 0.9,
+   "show": {
+    "kind": "bus_stop",
+    "shot": "wide",
+    "calm_at": "Look closely",
+    "pills": [
+     {
+      "text": "What it means for you"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "Know someone starting something new? Send them this. And follow for one verse for every moment.",
+   "show": {
+    "kind": "end_card",
+    "sub": "One verse for your moment",
+    "wave_at": "follow",
+    "pills": [
+     {
+      "text": "Send to a nervous friend",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.6,
+  "lines": [
+   "FIRST DAY?",
+   "READ THIS."
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-07T17:30:00+05:30",
+  "ig_post_at": "2026-12-07T11:30:00+05:30",
+  "youtube_title": "First Day at a New Job and Nervous? One Bible Verse for That",
+  "youtube_description": "It's twenty to eight, and Mateo's first shift at the café starts at eight. One verse for that moment: \"When I am afraid, I will put my trust in you\" (Psalm 56:3, World English Bible). It doesn't say if, it says when: feeling nervous is the moment to trust.\n\nOne verse for your moment, No. 2. Mateo is a fictional character.\n\nSources:\n• Psalm 56:3, World English Bible\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#BibleVerse #FirstDay #Shorts",
+  "youtube_tags": [
+   "Psalm 56:3",
+   "When I am afraid I will put my trust in you",
+   "Bible verse for nerves",
+   "first day at work",
+   "new job",
+   "anxiety",
+   "Christian encouragement",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Nervous before something new? 🌅\n\n\"When I am afraid, I will put my trust in you.\" (Psalm 56:3, WEB)\n\nNot if. When.\n\nOne verse for your moment, No. 2. Know someone starting something new? Send them this.\n\nWhat are you starting soon?\n\n#lampandclay #BibleVerse #FirstDay #Anxiety #Faith"
+ }
+}

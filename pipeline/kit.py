@@ -50,7 +50,7 @@ FONT = os.path.join(ROOT, "node_modules/@fontsource/nunito/files/nunito-latin-80
 LUMI_KINDS = {"hook_book", "end_card"}          # format rule: Lumi only in the hook and on the end card
 REQUIRED = {"hook_book": ["tile"], "tiles": ["tiles"], "prophet": [], "nativity": [], "shepherds": ["angel_at"], "end_card": ["sub"],
             "temple": [], "temple_court": [], "home": [], "wedding_night": [],
-            "night_room": [], "phone_screen": ["notes"], "verse_card": ["text", "ref"]}
+            "night_room": [], "phone_screen": ["notes"], "verse_card": ["text", "ref"], "bus_stop": []}
 # visible frame width (world units) where each kind's tiles sit, at the tightest camera position
 TILE_ROOM = {"tiles": 1.80, "prophet": 2.58}
 TILE_SIZE = {"tiles": [0.3, 0.26, 0.2]}
@@ -166,7 +166,7 @@ STUB = """<!doctype html>
 
 RUN3D = "import { runKit } from '/lib/kit.js'; await runKit();"
 RUN2D = "import { runKit2D } from '/lib/kit2d.js'; await runKit2D();"  # brief "style": "2d" (lib/kit2d.js)
-KINDS_2D = {"night_room", "phone_screen", "verse_card", "end_card"}
+KINDS_2D = {"night_room", "phone_screen", "verse_card", "end_card", "bus_stop"}
 
 
 def main():
