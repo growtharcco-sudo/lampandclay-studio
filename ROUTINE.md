@@ -19,8 +19,10 @@ US daylight saving starts 8 Mar 2027 and ends 7 Nov 2027: in that period use 22:
 
 ## Cloud daily run (GitHub Actions, about 07:00 IST)
 1. **One calendar Reel a day.** This run makes only the calendar Reel (Instagram 23:30 IST). If `queue/` already holds
-   a Reel whose `ig_post_at` is today at 23:30 IST, stop: say so in one line. Ignore Reels in the second daily slot
-   ("One verse for your moment", `ig_post_at` 11:30 IST, folders `m*`; made on the Mac): they never count here.
+   a Reel whose `ig_post_at` is today at 23:30 IST, stop: say so in one line. Only that time counts. Any Reel with
+   `ig_post_at` at 11:30 IST is the second daily slot ("One verse for your moment", made on the Mac, e.g.
+   `10-results-night`, `m*`) and never counts here, whatever its folder name. If none is at 23:30 today, make the
+   topic for today's date in `01-channel-plan.md`.
    (Calendar Reels made ahead of time on the Mac sit in `queue/`, so on those days the cloud does nothing.)
    **Held Reel first:** if there is an open GitHub issue titled `[held] <folder>` (`gh issue list --search "[held] in:title"`)
    and `videos/<folder>/` exists, finish that Reel today instead of a new topic: rebuild audio from its `script.json`,
