@@ -85,6 +85,11 @@ Times are for **winter (now until 7 Mar 2027)**, when US Eastern = UTC-5, UK = U
 How to use them: post on YouTube at **6:30 PM IST** every day. Post the same video on Instagram and Facebook **1–2 hours later** (8:00–8:30 PM IST) so each platform gets its own first-hour push. After 3 weeks, check *Analytics → Audience → When your viewers are on YouTube* and move the slot to match.
 DST changes: on **8 Mar 2027** (US) move all US-focused slots **1 hour earlier** in IST. On **28 Mar 2027** (UK and Europe) do the same for the UK-focused slots.
 
+## 4b. Second daily slot: "One verse for your moment" (owner's decision, 5 Dec 2026)
+From Sun 6 Dec, a second Reel every day: the 2D "One verse for your moment" series (rules in `00-format-rules.md`),
+Instagram 11:30 IST, YouTube 17:30 IST, 12 hours apart from the calendar Reel. No. 1 "Results Night" posts 6 Dec.
+Each one is its own moment (exams, a new job, waiting for news, missing home...), never the calendar's topic.
+
 ## 5. 30-day calendar (Advent → Christmas), 29 Nov – 28 Dec 2026
 Dates verified: Advent Sunday = **Sun 29 Nov 2026** (the 4th Sunday before Christmas, which falls on a Friday this year). Advent 2 = 6 Dec, Advent 3 = 13 Dec, Advent 4 = 20 Dec.
 Each video has its own scene, set, camera work and music, so the channel is never template spam.
@@ -100,7 +105,7 @@ Each video has its own scene, set, camera work and music, so the channel is neve
 | 7 | Sat 5 Dec | Fact | The real Nicholas of Myra: what history knows vs. legend | historical sources |
 | 8 | Sun 6 Dec | Seasons | Advent week 2 and the story of the Advent wreath | Wichern, 1839 |
 | 9 | Mon 7 Dec | Story | Gabriel visits Mary 🎬 *no Lumi* | Luke 1:26–38 |
-| 10 | Tue 8 Dec | Verse | **One verse for your moment No. 1: "Results Night"** (owner test, 4 Dec; Mateo debuts). Luke 1:37 and Nana's debut move to a later verse day | 1 Pet 5:7 |
+| 10 | Tue 8 Dec | Verse | "Nothing will be impossible with God" (Nana's debut stays later; Lumi hosts) | Luke 1:37 |
 | 11 | Wed 9 Dec | Story | Mary visits Elizabeth | Luke 1:39–56 |
 | 12 | Thu 10 Dec | Fact | Bethlehem means "house of bread" 🧒 *Kai debuts* | Hebrew *Beit Lechem*; John 6:35 |
 | 13 | Fri 11 Dec | Story | Joseph's dream 🎬 *no Lumi* | Matt 1:18–25 |
