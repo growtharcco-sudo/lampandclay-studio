@@ -18,8 +18,10 @@ verified, cut it; if the reviewer is still RED after 3 rounds, queue nothing tha
 US daylight saving starts 8 Mar 2027 and ends 7 Nov 2027: in that period use 22:30 and 04:30 IST.
 
 ## Cloud daily run (GitHub Actions, about 07:00 IST)
-1. **One Reel a day.** If `queue/` already holds a Reel whose `ig_post_at` is today (IST), stop: say so in one line.
-   (Reels made ahead of time on the Mac sit in `queue/`, so on those days the cloud does nothing and uses no credits.)
+1. **One calendar Reel a day.** This run makes only the calendar Reel (Instagram 23:30 IST). If `queue/` already holds
+   a Reel whose `ig_post_at` is today at 23:30 IST, stop: say so in one line. Ignore Reels in the second daily slot
+   ("One verse for your moment", `ig_post_at` 11:30 IST, folders `m*`; made on the Mac): they never count here.
+   (Calendar Reels made ahead of time on the Mac sit in `queue/`, so on those days the cloud does nothing.)
    **Held Reel first:** if there is an open GitHub issue titled `[held] <folder>` (`gh issue list --search "[held] in:title"`)
    and `videos/<folder>/` exists, finish that Reel today instead of a new topic: rebuild audio from its `script.json`,
    fix the blockers listed in the issue and in `reviews/<folder>/`, then continue from step 5.2 (a Reel made before the kit has no brief: write one first, step 5.1) with up to
