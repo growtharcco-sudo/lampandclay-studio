@@ -32,7 +32,8 @@ Scene kinds and fields ("ref" = a word/phrase spoken in this scene, or a number 
              refs foolish_at, sleep_at, cry_at, out_at, leave_at, come_at, shut_at, watch_at. pills
   night_room "One verse for your moment" series: Mateo sitting up in bed at night with his phone. shot: wide|close,
              clock (bedside clock text), notes=[[who, text]] (phone lock screen), calm_at: ref (warm dawn light,
-             he looks up and smiles; or calm: true for the whole scene), captionTop. pills
+             he looks up and smiles; or calm: true for the whole scene), lamp: true (calm comes from a warm
+             bedside lamp and the window stays night: for stories that end at night), captionTop. pills
   phone_screen  his phone face-up on the duvet, seen from above: clock, date, notes=[[who, text]] (max 3). pills
   wreath     Advent wreath on a table, candles lit one by one: scale, lit=[{i: 0-3, at: ref|"start"}], shot: wide|close. pills
   verse_card the verse pressed into a clay tablet lit by a clay oil lamp: text (the exact verse, HTML-escaped),

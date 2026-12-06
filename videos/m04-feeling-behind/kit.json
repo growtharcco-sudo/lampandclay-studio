@@ -1,0 +1,153 @@
+{
+ "id": "m04-feeling-behind",
+ "title": "Feeling Behind",
+ "cover": {
+  "t": 1.6,
+  "lines": [
+   "BEHIND?",
+   "READ THIS."
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "night_room",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "shot": "wide",
+    "clock": "1:40",
+    "notes": [
+     [
+      "Priya",
+      "We're engaged!!"
+     ],
+     [
+      "Leo",
+      "New job, new city!"
+     ],
+     [
+      "Mum",
+      "Cousin got a house!"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "Feeling behind<br><span class=\"q\">everyone else?</span>",
+      "place": "headline"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "phone_screen",
+   "beats": [
+    "phone"
+   ],
+   "f": {
+    "clock": "1:40",
+    "date": "",
+    "notes": [
+     [
+      "Priya",
+      "We're engaged!!"
+     ],
+     [
+      "Leo",
+      "New job, new city!"
+     ],
+     [
+      "Mum",
+      "Cousin got a house!"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "One verse for your moment · No. 4"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "night_room",
+   "beats": [
+    "checked"
+   ],
+   "f": {
+    "shot": "close",
+    "clock": "1:40",
+    "notes": [
+     [
+      "Priya",
+      "We're engaged!!"
+     ],
+     [
+      "Leo",
+      "New job, new city!"
+     ],
+     [
+      "Mum",
+      "Cousin got a house!"
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "“He has made everything beautiful in its time.”",
+    "ref": "ECCLESIASTES 3:11 · WORLD ENGLISH BIBLE"
+   }
+  },
+  {
+   "kind": "night_room",
+   "beats": [
+    "simple"
+   ],
+   "f": {
+    "shot": "wide",
+    "clock": "1:40",
+    "lamp": true,
+    "calm_at": "Look closely",
+    "notes": [
+     [
+      "Priya",
+      "We're engaged!!"
+     ],
+     [
+      "Leo",
+      "New job, new city!"
+     ],
+     [
+      "Mum",
+      "Cousin got a house!"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "What it means for you"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "One verse for your moment",
+    "wave_at": "follow",
+    "pills": [
+     {
+      "text": "Send to a friend who feels behind",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

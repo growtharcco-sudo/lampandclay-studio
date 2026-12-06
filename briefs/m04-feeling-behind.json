@@ -1,0 +1,174 @@
+{
+ "id": "m04-feeling-behind",
+ "title": "Feeling Behind",
+ "music": "original",
+ "style": "2d",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Everyone your age is getting engaged, promoted, moving out, and you feel behind? The Bible has one verse for that.",
+   "pause": 0.5,
+   "show": {
+    "kind": "night_room",
+    "shot": "wide",
+    "clock": "1:40",
+    "notes": [
+     [
+      "Priya",
+      "We're engaged!!"
+     ],
+     [
+      "Leo",
+      "New job, new city!"
+     ],
+     [
+      "Mum",
+      "Cousin got a house!"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "Feeling behind<br><span class=\"q\">everyone else?</span>",
+      "place": "headline"
+     }
+    ]
+   }
+  },
+  {
+   "id": "phone",
+   "say": "One forty at night. Mateo has been scrolling for an hour. An engagement. A new job. Then his mum.",
+   "pause": 0.45,
+   "show": {
+    "kind": "phone_screen",
+    "clock": "1:40",
+    "date": "",
+    "notes": [
+     [
+      "Priya",
+      "We're engaged!!"
+     ],
+     [
+      "Leo",
+      "New job, new city!"
+     ],
+     [
+      "Mum",
+      "Cousin got a house!"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "One verse for your moment · No. 4"
+     }
+    ]
+   }
+  },
+  {
+   "id": "checked",
+   "say": "And one thought won't leave him alone. I'm so far behind. Everyone else has it figured out.",
+   "pause": 1.0,
+   "show": {
+    "kind": "night_room",
+    "shot": "close",
+    "clock": "1:40",
+    "notes": [
+     [
+      "Priya",
+      "We're engaged!!"
+     ],
+     [
+      "Leo",
+      "New job, new city!"
+     ],
+     [
+      "Mum",
+      "Cousin got a house!"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "verse",
+   "say": "Ecclesiastes chapter three, verse eleven: He has made everything beautiful in its time.",
+   "cap": "Ecclesiastes 3:11: “He has made everything beautiful in its time.”",
+   "pause": 1.0,
+   "show": {
+    "kind": "verse_card",
+    "text": "“He has made everything beautiful in its time.”",
+    "ref": "ECCLESIASTES 3:11 · WORLD ENGLISH BIBLE"
+   }
+  },
+  {
+   "id": "simple",
+   "say": "Look closely: it says in its time. Not their time. The same chapter says there's a season for everything. A tree in winter isn't behind. It's just not spring yet. So close the app, and stop comparing your life to someone else's highlight reel.",
+   "pause": 0.9,
+   "show": {
+    "kind": "night_room",
+    "shot": "wide",
+    "clock": "1:40",
+    "lamp": true,
+    "calm_at": "Look closely",
+    "notes": [
+     [
+      "Priya",
+      "We're engaged!!"
+     ],
+     [
+      "Leo",
+      "New job, new city!"
+     ],
+     [
+      "Mum",
+      "Cousin got a house!"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "What it means for you"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "Know someone who feels behind? Send them this. And follow for one verse for every moment.",
+   "show": {
+    "kind": "end_card",
+    "sub": "One verse for your moment",
+    "wave_at": "follow",
+    "pills": [
+     {
+      "text": "Send to a friend who feels behind",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.6,
+  "lines": [
+   "BEHIND?",
+   "READ THIS."
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-09T17:30:00+05:30",
+  "ig_post_at": "2026-12-09T11:30:00+05:30",
+  "youtube_title": "Feeling Behind Everyone Your Age? One Bible Verse for That",
+  "youtube_description": "It's 1:40 at night and Mateo has been scrolling for an hour: an engagement, a new job, a cousin's new house. One verse for that moment: \"He has made everything beautiful in its time\" (Ecclesiastes 3:11, World English Bible). In its time, not theirs. The same chapter opens with \"For everything there is a season\" (Ecclesiastes 3:1).\n\nOne verse for your moment, No. 4. Mateo is a fictional character.\n\nSources:\n• Ecclesiastes 3:1 and 3:11, World English Bible\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#BibleVerse #FeelingBehind #Shorts",
+  "youtube_tags": [
+   "Ecclesiastes 3:11",
+   "Bible verse for comparison",
+   "feeling behind in life",
+   "comparison",
+   "everything beautiful in its time",
+   "Christian encouragement",
+   "quarter life crisis",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Feeling like everyone your age is ahead of you? 🌙\n\n\"He has made everything beautiful in its time.\" (Ecclesiastes 3:11, WEB)\n\nIn its time. Not theirs. A season isn't a race.\n\nOne verse for your moment, No. 4. Know someone who feels behind? Send them this.\n\nWhat are you waiting on right now?\n\n#lampandclay #BibleVerse #FeelingBehind #Comparison #Faith"
+ }
+}

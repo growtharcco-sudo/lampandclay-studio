@@ -1,0 +1,43 @@
+{
+ "title": "Feeling Behind",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Everyone your age is getting engaged, promoted, moving out, and you feel behind? The Bible has one verse for that.",
+   "caption": "Everyone your age is getting engaged, promoted, moving out, and you feel behind? The Bible has one verse for that.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "phone",
+   "say": "One forty at night. Mateo has been scrolling for an hour. An engagement. A new job. Then his mum.",
+   "caption": "One forty at night. Mateo has been scrolling for an hour. An engagement. A new job. Then his mum.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "checked",
+   "say": "And one thought won't leave him alone. I'm so far behind. Everyone else has it figured out.",
+   "caption": "And one thought won't leave him alone. I'm so far behind. Everyone else has it figured out.",
+   "pause_after": 1.0
+  },
+  {
+   "id": "verse",
+   "say": "Ecclesiastes chapter three, verse eleven: He has made everything beautiful in its time.",
+   "caption": "Ecclesiastes 3:11: “He has made everything beautiful in its time.”",
+   "pause_after": 1.0
+  },
+  {
+   "id": "simple",
+   "say": "Look closely: it says in its time. Not their time. The same chapter says there's a season for everything. A tree in winter isn't behind. It's just not spring yet. So close the app, and stop comparing your life to someone else's highlight reel.",
+   "caption": "Look closely: it says in its time. Not their time. The same chapter says there's a season for everything. A tree in winter isn't behind. It's just not spring yet. So close the app, and stop comparing your life to someone else's highlight reel.",
+   "pause_after": 0.9
+  },
+  {
+   "id": "end",
+   "say": "Know someone who feels behind? Send them this. And follow for one verse for every moment.",
+   "caption": "Know someone who feels behind? Send them this. And follow for one verse for every moment."
+  }
+ ]
+}
