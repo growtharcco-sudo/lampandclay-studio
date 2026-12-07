@@ -1,0 +1,125 @@
+{
+ "id": "16-bethlehem-prophecy",
+ "title": "The Bethlehem Prophecy",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "ONE SMALL",
+   "TOWN"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "prophet",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "names": [
+     {
+      "text": "Bethlehem",
+      "at": "small town"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Why Bethlehem? 📜",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "prophet",
+   "beats": [
+    "micah",
+    "small"
+   ],
+   "f": {
+    "names": [],
+    "read_at": "wrote",
+    "pills": [
+     {
+      "text": "Micah 5:2 (KJV)",
+      "place": "top",
+      "from": "But thou",
+      "to": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "magi"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Jerusalem"
+     },
+     {
+      "text": "Bethlehem",
+      "at": "priests",
+      "plate": "cream"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Matthew 2:1-4",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "answer"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "In Bethlehem"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Matthew 2:5 (KJV)",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "true"
+   ],
+   "f": {
+    "pills": [
+     {
+      "text": "Luke 2:4-7",
+      "place": "top"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "lumi": false,
+    "pills": [
+     {
+      "text": "Something small? Comment 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

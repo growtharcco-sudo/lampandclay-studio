@@ -1,0 +1,49 @@
+{
+ "title": "The Bethlehem Prophecy",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Long before Jesus was born, a prophet named one small town.",
+   "caption": "Long before Jesus was born, a prophet named one small town.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "micah",
+   "say": "The prophet Micah wrote: But thou, Bethlehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel.",
+   "caption": "The prophet Micah wrote: “But thou, Bethlehem Ephratah, though thou be little among the thousands of Judah, yet out of thee shall he come forth unto me that is to be ruler in Israel.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "small",
+   "say": "That is the surprise. The promise did not point to a great city, but to a little one.",
+   "caption": "That is the surprise. The promise did not point to a great city, but to a little one.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "magi",
+   "say": "In Matthew's Gospel, wise men came to Jerusalem asking where the King of the Jews had been born. King Herod gathered the priests and scribes to ask where Christ should be born.",
+   "caption": "In Matthew's Gospel, wise men came to Jerusalem asking where the King of the Jews had been born. King Herod gathered the priests and scribes to ask where Christ should be born.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "answer",
+   "say": "They answered him: In Bethlehem of Judaea: for thus it is written by the prophet.",
+   "caption": "They answered him: “In Bethlehem of Judaea: for thus it is written by the prophet.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "true",
+   "say": "Christians believe that promise came true in Jesus, who was born in Bethlehem.",
+   "caption": "Christians believe that promise came true in Jesus, who was born in Bethlehem.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "end",
+   "say": "Where has God used something small in your life? Tell us below, and follow for more Bible stories.",
+   "caption": "Where has God used something small in your life? Tell us below, and follow for more Bible stories."
+  }
+ ]
+}
