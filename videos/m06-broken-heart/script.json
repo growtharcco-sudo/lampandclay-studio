@@ -1,0 +1,43 @@
+{
+ "title": "Broken Heart",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Going through a breakup, and you can't sleep? The Bible has one verse for that.",
+   "caption": "Going through a breakup, and you can't sleep? The Bible has one verse for that.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "phone",
+   "say": "Half past eleven. Mateo keeps reading the last message on his screen.",
+   "caption": "Half past eleven. Mateo keeps reading the last message on his screen.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "checked",
+   "say": "And his mind replays every word. What did I miss? Why wasn't I enough?",
+   "caption": "And his mind replays every word. What did I miss? Why wasn't I enough?",
+   "pause_after": 1.0
+  },
+  {
+   "id": "verse",
+   "say": "Psalm one hundred forty-seven, verse three: He heals the broken in heart, and binds up their wounds.",
+   "caption": "Psalm 147:3: “He heals the broken in heart, and binds up their wounds.”",
+   "pause_after": 1.0
+  },
+  {
+   "id": "simple",
+   "say": "Look closely: the very next verse says he counts the stars and calls them all by name. The God who holds the night sky together still stoops down to bind up a broken heart. You don't have to pretend you're fine. Bring the hurt to him, one honest prayer at a time.",
+   "caption": "Look closely: the very next verse says he counts the stars and calls them all by name. The God who holds the night sky together still stoops down to bind up a broken heart. You don't have to pretend you're fine. Bring the hurt to him, one honest prayer at a time.",
+   "pause_after": 0.9
+  },
+  {
+   "id": "end",
+   "say": "Know someone nursing a broken heart? Send them this. And follow for one verse for every moment.",
+   "caption": "Know someone nursing a broken heart? Send them this. And follow for one verse for every moment."
+  }
+ ]
+}

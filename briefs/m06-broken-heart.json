@@ -1,0 +1,158 @@
+{
+ "id": "m06-broken-heart",
+ "title": "Broken Heart",
+ "music": "original",
+ "style": "2d",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Going through a breakup, and you can't sleep? The Bible has one verse for that.",
+   "pause": 0.5,
+   "show": {
+    "kind": "night_room",
+    "shot": "wide",
+    "clock": "11:30",
+    "notes": [
+     [
+      "Clara",
+      "I need to move on."
+     ],
+     [
+      "Mum",
+      "Call me anytime."
+     ]
+    ],
+    "pills": [
+     {
+      "text": "Heartbroken?<br><span class=\"q\">Can't sleep?</span>",
+      "place": "headline"
+     }
+    ]
+   }
+  },
+  {
+   "id": "phone",
+   "say": "Half past eleven. Mateo keeps reading the last message on his screen.",
+   "pause": 0.45,
+   "show": {
+    "kind": "phone_screen",
+    "clock": "11:30",
+    "date": "",
+    "notes": [
+     [
+      "Clara",
+      "I need to move on."
+     ],
+     [
+      "Mum",
+      "Call me anytime."
+     ]
+    ],
+    "pills": [
+     {
+      "text": "One verse for your moment · No. 6"
+     }
+    ]
+   }
+  },
+  {
+   "id": "checked",
+   "say": "And his mind replays every word. What did I miss? Why wasn't I enough?",
+   "pause": 1.0,
+   "show": {
+    "kind": "night_room",
+    "shot": "close",
+    "clock": "11:30",
+    "notes": [
+     [
+      "Clara",
+      "I need to move on."
+     ],
+     [
+      "Mum",
+      "Call me anytime."
+     ]
+    ]
+   }
+  },
+  {
+   "id": "verse",
+   "say": "Psalm one hundred forty-seven, verse three: He heals the broken in heart, and binds up their wounds.",
+   "cap": "Psalm 147:3: “He heals the broken in heart, and binds up their wounds.”",
+   "pause": 1.0,
+   "show": {
+    "kind": "verse_card",
+    "text": "“He heals the broken in heart, and binds up their wounds.”",
+    "ref": "PSALM 147:3 · WORLD ENGLISH BIBLE"
+   }
+  },
+  {
+   "id": "simple",
+   "say": "Look closely: the very next verse says he counts the stars and calls them all by name. The God who holds the night sky together still stoops down to bind up a broken heart. You don't have to pretend you're fine. Bring the hurt to him, one honest prayer at a time.",
+   "pause": 0.9,
+   "show": {
+    "kind": "night_room",
+    "shot": "wide",
+    "clock": "11:30",
+    "lamp": true,
+    "calm_at": "Look closely",
+    "notes": [
+     [
+      "Clara",
+      "I need to move on."
+     ],
+     [
+      "Mum",
+      "Call me anytime."
+     ]
+    ],
+    "pills": [
+     {
+      "text": "What it means for you"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "Know someone nursing a broken heart? Send them this. And follow for one verse for every moment.",
+   "show": {
+    "kind": "end_card",
+    "sub": "One verse for your moment",
+    "wave_at": "follow",
+    "pills": [
+     {
+      "text": "Send to a heartbroken friend",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.6,
+  "lines": [
+   "HURTING?",
+   "READ THIS."
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-11T17:30:00+05:30",
+  "ig_post_at": "2026-12-11T11:30:00+05:30",
+  "youtube_title": "Going Through a Breakup and Can't Sleep? One Bible Verse for That",
+  "youtube_description": "It's half past eleven, and Mateo keeps reading the last message on his screen. One verse for that moment: \"He heals the broken in heart, and binds up their wounds\" (Psalm 147:3, World English Bible). The very next verse says God counts the stars and calls them all by name (Psalm 147:4).\n\nOne verse for your moment, No. 6. Mateo is a fictional character.\n\nSources:\n• Psalm 147:3-4, World English Bible\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#BibleVerse #Heartbreak #Shorts",
+  "youtube_tags": [
+   "Psalm 147:3",
+   "he heals the broken in heart",
+   "Bible verse for heartbreak",
+   "breakup",
+   "can't sleep",
+   "broken heart",
+   "Christian encouragement",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Heartbroken and staring at the ceiling? 🌙\n\n\"He heals the broken in heart, and binds up their wounds.\" (Psalm 147:3, WEB)\n\nHe counts the stars by name, and still binds up a broken heart.\n\nOne verse for your moment, No. 6. Know someone nursing a broken heart? Send them this.\n\nWhat helps you get through a heavy night?\n\n#lampandclay #BibleVerse #Heartbreak #Breakup #Faith"
+ }
+}

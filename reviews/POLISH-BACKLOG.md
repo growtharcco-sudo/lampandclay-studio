@@ -41,3 +41,8 @@ Still open for future videos:
 - The calendar "NOVEMBER 2026" header runs to the band edges. Lumi's face is cut by the left edge at 44–45 s. The candle wax looks see-through.
 - The "hope" label sits over the lit flame. The "Prepare · Hope" pill fades over Lumi's hair. A dark disc on the wreath reads as a hole. The Comment pill is slightly see-through.
 - The video ends on a fade to black. "Four weeks" is approximate. The "Advent Begins Today" title only fits a 29 Nov post.
+
+## M06 Broken Heart GREEN review (2026-12-08) — optional polish still open
+- 00:00–00:04 & 00:22: In `night_room`, the "Can't sleep?" headline and "What it means for you" pill overlap the moon in the window. Shift the window/moon or nudge the pill so the moon stays visible.
+- 00:00–00:36: The bedside `11:30` clock reaches ~`x=1045`, inside the right 120 px app-button strip; shift the nightstand and clock ~90 px left in `night_room`.
+- 00:38–00:45: End-card captions (`captionTop: 1120`) run across Lumi's torso and raised arm; place end-card captions below Lumi's feet or above her head in a future kit pass.

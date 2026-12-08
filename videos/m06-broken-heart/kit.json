@@ -1,0 +1,137 @@
+{
+ "id": "m06-broken-heart",
+ "title": "Broken Heart",
+ "cover": {
+  "t": 1.6,
+  "lines": [
+   "HURTING?",
+   "READ THIS."
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "night_room",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "shot": "wide",
+    "clock": "11:30",
+    "notes": [
+     [
+      "Clara",
+      "I need to move on."
+     ],
+     [
+      "Mum",
+      "Call me anytime."
+     ]
+    ],
+    "pills": [
+     {
+      "text": "Heartbroken?<br><span class=\"q\">Can't sleep?</span>",
+      "place": "headline"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "phone_screen",
+   "beats": [
+    "phone"
+   ],
+   "f": {
+    "clock": "11:30",
+    "date": "",
+    "notes": [
+     [
+      "Clara",
+      "I need to move on."
+     ],
+     [
+      "Mum",
+      "Call me anytime."
+     ]
+    ],
+    "pills": [
+     {
+      "text": "One verse for your moment · No. 6"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "night_room",
+   "beats": [
+    "checked"
+   ],
+   "f": {
+    "shot": "close",
+    "clock": "11:30",
+    "notes": [
+     [
+      "Clara",
+      "I need to move on."
+     ],
+     [
+      "Mum",
+      "Call me anytime."
+     ]
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "“He heals the broken in heart, and binds up their wounds.”",
+    "ref": "PSALM 147:3 · WORLD ENGLISH BIBLE"
+   }
+  },
+  {
+   "kind": "night_room",
+   "beats": [
+    "simple"
+   ],
+   "f": {
+    "shot": "wide",
+    "clock": "11:30",
+    "lamp": true,
+    "calm_at": "Look closely",
+    "notes": [
+     [
+      "Clara",
+      "I need to move on."
+     ],
+     [
+      "Mum",
+      "Call me anytime."
+     ]
+    ],
+    "pills": [
+     {
+      "text": "What it means for you"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "One verse for your moment",
+    "wave_at": "follow",
+    "pills": [
+     {
+      "text": "Send to a heartbroken friend",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}
