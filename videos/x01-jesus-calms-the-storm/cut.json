@@ -1,0 +1,65 @@
+{
+ "out": "LampAndClay_X01_Jesus_Calms_the_Storm.mp4",
+ "shots": [
+  {
+   "clip": "clips/1_storm.mp4",
+   "from": 0.3,
+   "to": 8.4,
+   "start": 0,
+   "end": 10.2
+  },
+  {
+   "clip": "clips/2_asleep.mp4",
+   "from": 1.0,
+   "to": 8.6,
+   "start": 10.2,
+   "end": 17.8
+  },
+  {
+   "clip": "clips/3_rebuke.mp4",
+   "from": 3.6,
+   "to": 8.4,
+   "start": 17.8,
+   "end": 22.25
+  },
+  {
+   "clip": "clips/4b_calm_with_boat.mp4",
+   "from": 4.6,
+   "to": 8.4,
+   "start": 22.25,
+   "end": 25.4
+  },
+  {
+   "clip": "clips/5_awe.mp4",
+   "from": 0,
+   "to": 3.9,
+   "start": 25.4,
+   "end": 31.5
+  },
+  {
+   "clip": "clips/4b_calm_with_boat.mp4",
+   "from": 6.0,
+   "to": 10,
+   "start": 31.5,
+   "end": 40.64
+  }
+ ],
+ "headline": {
+  "text": "Jesus slept|through THIS storm?",
+  "until": 3.8
+ },
+ "logo_from": 38.6,
+ "cover_t": 1.6,
+ "labels": [
+  {
+   "text": "MARK 4:37-41, WORLD ENGLISH BIBLE",
+   "from": 4.0,
+   "to": 17.5
+  },
+  {
+   "text": "MARK 4:37-41, WORLD ENGLISH BIBLE",
+   "from": 22.5,
+   "to": 31.5
+  }
+ ]
+}

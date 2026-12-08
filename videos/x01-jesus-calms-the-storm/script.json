@@ -1,0 +1,50 @@
+{
+ "title": "Jesus Calms the Storm",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.4,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Fishermen thought they were going to die. And Jesus was asleep.",
+   "caption": "Fishermen thought they were going to die. And Jesus was asleep.",
+   "pause_after": 0.4
+  },
+  {
+   "id": "storm",
+   "say": "A big wind storm arose, and the waves beat into the boat, so much that the boat was already filled.",
+   "caption": "A big wind storm arose, and the waves beat into the boat, so much that the boat was already filled.",
+   "pause_after": 0.4
+  },
+  {
+   "id": "wake",
+   "say": "He himself was in the stern, asleep on the cushion; and they woke him up and asked him, Teacher, don't you care that we are dying?",
+   "caption": "He himself was in the stern, asleep on the cushion; and they woke him up and asked him, “Teacher, don’t you care that we are dying?”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "rebuke",
+   "say": "He awoke and rebuked the wind, and said to the sea: ... Peace! Be still!",
+   "caption": "He awoke and rebuked the wind, and said to the sea, “Peace! Be still!”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "calm",
+   "say": "The wind ceased and there was a great calm.",
+   "caption": "The wind ceased and there was a great calm.",
+   "pause_after": 0.9
+  },
+  {
+   "id": "awe",
+   "say": "They were greatly afraid and said to one another, Who then is this, that even the wind and the sea obey him?",
+   "caption": "They were greatly afraid and said to one another, “Who then is this, that even the wind and the sea obey him?”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "end",
+   "say": "Mark, chapter four. Whatever storm you're in, you're not alone in the boat. Follow for a Bible story every day.",
+   "caption": "Mark 4. Whatever storm you’re in, you’re not alone in the boat. Follow for a Bible story every day.",
+   "pause_after": 0
+  }
+ ]
+}
