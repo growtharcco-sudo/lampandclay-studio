@@ -1,0 +1,129 @@
+{
+ "id": "m05-running-on-empty",
+ "title": "Running on Empty",
+ "music": "original",
+ "style": "2d",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Running on empty, and the demands won't stop? The Bible has one verse for that.",
+   "pause": 0.5,
+   "show": {
+    "kind": "small_flat",
+    "shot": "wide",
+    "pills": [
+     {
+      "text": "Running on empty?<br><span class=\"q\">Nothing left?</span>",
+      "place": "headline"
+     }
+    ]
+   }
+  },
+  {
+   "id": "phone",
+   "say": "Quarter to eleven at night. Mateo has been going since morning, and the messages won't stop.",
+   "pause": 0.45,
+   "show": {
+    "kind": "phone_screen",
+    "bg": "table",
+    "clock": "10:45",
+    "date": "",
+    "notes": [
+     [
+      "Work",
+      "Take morning shift?"
+     ],
+     [
+      "Study group",
+      "Slides ready yet?"
+     ],
+     [
+      "Mum",
+      "Did you eat yet?"
+     ]
+    ],
+    "pills": [
+     {
+      "text": "One verse for your moment · No. 5"
+     }
+    ]
+   }
+  },
+  {
+   "id": "checked",
+   "say": "And one thought keeps spinning. I can't keep this up. If I stop, I'll let everyone down.",
+   "pause": 1.0,
+   "show": {
+    "kind": "small_flat",
+    "shot": "close"
+   }
+  },
+  {
+   "id": "verse",
+   "say": "Matthew eleven, verse twenty-eight: Come to me, all you who labor and are heavily burdened, and I will give you rest.",
+   "cap": "Matthew 11:28: “Come to me, all you who labor and are heavily burdened, and I will give you rest.”",
+   "pause": 1.0,
+   "show": {
+    "kind": "verse_card",
+    "text": "“Come to me, all you who labor and are heavily burdened, and I will give you rest.”",
+    "ref": "MATTHEW 11:28 · WORLD ENGLISH BIBLE"
+   }
+  },
+  {
+   "id": "simple",
+   "say": "Look closely: Jesus says give you rest. Not earn it, not finish everything first. Notice who he invites: all who are heavily burdened. You weren't made to carry every expectation alone. So put the phone down, eat, and take the rest you need.",
+   "pause": 0.9,
+   "show": {
+    "kind": "small_flat",
+    "shot": "wide",
+    "calm_at": "Look closely",
+    "pills": [
+     {
+      "text": "What it means for you"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "Know someone running on empty? Send them this. And follow for one verse for every moment.",
+   "show": {
+    "kind": "end_card",
+    "sub": "One verse for your moment",
+    "wave_at": "follow",
+    "pills": [
+     {
+      "text": "Send to an exhausted friend",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.6,
+  "lines": [
+   "DRAINED?",
+   "READ THIS."
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-10T17:30:00+05:30",
+  "ig_post_at": "2026-12-10T11:30:00+05:30",
+  "youtube_title": "Running on Empty and Completely Drained? One Bible Verse for That",
+  "youtube_description": "It's quarter to eleven at night, and Mateo has been going since morning while the messages keep coming. One verse for that moment: \"Come to me, all you who labor and are heavily burdened, and I will give you rest\" (Matthew 11:28, World English Bible). Jesus says he will give rest, not ask you to earn it first.\n\nOne verse for your moment, No. 5. Mateo is a fictional character.\n\nSources:\n• Matthew 11:25-28, World English Bible\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#BibleVerse #Burnout #Shorts",
+  "youtube_tags": [
+   "Matthew 11:28",
+   "come to me all you who labor",
+   "Bible verse for burnout",
+   "exhausted",
+   "feeling overwhelmed",
+   "rest in Jesus",
+   "Christian encouragement",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Running on empty and trying to hold it all together? 🌙\n\n\"Come to me, all you who labor and are heavily burdened, and I will give you rest.\" (Matthew 11:28, WEB)\n\nGive you rest. Not earn it first.\n\nOne verse for your moment, No. 5. Know someone running on empty? Send them this.\n\nWhat has been weighing on you lately?\n\n#lampandclay #BibleVerse #Burnout #Rest #Faith"
+ }
+}
