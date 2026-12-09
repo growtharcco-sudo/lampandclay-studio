@@ -1,0 +1,17 @@
+{
+ "title": "Seen by Everyone, Known by No One",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.4,
+ "lines": [
+  {"id": "hook", "say": "Two thousand people watched your story. Not one asked how you are.", "caption": "2,000 people watched your story. Not one asked how you are.", "pause_after": 0.5},
+  {"id": "alone", "say": "You can be seen by everyone... and known by no one.", "caption": "You can be seen by everyone, and known by no one.", "pause_after": 0.7},
+  {"id": "zac", "say": "There was a man like that. Zacchaeus. Rich. A chief tax collector. And the whole crowd called him a sinner.", "caption": "There was a man like that. Zacchaeus. Rich. A chief tax collector. And the whole crowd called him a sinner.", "pause_after": 0.4},
+  {"id": "tree", "say": "He was trying to see who Jesus was, and couldn't because of the crowd, because he was short. So he climbed up into a sycamore tree.", "caption": "“He was trying to see who Jesus was, and couldn’t because of the crowd, because he was short.” So he climbed up into a sycamore tree.", "pause_after": 0.4},
+  {"id": "jesus", "say": "A whole crowd. And when Jesus came to that tree, he looked up, and said: ... Zacchaeus, hurry and come down, for today I must stay at your house.", "caption": "A whole crowd. And when Jesus came to that tree, he looked up and said, “Zacchaeus, hurry and come down, for today I must stay at your house.”", "pause_after": 0.6},
+  {"id": "name", "say": "Not, hey you. His name.", "caption": "Not “hey, you.” His name.", "pause_after": 0.5},
+  {"id": "joy", "say": "He hurried, came down, and received him joyfully.", "caption": "“He hurried, came down, and received him joyfully.”", "pause_after": 0.4},
+  {"id": "give", "say": "And he said, half of my goods I give to the poor.", "caption": "And he said, “...half of my goods I give to the poor.”", "pause_after": 0.7},
+  {"id": "end", "say": "You're not a username to him. Read Luke, chapter nineteen. Follow for a Bible story every day.", "caption": "You’re not a username to him. Read Luke 19. Follow for a Bible story every day.", "pause_after": 0}
+ ]
+}

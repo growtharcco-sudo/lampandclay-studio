@@ -1,0 +1,79 @@
+{
+ "out": "LampAndClay_X02_Seen_by_Everyone.mp4",
+ "shots": [
+  {
+   "clip": "clips/c1.mp4",
+   "from": 2.0,
+   "to": 6.25,
+   "start": 0,
+   "end": 4.25
+  },
+  {
+   "clip": "clips/c2.mp4",
+   "from": 1.0,
+   "to": 5.0,
+   "start": 4.25,
+   "end": 7.7
+  },
+  {
+   "clip": "clips/c3.mp4",
+   "from": 0.3,
+   "to": 7.1,
+   "start": 7.7,
+   "end": 14.5
+  },
+  {
+   "clip": "clips/n2.mp4",
+   "from": 0.0,
+   "to": 6.0,
+   "start": 14.5,
+   "end": 20.8
+  },
+  {
+   "clip": "clips/c5.mp4",
+   "from": 0.0,
+   "to": 10.0,
+   "start": 20.8,
+   "end": 31.0
+  },
+  {
+   "clip": "clips/n3.mp4",
+   "from": 3.0,
+   "to": 9.0,
+   "start": 31.0,
+   "end": 36.0
+  },
+  {
+   "clip": "clips/n1.mp4",
+   "from": 0.3,
+   "to": 4.6,
+   "start": 36.0,
+   "end": 40.3
+  },
+  {
+   "clip": "clips/c8.mp4",
+   "from": 2.5,
+   "to": 9.6,
+   "start": 40.3,
+   "end": 47.376
+  }
+ ],
+ "headline": {
+  "text": "Seen by everyone.|Known by NO ONE.",
+  "until": 4.2
+ },
+ "logo_from": 45.3,
+ "cover_t": 1.6,
+ "labels": [
+  {
+   "text": "LUKE 19:3-8, WORLD ENGLISH BIBLE",
+   "from": 15.0,
+   "to": 20.6
+  },
+  {
+   "text": "LUKE 19:3-8, WORLD ENGLISH BIBLE",
+   "from": 36.2,
+   "to": 39.1
+  }
+ ]
+}
