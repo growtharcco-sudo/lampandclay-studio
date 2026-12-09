@@ -1,0 +1,182 @@
+{
+ "id": "11-three-wise-men",
+ "title": "Three Wise Men?",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... were there really three wise men?",
+   "pause": 0.6,
+   "lumi": true,
+   "show": {
+    "kind": "hook_book",
+    "tile": "Three?",
+    "pills": [
+     {
+      "text": "Were there three wise men? ⭐",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "none",
+   "say": "The Bible says wise men came from the east. It never says how many.",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Wise men"
+     },
+     {
+      "text": "How many?",
+      "at": "never"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Matthew 2:1 (KJV)",
+      "from": "there came",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "matt",
+   "say": "Matthew writes: there came wise men from the east to Jerusalem.",
+   "cap": "Matthew writes: “there came wise men from the east to Jerusalem.”",
+   "pause": 0.6
+  },
+  {
+   "id": "three",
+   "say": "So where does three come from? Christian tradition points to the three gifts.",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Gold",
+      "at": "gifts"
+     },
+     {
+      "text": "Frankincense",
+      "at": "frankincense"
+     },
+     {
+      "text": "Myrrh",
+      "at": "myrrh"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Matthew 2:11 (KJV)",
+      "from": "they presented",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "gifts",
+   "say": "Matthew writes: they presented unto him gifts; gold, and frankincense, and myrrh.",
+   "cap": "Matthew writes: “they presented unto him gifts; gold, and frankincense, and myrrh.”",
+   "pause": 0.6
+  },
+  {
+   "id": "enc",
+   "say": "But three gifts do not have to mean three visitors. The Catholic Encyclopedia says early writers who said three were very likely influenced by the number of gifts.",
+   "pause": 0.6,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "3 gifts"
+     },
+     {
+      "text": "3 visitors?",
+      "at": "three visitors"
+     }
+    ]
+   }
+  },
+  {
+   "id": "names",
+   "say": "Some Eastern traditions count twelve. The names Gaspar, Melchior and Balthasar appear among Latin Christians from about the seventh century. Matthew gives no names.",
+   "pause": 0.6,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "No names"
+     },
+     {
+      "text": "7th century",
+      "at": "seventh"
+     }
+    ]
+   }
+  },
+  {
+   "id": "why",
+   "say": "What Matthew does tell us is why they came: to worship him.",
+   "pause": 0.6,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Worship"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Matthew 2:2 (KJV)",
+      "from": "to worship",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "Which part of the Christmas story surprised you most? Comment below, and follow for all of Advent.",
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "What surprised you? 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "THREE",
+   "WISE MEN?"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-10T05:30:00+05:30",
+  "ig_post_at": "2026-12-09T23:30:00+05:30",
+  "youtube_title": "Were There Really Three Wise Men? What the Bible Says ⭐",
+  "youtube_description": "The Bible says wise men came from the east, but it never says how many. The idea of three comes from Christian tradition, probably from the three gifts: gold, frankincense and myrrh. Names like Gaspar, Melchior and Balthasar came much later.\n\nSources:\n• Matthew 2:1, 2:2 and 2:11, King James Version\n• Catholic Encyclopedia, \"Magi\" (New Advent)\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoices: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#WiseMen #BibleFacts #Shorts",
+  "youtube_tags": [
+   "wise men",
+   "three wise men",
+   "Matthew 2",
+   "Magi",
+   "Nativity",
+   "Advent",
+   "Bible facts",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Were there really three wise men? ⭐\n\nThe Bible says wise men came from the east, but it never says how many. The idea of three comes from tradition, probably from the three gifts (Matthew 2:11, KJV). The names came centuries later.\n\nFollow @thelampandclay for a Bible story every day.\n\nWhich part of the Christmas story surprised you most?\n\n#lampandclay #WiseMen #Advent #Nativity #BibleFacts"
+ }
+}

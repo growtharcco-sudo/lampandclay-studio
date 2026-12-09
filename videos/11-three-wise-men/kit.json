@@ -1,0 +1,152 @@
+{
+ "id": "11-three-wise-men",
+ "title": "Three Wise Men?",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "THREE",
+   "WISE MEN?"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "Three?",
+    "pills": [
+     {
+      "text": "Were there three wise men? ⭐",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "none",
+    "matt"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Wise men"
+     },
+     {
+      "text": "How many?",
+      "at": "never"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Matthew 2:1 (KJV)",
+      "from": "there came",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "three",
+    "gifts"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Gold",
+      "at": "gifts"
+     },
+     {
+      "text": "Frankincense",
+      "at": "frankincense"
+     },
+     {
+      "text": "Myrrh",
+      "at": "myrrh"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Matthew 2:11 (KJV)",
+      "from": "they presented",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "enc"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "3 gifts"
+     },
+     {
+      "text": "3 visitors?",
+      "at": "three visitors"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "names"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "No names"
+     },
+     {
+      "text": "7th century",
+      "at": "seventh"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "why"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Worship"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Matthew 2:2 (KJV)",
+      "from": "to worship",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "What surprised you? 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

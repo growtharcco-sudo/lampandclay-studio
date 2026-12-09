@@ -1,0 +1,65 @@
+{
+ "title": "Three Wise Men?",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... were there really three wise men?",
+   "caption": "Wait... were there really three wise men?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.6
+  },
+  {
+   "id": "none",
+   "say": "The Bible says wise men came from the east. It never says how many.",
+   "caption": "The Bible says wise men came from the east. It never says how many.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "matt",
+   "say": "Matthew writes: there came wise men from the east to Jerusalem.",
+   "caption": "Matthew writes: “there came wise men from the east to Jerusalem.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "three",
+   "say": "So where does three come from? Christian tradition points to the three gifts.",
+   "caption": "So where does three come from? Christian tradition points to the three gifts.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "gifts",
+   "say": "Matthew writes: they presented unto him gifts; gold, and frankincense, and myrrh.",
+   "caption": "Matthew writes: “they presented unto him gifts; gold, and frankincense, and myrrh.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "enc",
+   "say": "But three gifts do not have to mean three visitors. The Catholic Encyclopedia says early writers who said three were very likely influenced by the number of gifts.",
+   "caption": "But three gifts do not have to mean three visitors. The Catholic Encyclopedia says early writers who said three were very likely influenced by the number of gifts.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "names",
+   "say": "Some Eastern traditions count twelve. The names Gaspar, Melchior and Balthasar appear among Latin Christians from about the seventh century. Matthew gives no names.",
+   "caption": "Some Eastern traditions count twelve. The names Gaspar, Melchior and Balthasar appear among Latin Christians from about the seventh century. Matthew gives no names.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "why",
+   "say": "What Matthew does tell us is why they came: to worship him.",
+   "caption": "What Matthew does tell us is why they came: to worship him.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "end",
+   "say": "Which part of the Christmas story surprised you most? Comment below, and follow for all of Advent.",
+   "caption": "Which part of the Christmas story surprised you most? Comment below, and follow for all of Advent."
+  }
+ ]
+}
