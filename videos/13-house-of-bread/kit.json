@@ -1,0 +1,133 @@
+{
+ "id": "13-house-of-bread",
+ "title": "Bethlehem Means House of Bread",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "HOUSE",
+   "OF BREAD?"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "Bethlehem?",
+    "pills": [
+     {
+      "text": "What does Bethlehem mean? 🍞",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "hebrew"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Beit = house"
+     },
+     {
+      "text": "Lechem = bread",
+      "at": "lechem"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "meaning"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "House of bread",
+      "plate": "gold"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "luke",
+    "born"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Bethlehem"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 2:4 (KJV)",
+      "from": "the city",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "bread"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Bread of life",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "John 6:35 (KJV)",
+      "from": "I am",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "link"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "House of bread"
+     },
+     {
+      "text": "Bread of life",
+      "at": "link"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Did you know? 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

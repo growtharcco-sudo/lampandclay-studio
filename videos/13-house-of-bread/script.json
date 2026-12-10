@@ -1,0 +1,59 @@
+{
+ "title": "Bethlehem Means House of Bread",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... what does Bethlehem actually mean?",
+   "caption": "Wait... what does Bethlehem actually mean?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.6
+  },
+  {
+   "id": "hebrew",
+   "say": "In Hebrew, the town is called Beit Lechem. Beit means house, and lechem means bread.",
+   "caption": "In Hebrew, the town is called Beit Lechem. Beit means house, and lechem means bread.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "meaning",
+   "say": "So Bethlehem means house of bread. Hebrew lexicons, such as Strong's, give that meaning.",
+   "caption": "So Bethlehem means house of bread. Hebrew lexicons, such as Strong's, give that meaning.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "luke",
+   "say": "Luke writes: the city of David, which is called Bethlehem.",
+   "caption": "Luke writes: “the city of David, which is called Bethlehem.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "born",
+   "say": "That is where Luke says Jesus was born.",
+   "caption": "That is where Luke says Jesus was born.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "bread",
+   "say": "Years later, Jesus said: I am the bread of life: he that cometh to me shall never hunger.",
+   "caption": "Years later, Jesus said: “I am the bread of life: he that cometh to me shall never hunger.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "link",
+   "say": "Many Christians see a link between the two. The Bible does not say so itself. It is a reflection from Christian tradition.",
+   "caption": "Many Christians see a link between the two. The Bible does not say so itself. It is a reflection from Christian tradition.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "end",
+   "say": "Did you know what Bethlehem means? Comment below, and follow for all of Advent.",
+   "caption": "Did you know what Bethlehem means? Comment below, and follow for all of Advent."
+  }
+ ]
+}
