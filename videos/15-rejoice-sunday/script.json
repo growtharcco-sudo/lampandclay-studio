@@ -1,0 +1,69 @@
+{
+ "title": "Why Is It Called Rejoice Sunday",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... why is the third Sunday of Advent called Rejoice Sunday?",
+   "caption": "Wait… why is the third Sunday of Advent called Rejoice Sunday?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.6
+  },
+  {
+   "id": "name",
+   "say": "In many Western churches, the third Sunday of Advent is called [Gaudete](/ɡaʊdˈɛtɛ/) Sunday. [Gaudete](/ɡaʊdˈɛtɛ/) is Latin for rejoice.",
+   "caption": "In many Western churches, the third Sunday of Advent is called Gaudete Sunday. Gaudete is Latin for rejoice.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "intro",
+   "say": "The name comes from the first word of the opening chant of that day's service, which borrows words from the Apostle Paul.",
+   "caption": "The name comes from the first word of the opening chant of that day's service, which borrows words from the Apostle Paul.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "verse",
+   "say": "Rejoice in the Lord alway: and again I say, Rejoice.",
+   "caption": "“Rejoice in the Lord alway: and again I say, Rejoice.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "why",
+   "say": "Advent is a season of quiet waiting, so this Sunday is a small pause in the middle, a reminder that joy is already on its way.",
+   "caption": "Advent is a season of quiet waiting, so this Sunday is a small pause in the middle, a reminder that joy is already on its way.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "date",
+   "say": "This year, [Gaudete](/ɡaʊdˈɛtɛ/) Sunday falls on 13 December, and many families light the third candle.",
+   "caption": "This year, Gaudete Sunday falls on 13 December, and many families light the third candle.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "luke",
+   "say": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.",
+   "caption": "“And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "close",
+   "say": "Joy that is meant for everyone, lit one candle at a time.",
+   "caption": "Joy that is meant for everyone, lit one candle at a time.",
+   "pause_after": 0.7
+  },
+  {
+   "id": "end",
+   "say": "What is one thing that brings you joy this Advent? Tell us below, and follow for all of Advent.",
+   "caption": "What is one thing that brings you joy this Advent? Tell us below, and follow for all of Advent.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}

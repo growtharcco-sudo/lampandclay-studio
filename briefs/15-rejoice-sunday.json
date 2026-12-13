@@ -1,0 +1,164 @@
+{
+ "id": "15-rejoice-sunday",
+ "title": "Why Is It Called Rejoice Sunday",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... why is the third Sunday of Advent called Rejoice Sunday?",
+   "cap": "Wait… why is the third Sunday of Advent called Rejoice Sunday?",
+   "pause": 0.6,
+   "lumi": true,
+   "show": {
+    "kind": "hook_book",
+    "tile": "Gaudete",
+    "pills": [
+     {
+      "text": "Why \"Rejoice Sunday\"? 🕯️",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "name",
+   "say": "In many Western churches, the third Sunday of Advent is called [Gaudete](/ɡaʊdˈɛtɛ/) Sunday. [Gaudete](/ɡaʊdˈɛtɛ/) is Latin for rejoice.",
+   "pause": 0.55,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Gaudete"
+     },
+     {
+      "text": "Rejoice",
+      "at": "rejoice"
+     }
+    ]
+   },
+   "cap": "In many Western churches, the third Sunday of Advent is called Gaudete Sunday. Gaudete is Latin for rejoice."
+  },
+  {
+   "id": "intro",
+   "say": "The name comes from the first word of the opening chant of that day's service, which borrows words from the Apostle Paul.",
+   "pause": 0.55
+  },
+  {
+   "id": "verse",
+   "say": "Rejoice in the Lord alway: and again I say, Rejoice.",
+   "cap": "“Rejoice in the Lord alway: and again I say, Rejoice.”",
+   "pause": 0.6,
+   "show": {
+    "kind": "verse_card",
+    "text": "Rejoice in the Lord alway: and again I say, Rejoice.",
+    "ref": "PHILIPPIANS 4:4 (KJV)"
+   }
+  },
+  {
+   "id": "why",
+   "say": "Advent is a season of quiet waiting, so this Sunday is a small pause in the middle, a reminder that joy is already on its way.",
+   "pause": 0.55,
+   "show": {
+    "kind": "wreath",
+    "scale": 1.0,
+    "shot": "wide",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "start"
+     },
+     {
+      "i": 2,
+      "at": "third"
+     }
+    ]
+   }
+  },
+  {
+   "id": "date",
+   "say": "This year, [Gaudete](/ɡaʊdˈɛtɛ/) Sunday falls on 13 December, and many families light the third candle.",
+   "pause": 0.55,
+   "cap": "This year, Gaudete Sunday falls on 13 December, and many families light the third candle."
+  },
+  {
+   "id": "luke",
+   "say": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.",
+   "cap": "“And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.”",
+   "pause": 0.6,
+   "show": {
+    "kind": "verse_card",
+    "text": "...Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.",
+    "ref": "LUKE 2:10 (KJV)"
+   }
+  },
+  {
+   "id": "close",
+   "say": "Joy that is meant for everyone, lit one candle at a time.",
+   "pause": 0.7,
+   "show": {
+    "kind": "wreath",
+    "scale": 1.0,
+    "shot": "close",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "start"
+     },
+     {
+      "i": 2,
+      "at": "start"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "What is one thing that brings you joy this Advent? Tell us below, and follow for all of Advent.",
+   "pause": 0.55,
+   "lumi": true,
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "REJOICE",
+   "SUNDAY?"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-14T05:30:00+05:30",
+  "ig_post_at": "2026-12-13T23:30:00+05:30",
+  "youtube_title": "Why Is It Called Rejoice Sunday? Gaudete Explained",
+  "youtube_description": "In many Western churches, the third Sunday of Advent is called Gaudete Sunday, from the Latin word for \"rejoice\". The name comes from the first word of that day's opening chant, which borrows words from Paul's letter to the Philippians. Advent is a season of quiet waiting, so this Sunday is a small pause, and many families light the third candle of the wreath. In Luke, the angel says: \"Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.\"\n\nSources:\n• Philippians 4:4, King James Version\n• Luke 2:10, King James Version\n• Gaudete Sunday, Wikipedia\n• \"Gaudete Sunday\", Catholic Encyclopedia (newadvent.org)\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoices: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Advent #GaudeteSunday #Shorts",
+  "youtube_tags": [
+   "Gaudete Sunday",
+   "Advent",
+   "Rejoice",
+   "Advent wreath",
+   "Philippians 4:4",
+   "Bible",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Why is the third Sunday of Advent called Rejoice Sunday? 🕯️\n\nIt is called Gaudete Sunday, Latin for \"rejoice\", from the opening chant of that day's service, which borrows Paul's words: \"Rejoice in the Lord alway: and again I say, Rejoice\" (Philippians 4:4, KJV). This year it falls on 13 December.\n\nFollow @thelampandclay for a new video every day of Advent.\n\nWhat is one thing that brings you joy this Advent?\n\n#lampandclay #Advent #GaudeteSunday #Joy #Faith"
+ }
+}

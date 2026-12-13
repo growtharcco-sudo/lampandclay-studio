@@ -1,0 +1,130 @@
+{
+ "id": "15-rejoice-sunday",
+ "title": "Why Is It Called Rejoice Sunday",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "REJOICE",
+   "SUNDAY?"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "Gaudete",
+    "pills": [
+     {
+      "text": "Why \"Rejoice Sunday\"? 🕯️",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "name",
+    "intro"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Gaudete"
+     },
+     {
+      "text": "Rejoice",
+      "at": "rejoice"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "Rejoice in the Lord alway: and again I say, Rejoice.",
+    "ref": "PHILIPPIANS 4:4 (KJV)"
+   }
+  },
+  {
+   "kind": "wreath",
+   "beats": [
+    "why",
+    "date"
+   ],
+   "f": {
+    "scale": 1.0,
+    "shot": "wide",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "start"
+     },
+     {
+      "i": 2,
+      "at": "third"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "luke"
+   ],
+   "f": {
+    "text": "...Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.",
+    "ref": "LUKE 2:10 (KJV)"
+   }
+  },
+  {
+   "kind": "wreath",
+   "beats": [
+    "close"
+   ],
+   "f": {
+    "scale": 1.0,
+    "shot": "close",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "start"
+     },
+     {
+      "i": 2,
+      "at": "start"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}
