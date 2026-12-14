@@ -1,0 +1,143 @@
+{
+ "id": "18-no-room-in-the-inn",
+ "title": "No Room in the Inn?",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "No room in the inn. But is that what Luke really wrote?",
+   "pause": 0.6,
+   "lumi": true,
+   "show": {
+    "kind": "hook_book",
+    "tile": "No room?",
+    "pills": [
+     {
+      "text": "No room in the inn? 🤔",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "quote",
+   "say": "Luke says Mary laid her baby in a manger, because there was no room for them in the inn.",
+   "cap": "Luke says Mary laid her baby in a manger, “because there was no room for them in the inn.”",
+   "pause": 0.5,
+   "show": {
+    "kind": "nativity",
+    "pills": [
+     {
+      "text": "Luke 2:7 (KJV)",
+      "from": "because there"
+     }
+    ]
+   }
+  },
+  {
+   "id": "word",
+   "say": "But the Greek word here, kataluma, does not simply mean an inn. It means a lodging place, or a guest room.",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "kataluma"
+     },
+     {
+      "text": "Guest room",
+      "at": "guest"
+     }
+    ]
+   }
+  },
+  {
+   "id": "supper",
+   "say": "Luke uses that same word again for the guest room where Jesus ate the Passover meal with his disciples. And when Luke wants a roadside inn, in the story of the Good Samaritan, he uses a different word.",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Guest room"
+     },
+     {
+      "text": "Another word",
+      "at": "Good Samaritan",
+      "plate": "cream"
+     }
+    ]
+   }
+  },
+  {
+   "id": "scholars",
+   "say": "So some scholars think the guest space was simply full, and that Mary and Joseph stayed in a family home.",
+   "pause": 0.5,
+   "show": {
+    "kind": "nativity",
+    "pills": [
+     {
+      "text": "Some scholars think…",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "close",
+   "say": "Many people have pictured an inn for centuries. Either way, the Bible says the baby was laid in a manger.",
+   "pause": 0.6,
+   "show": {
+    "kind": "nativity",
+    "close_at": 0,
+    "pills": [
+     {
+      "text": "Luke 2:7 (KJV)",
+      "from": "manger"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "lumi": true,
+   "say": "Which part of the Christmas story surprised you most? Tell us below, and follow Lamp and Clay.",
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "What surprised you? 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "NO ROOM",
+   "IN THE INN?"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-15T05:30:00+05:30",
+  "ig_post_at": "2026-12-14T23:30:00+05:30",
+  "youtube_title": "No Room in the Inn? What Luke Really Wrote 🕯️",
+  "youtube_description": "Luke 2:7 says there was no room for them in the inn. But the Greek word kataluma can mean a lodging place or guest room, and Luke uses it again for the guest room of the Last Supper. For a roadside inn he uses a different word. Some scholars think the guest space was simply full.\n\nSources:\n• Luke 2:7, Luke 22:11 and Luke 10:34, King James Version\n• Blue Letter Bible lexicon: kataluma (G2646) and pandocheion (G3829)\n• Bible Gateway: Luke 2:7 in the ESV, NIV and NRSVUE, text and footnotes\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Christmas #BibleFacts #Shorts",
+  "youtube_tags": [
+   "Christmas",
+   "No room in the inn",
+   "Luke 2",
+   "kataluma",
+   "Nativity",
+   "Advent",
+   "Bible facts",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "No room in the inn? 🕯️\n\nLuke 2:7 says so, but the Greek word kataluma can also mean a guest room. Luke uses it again for the room of the Last Supper, and for a roadside inn he uses a different word. Some scholars think the guest space was simply full.\n\nFollow @thelampandclay for a Bible story every day.\n\nWhich part of the Christmas story surprised you most?\n\n#lampandclay #Christmas #Advent #Nativity #BibleFacts"
+ }
+}

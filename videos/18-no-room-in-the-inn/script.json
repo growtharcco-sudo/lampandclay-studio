@@ -1,0 +1,57 @@
+{
+ "title": "No Room in the Inn?",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "No room in the inn. But is that what Luke really wrote?",
+   "caption": "No room in the inn. But is that what Luke really wrote?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.6
+  },
+  {
+   "id": "quote",
+   "say": "Luke says Mary laid her baby in a manger, because there was no room for them in the inn.",
+   "caption": "Luke says Mary laid her baby in a manger, “because there was no room for them in the inn.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "word",
+   "say": "But the Greek word here, kataluma, does not simply mean an inn. It means a lodging place, or a guest room.",
+   "caption": "But the Greek word here, kataluma, does not simply mean an inn. It means a lodging place, or a guest room.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "supper",
+   "say": "Luke uses that same word again for the guest room where Jesus ate the Passover meal with his disciples. And when Luke wants a roadside inn, in the story of the Good Samaritan, he uses a different word.",
+   "caption": "Luke uses that same word again for the guest room where Jesus ate the Passover meal with his disciples. And when Luke wants a roadside inn, in the story of the Good Samaritan, he uses a different word.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "scholars",
+   "say": "So some scholars think the guest space was simply full, and that Mary and Joseph stayed in a family home.",
+   "caption": "So some scholars think the guest space was simply full, and that Mary and Joseph stayed in a family home.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "close",
+   "say": "Many people have pictured an inn for centuries. Either way, the Bible says the baby was laid in a manger.",
+   "caption": "Many people have pictured an inn for centuries. Either way, the Bible says the baby was laid in a manger.",
+   "pause_after": 0.6
+  },
+  {
+   "id": "end",
+   "say": "Which part of the Christmas story surprised you most? Tell us below, and follow Lamp and Clay.",
+   "caption": "Which part of the Christmas story surprised you most? Tell us below, and follow Lamp and Clay.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}

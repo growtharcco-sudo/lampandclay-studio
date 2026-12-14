@@ -1,0 +1,121 @@
+{
+ "id": "18-no-room-in-the-inn",
+ "title": "No Room in the Inn?",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "NO ROOM",
+   "IN THE INN?"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "No room?",
+    "pills": [
+     {
+      "text": "No room in the inn? 🤔",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "quote"
+   ],
+   "f": {
+    "pills": [
+     {
+      "text": "Luke 2:7 (KJV)",
+      "from": "because there"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "word"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "kataluma"
+     },
+     {
+      "text": "Guest room",
+      "at": "guest"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "supper"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Guest room"
+     },
+     {
+      "text": "Another word",
+      "at": "Good Samaritan",
+      "plate": "cream"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "scholars"
+   ],
+   "f": {
+    "pills": [
+     {
+      "text": "Some scholars think…",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "close"
+   ],
+   "f": {
+    "close_at": 0,
+    "pills": [
+     {
+      "text": "Luke 2:7 (KJV)",
+      "from": "manger"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "What surprised you? 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}
