@@ -122,6 +122,7 @@ def main(vdir, tune='veni'):
     sf.write(os.path.join(vdir, 'music.wav'), mus.astype(np.float32), SR)
     g = duck_curve(voice, len(mus))
     music_level = 0.22
+    voice = voice[:len(mus)] if len(voice) >= len(mus) else np.pad(voice, (0, len(mus) - len(voice)))
     mix = mus * (g[:, None] * music_level) + np.stack([voice, voice], 1) * 0.92
     mix = np.tanh(mix * 1.1) / np.tanh(1.1)
     mix = mix / np.max(np.abs(mix)) * 0.95

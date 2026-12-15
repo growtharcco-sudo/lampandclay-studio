@@ -1,0 +1,100 @@
+{
+ "id": "19-shepherds-and-the-angel",
+ "title": "The Shepherds and the Angel",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "THE ANGEL",
+   "AT NIGHT"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "shepherds",
+   "beats": [
+    "hook",
+    "angel",
+    "quote"
+   ],
+   "f": {
+    "angel_at": "angel",
+    "quote_at": "Fear not",
+    "pills": [
+     {
+      "text": "Who heard it that night? 🌙",
+      "place": "bottom",
+      "to": 0
+     },
+     {
+      "text": "Luke 2:8-14 (KJV)",
+      "place": "top",
+      "from": "angel"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "first"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Shepherds"
+     },
+     {
+      "text": "All people",
+      "at": "all people",
+      "plate": "cream"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "sign"
+   ],
+   "f": {
+    "pills": [
+     {
+      "text": "Luke 2:12 (KJV)",
+      "from": "swaddling"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "glory"
+   ],
+   "f": {
+    "close_at": "Glory",
+    "pills": [
+     {
+      "text": "Luke 2:14 (KJV)",
+      "from": "Glory"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "lumi": false,
+    "pills": [
+     {
+      "text": "What speaks to you? 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

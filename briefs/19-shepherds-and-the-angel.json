@@ -1,0 +1,129 @@
+{
+ "id": "19-shepherds-and-the-angel",
+ "title": "The Shepherds and the Angel",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Shepherds, keeping watch over their flock by night, abiding in the field.",
+   "pause": 0.4,
+   "show": {
+    "kind": "shepherds",
+    "angel_at": "angel",
+    "quote_at": "Fear not",
+    "pills": [
+     {
+      "text": "Who heard it that night? 🌙",
+      "place": "bottom",
+      "to": 0
+     },
+     {
+      "text": "Luke 2:8-14 (KJV)",
+      "place": "top",
+      "from": "angel"
+     }
+    ]
+   }
+  },
+  {
+   "id": "angel",
+   "say": "Then the angel of the Lord came upon them, and the glory of the Lord shone round about them. And they were sore afraid.",
+   "pause": 0.4
+  },
+  {
+   "id": "quote",
+   "say": "But the angel said: Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.",
+   "cap": "But the angel said: “Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.”",
+   "pause": 0.5
+  },
+  {
+   "id": "first",
+   "say": "The good news was told to shepherds, and it was for all people.",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Shepherds"
+     },
+     {
+      "text": "All people",
+      "at": "all people",
+      "plate": "cream"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sign",
+   "say": "The sign was the babe wrapped in swaddling clothes, lying in a manger.",
+   "pause": 0.5,
+   "show": {
+    "kind": "nativity",
+    "pills": [
+     {
+      "text": "Luke 2:12 (KJV)",
+      "from": "swaddling"
+     }
+    ]
+   }
+  },
+  {
+   "id": "glory",
+   "say": "Then a multitude of the heavenly host praised God, saying: Glory to God in the highest, and on earth peace, good will toward men.",
+   "cap": "Then a multitude of the heavenly host praised God, saying: “Glory to God in the highest, and on earth peace, good will toward men.”",
+   "pause": 0.6,
+   "show": {
+    "kind": "nativity",
+    "close_at": "Glory",
+    "pills": [
+     {
+      "text": "Luke 2:14 (KJV)",
+      "from": "Glory"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "Which part of the Christmas story speaks to you most? Tell us below, and follow Lamp and Clay.",
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "lumi": false,
+    "pills": [
+     {
+      "text": "What speaks to you? 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "THE ANGEL",
+   "AT NIGHT"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-17T05:30:00+05:30",
+  "ig_post_at": "2026-12-16T23:30:00+05:30",
+  "youtube_title": "The Shepherds and the Angel: Luke 2 in Clay 🌙",
+  "youtube_description": "On a quiet night, an angel of the Lord appeared to shepherds keeping watch over their flock. Luke 2:8-14 tells how they heard good tidings of great joy for all people, and were given a sign: a baby wrapped in swaddling clothes, lying in a manger.\n\nSources:\n• Luke 2:8-14, King James Version\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Christmas #Advent #Shorts",
+  "youtube_tags": [
+   "Christmas",
+   "Shepherds",
+   "Angel",
+   "Luke 2",
+   "Nativity",
+   "Advent",
+   "Bible stories",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Who did the angel visit that night? 🌙\n\nShepherds keeping watch by night. Luke 2:8-14 says an angel told them, Fear not, good tidings of great joy for all people, and gave them a sign: a baby in a manger.\n\nFollow @thelampandclay for a Bible story every day.\n\nWhich part of the Christmas story speaks to you most?\n\n#lampandclay #Christmas #Advent #Nativity #Shepherds"
+ }
+}

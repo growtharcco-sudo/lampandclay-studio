@@ -1,0 +1,49 @@
+{
+ "title": "The Shepherds and the Angel",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Shepherds, keeping watch over their flock by night, abiding in the field.",
+   "caption": "Shepherds, keeping watch over their flock by night, abiding in the field.",
+   "pause_after": 0.4
+  },
+  {
+   "id": "angel",
+   "say": "Then the angel of the Lord came upon them, and the glory of the Lord shone round about them. And they were sore afraid.",
+   "caption": "Then the angel of the Lord came upon them, and the glory of the Lord shone round about them. And they were sore afraid.",
+   "pause_after": 0.4
+  },
+  {
+   "id": "quote",
+   "say": "But the angel said: Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.",
+   "caption": "But the angel said: “Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "first",
+   "say": "The good news was told to shepherds, and it was for all people.",
+   "caption": "The good news was told to shepherds, and it was for all people.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "sign",
+   "say": "The sign was the babe wrapped in swaddling clothes, lying in a manger.",
+   "caption": "The sign was the babe wrapped in swaddling clothes, lying in a manger.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "glory",
+   "say": "Then a multitude of the heavenly host praised God, saying: Glory to God in the highest, and on earth peace, good will toward men.",
+   "caption": "Then a multitude of the heavenly host praised God, saying: “Glory to God in the highest, and on earth peace, good will toward men.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "end",
+   "say": "Which part of the Christmas story speaks to you most? Tell us below, and follow Lamp and Clay.",
+   "caption": "Which part of the Christmas story speaks to you most? Tell us below, and follow Lamp and Clay."
+  }
+ ]
+}
