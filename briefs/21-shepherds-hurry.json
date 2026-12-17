@@ -1,0 +1,154 @@
+{
+ "id": "21-shepherds-hurry",
+ "title": "The Shepherds Hurry to Bethlehem",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "The angels had gone back to heaven. So what did the shepherds do?",
+   "pause": 0.4,
+   "show": {
+    "kind": "hook_book",
+    "tile": "Next?",
+    "pills": [
+     {
+      "text": "What did they do next? 🐑",
+      "place": "bottom",
+      "to": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "go",
+   "say": "They said one to another: Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us.",
+   "cap": "They said one to another: “Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us.”",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Let us go"
+     },
+     {
+      "text": "Bethlehem",
+      "at": "Bethlehem",
+      "plate": "cream"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 2:15 (KJV)",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "found",
+   "say": "And they came with haste, and found Mary, and Joseph, and the babe lying in a manger.",
+   "cap": "“And they came with haste, and found Mary, and Joseph, and the babe lying in a manger.”",
+   "pause": 0.5,
+   "show": {
+    "kind": "nativity",
+    "pills": [
+     {
+      "text": "Luke 2:16 (KJV)",
+      "place": "top"
+     }
+    ]
+   }
+  },
+  {
+   "id": "told",
+   "say": "The shepherds made known abroad what the angel had said about this child. And all they that heard it wondered at those things which were told them by the shepherds.",
+   "pause": 0.5,
+   "cap": "The shepherds made known abroad what the angel had said about this child. “And all they that heard it wondered at those things which were told them by the shepherds.”",
+   "show": {
+    "kind": "nativity",
+    "pills": [
+     {
+      "text": "Luke 2:17-18 (KJV)",
+      "place": "top"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mary",
+   "say": "But Mary kept all these things, and pondered them in her heart.",
+   "cap": "“But Mary kept all these things, and pondered them in her heart.”",
+   "pause": 0.5,
+   "show": {
+    "kind": "nativity",
+    "close_at": "Mary",
+    "pills": [
+     {
+      "text": "Luke 2:19 (KJV)",
+      "place": "top"
+     }
+    ]
+   }
+  },
+  {
+   "id": "back",
+   "say": "And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them.",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Praising God"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 2:20 (KJV)",
+      "place": "bottom"
+     }
+    ]
+   },
+   "cap": "“And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them.”"
+  },
+  {
+   "id": "end",
+   "say": "What good news could you share with someone? Tell us below, and follow Lamp and Clay.",
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Who will you tell? 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "LET US GO",
+   "AND SEE"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-18T05:30:00+05:30",
+  "ig_post_at": "2026-12-17T23:30:00+05:30",
+  "youtube_title": "The Shepherds Hurry to Bethlehem: Luke 2 in Clay 🐑",
+  "youtube_description": "After the angels left, the shepherds said, \"Let us now go even unto Bethlehem.\" Luke 2:15-20 tells how they came with haste, found Mary, Joseph and the baby in a manger, spread the word, and went back praising God.\n\nSources:\n• Luke 2:15-20, King James Version\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Christmas #Advent #Shorts",
+  "youtube_tags": [
+   "Christmas",
+   "Shepherds",
+   "Bethlehem",
+   "Luke 2",
+   "Nativity",
+   "Advent",
+   "Bible stories",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "What did the shepherds do when the angels left? 🐑\n\nLuke 2:15-20 says they came with haste, found the baby in a manger, spread the word about what they had heard, and went back praising God.\n\nFollow @thelampandclay for a Bible story every day.\n\nWhat good news could you share with someone this Christmas?\n\n#lampandclay #Christmas #Advent #Nativity #Shepherds"
+ }
+}

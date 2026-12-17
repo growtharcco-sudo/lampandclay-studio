@@ -1,0 +1,49 @@
+{
+ "title": "The Shepherds Hurry to Bethlehem",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "The angels had gone back to heaven. So what did the shepherds do?",
+   "caption": "The angels had gone back to heaven. So what did the shepherds do?",
+   "pause_after": 0.4
+  },
+  {
+   "id": "go",
+   "say": "They said one to another: Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us.",
+   "caption": "They said one to another: “Let us now go even unto Bethlehem, and see this thing which is come to pass, which the Lord hath made known unto us.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "found",
+   "say": "And they came with haste, and found Mary, and Joseph, and the babe lying in a manger.",
+   "caption": "“And they came with haste, and found Mary, and Joseph, and the babe lying in a manger.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "told",
+   "say": "The shepherds made known abroad what the angel had said about this child. And all they that heard it wondered at those things which were told them by the shepherds.",
+   "caption": "The shepherds made known abroad what the angel had said about this child. “And all they that heard it wondered at those things which were told them by the shepherds.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "mary",
+   "say": "But Mary kept all these things, and pondered them in her heart.",
+   "caption": "“But Mary kept all these things, and pondered them in her heart.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "back",
+   "say": "And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them.",
+   "caption": "“And the shepherds returned, glorifying and praising God for all the things that they had heard and seen, as it was told unto them.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "end",
+   "say": "What good news could you share with someone? Tell us below, and follow Lamp and Clay.",
+   "caption": "What good news could you share with someone? Tell us below, and follow Lamp and Clay."
+  }
+ ]
+}

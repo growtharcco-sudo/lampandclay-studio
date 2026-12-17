@@ -1,0 +1,130 @@
+{
+ "id": "21-shepherds-hurry",
+ "title": "The Shepherds Hurry to Bethlehem",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "LET US GO",
+   "AND SEE"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "Next?",
+    "pills": [
+     {
+      "text": "What did they do next? 🐑",
+      "place": "bottom",
+      "to": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "go"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Let us go"
+     },
+     {
+      "text": "Bethlehem",
+      "at": "Bethlehem",
+      "plate": "cream"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 2:15 (KJV)",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "found"
+   ],
+   "f": {
+    "pills": [
+     {
+      "text": "Luke 2:16 (KJV)",
+      "place": "top"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "told"
+   ],
+   "f": {
+    "pills": [
+     {
+      "text": "Luke 2:17-18 (KJV)",
+      "place": "top"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "mary"
+   ],
+   "f": {
+    "close_at": "Mary",
+    "pills": [
+     {
+      "text": "Luke 2:19 (KJV)",
+      "place": "top"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "back"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Praising God"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 2:20 (KJV)",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Who will you tell? 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}
