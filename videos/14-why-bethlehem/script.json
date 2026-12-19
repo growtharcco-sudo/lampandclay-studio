@@ -1,0 +1,53 @@
+{
+ "title": "Why Did Mary and Joseph Go to Bethlehem?",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Why did Mary and Joseph travel all the way to Bethlehem?",
+   "caption": "Why did Mary and Joseph travel all the way to Bethlehem?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.5
+  },
+  {
+   "id": "decree",
+   "say": "Luke says there went out a decree from Caesar Augustus, that all the world should be taxed. And all went to be taxed, every one into his own city.",
+   "caption": "Luke says “there went out a decree from Caesar Augustus, that all the world should be taxed ... And all went to be taxed, every one into his own city.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "joseph",
+   "say": "And Joseph also went up from Galilee, out of the city of Nazareth, into Judaea, unto the city of David, which is called Bethlehem.",
+   "caption": "“And Joseph also went up from Galilee, out of the city of Nazareth, into Judaea, unto the city of David, which is called Bethlehem.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "reason",
+   "say": "Luke gives the reason: because he was of the house and lineage of David.",
+   "caption": "Luke gives the reason: “because he was of the house and lineage of David.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "mary",
+   "say": "He went to be taxed with Mary his espoused wife, being great with child.",
+   "caption": "He went “to be taxed with Mary his espoused wife, being great with child.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "micah",
+   "say": "Matthew's Gospel links Bethlehem to the prophet Micah, who named it as the place a ruler in Israel would come from.",
+   "caption": "Matthew's Gospel links Bethlehem to the prophet Micah, who named it as the place a ruler in Israel would come from.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "end",
+   "say": "Where has an ordinary journey surprised you? Tell us below, and follow Lamp and Clay.",
+   "caption": "Where has an ordinary journey surprised you? Tell us below, and follow Lamp and Clay."
+  }
+ ]
+}

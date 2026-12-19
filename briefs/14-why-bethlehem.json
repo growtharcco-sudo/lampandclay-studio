@@ -1,0 +1,178 @@
+{
+ "id": "14-why-bethlehem",
+ "title": "Why Did Mary and Joseph Go to Bethlehem?",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Why did Mary and Joseph travel all the way to Bethlehem?",
+   "pause": 0.5,
+   "lumi": true,
+   "show": {
+    "kind": "hook_book",
+    "tile": "Why?",
+    "pills": [
+     {
+      "text": "Why Bethlehem? 🤔",
+      "place": "bottom",
+      "to": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "decree",
+   "say": "Luke says there went out a decree from Caesar Augustus, that all the world should be taxed. And all went to be taxed, every one into his own city.",
+   "cap": "Luke says “there went out a decree from Caesar Augustus, that all the world should be taxed ... And all went to be taxed, every one into his own city.”",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "A decree"
+     },
+     {
+      "text": "Taxed",
+      "at": "taxed",
+      "plate": "cream"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 2:1, 3 (KJV)",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "joseph",
+   "say": "And Joseph also went up from Galilee, out of the city of Nazareth, into Judaea, unto the city of David, which is called Bethlehem.",
+   "cap": "“And Joseph also went up from Galilee, out of the city of Nazareth, into Judaea, unto the city of David, which is called Bethlehem.”",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Nazareth"
+     },
+     {
+      "text": "Bethlehem",
+      "at": "Bethlehem",
+      "plate": "cream"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 2:4 (KJV)",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "reason",
+   "say": "Luke gives the reason: because he was of the house and lineage of David.",
+   "cap": "Luke gives the reason: “because he was of the house and lineage of David.”",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "House of David"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 2:4 (KJV)",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mary",
+   "say": "He went to be taxed with Mary his espoused wife, being great with child.",
+   "cap": "He went “to be taxed with Mary his espoused wife, being great with child.”",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "With Mary"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 2:5 (KJV)",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "micah",
+   "say": "Matthew's Gospel links Bethlehem to the prophet Micah, who named it as the place a ruler in Israel would come from.",
+   "pause": 0.5,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Micah"
+     },
+     {
+      "text": "Bethlehem",
+      "at": "Bethlehem",
+      "plate": "cream"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Micah 5:2 (KJV)",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "Where has an ordinary journey surprised you? Tell us below, and follow Lamp and Clay.",
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Your story? 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "WHY THE",
+   "JOURNEY?"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-20T05:30:00+05:30",
+  "ig_post_at": "2026-12-19T23:30:00+05:30",
+  "youtube_title": "Why Did Mary and Joseph Go to Bethlehem? Luke 2 in Clay",
+  "youtube_description": "Why were Mary and Joseph in Bethlehem? Luke 2:1-5 says a decree from Caesar Augustus sent everyone to their own city, and Joseph, of the house of David, went up from Nazareth with Mary. Matthew's Gospel links Bethlehem to Micah's words about a ruler.\n\nSources:\n• Luke 2:1-5, King James Version\n• Micah 5:2 and Matthew 2:4-6, King James Version\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Christmas #Advent #Shorts",
+  "youtube_tags": [
+   "Christmas",
+   "Bethlehem",
+   "Mary and Joseph",
+   "Luke 2",
+   "Nativity",
+   "Advent",
+   "Bible stories",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Why did Mary and Joseph go to Bethlehem? 🤔\n\nLuke 2 says a decree from Caesar Augustus sent everyone to their own city. Joseph was of the house of David, so he went up from Nazareth with Mary.\n\nFollow @thelampandclay for a Bible story every day.\n\nWhere has an ordinary journey surprised you?\n\n#lampandclay #Christmas #Advent #Nativity #Bethlehem"
+ }
+}
