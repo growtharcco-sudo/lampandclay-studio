@@ -1,0 +1,162 @@
+{
+ "id": "22-advent-love",
+ "title": "Advent Week 4: Love",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... why is the fourth week of Advent about love?",
+   "cap": "Wait… why is the fourth week of Advent about love?",
+   "pause": 0.6,
+   "lumi": true,
+   "show": {
+    "kind": "hook_book",
+    "tile": "Love",
+    "pills": [
+     {
+      "text": "Why \"love\" in Advent? 🕯️",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "theme",
+   "say": "In many churches, each week of Advent has a theme, and the fourth week is about love. This year it began on Sunday, 20 December.",
+   "pause": 0.55,
+   "show": {
+    "kind": "wreath",
+    "scale": 1.0,
+    "shot": "wide",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "start"
+     },
+     {
+      "i": 2,
+      "at": "start"
+     },
+     {
+      "i": 3,
+      "at": "December"
+     }
+    ]
+   }
+  },
+  {
+   "id": "intro",
+   "say": "One of the best-known Bible verses about that love is in the Gospel of John.",
+   "pause": 0.55
+  },
+  {
+   "id": "v16",
+   "say": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+   "cap": "“For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.”",
+   "pause": 0.6,
+   "show": {
+    "kind": "verse_card",
+    "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+    "ref": "JOHN 3:16 (KJV)"
+   }
+  },
+  {
+   "id": "gift",
+   "say": "Christians believe that gift began in Bethlehem, with a baby wrapped in swaddling clothes and laid in a manger.",
+   "pause": 0.55,
+   "show": {
+    "kind": "nativity",
+    "pills": [
+     {
+      "text": "Luke 2:7 (KJV)",
+      "from": "swaddling"
+     }
+    ]
+   }
+  },
+  {
+   "id": "v17",
+   "say": "For God sent not his Son into the world to condemn the world; but that the world through him might be saved.",
+   "cap": "“For God sent not his Son into the world to condemn the world; but that the world through him might be saved.”",
+   "pause": 0.6,
+   "show": {
+    "kind": "verse_card",
+    "text": "For God sent not his Son into the world to condemn the world; but that the world through him might be saved.",
+    "ref": "JOHN 3:17 (KJV)"
+   }
+  },
+  {
+   "id": "close",
+   "say": "Love given to the whole world, and remembered one candle at a time.",
+   "pause": 0.7,
+   "show": {
+    "kind": "wreath",
+    "scale": 1.0,
+    "shot": "close",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "start"
+     },
+     {
+      "i": 2,
+      "at": "start"
+     },
+     {
+      "i": 3,
+      "at": "start"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "Who has shown love to you this Advent? Tell us below, and follow for all of Advent.",
+   "pause": 0.55,
+   "lumi": true,
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "ADVENT",
+   "IS LOVE"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-21T05:30:00+05:30",
+  "ig_post_at": "2026-12-20T23:30:00+05:30",
+  "youtube_title": "Why Is Advent Week 4 About Love? John 3:16 Explained",
+  "youtube_description": "In many churches each week of Advent has a theme, and the fourth week is about love. The Bible says, in John 3:16-17, that God so loved the world that he gave his only begotten Son, and Christians believe that gift began in Bethlehem with a baby laid in a manger (Luke 2:7).\n\nSources:\n• John 3:16-17, King James Version\n• Luke 2:7, King James Version\n• \"Fourth Week Reflections\", Advent, University of San Diego (sandiego.edu/advent/fourth-week)\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoices: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Advent #John316 #Shorts",
+  "youtube_tags": [
+   "Advent",
+   "Advent week 4",
+   "Love",
+   "John 3:16",
+   "Advent wreath",
+   "Bible",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Why is the fourth week of Advent about love? 🕯️\n\nIn many churches each week of Advent has a theme, and week four is love. John 3:16-17 says God so loved the world that he gave his only begotten Son, and Christians believe that gift began in Bethlehem.\n\nFollow @thelampandclay for a Bible story every day.\n\nWho has shown love to you this Advent?\n\n#lampandclay #Advent #John316 #Love #Faith"
+ }
+}

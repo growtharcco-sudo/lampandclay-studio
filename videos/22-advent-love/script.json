@@ -1,0 +1,63 @@
+{
+ "title": "Advent Week 4: Love",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... why is the fourth week of Advent about love?",
+   "caption": "Wait… why is the fourth week of Advent about love?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.6
+  },
+  {
+   "id": "theme",
+   "say": "In many churches, each week of Advent has a theme, and the fourth week is about love. This year it began on Sunday, 20 December.",
+   "caption": "In many churches, each week of Advent has a theme, and the fourth week is about love. This year it began on Sunday, 20 December.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "intro",
+   "say": "One of the best-known Bible verses about that love is in the Gospel of John.",
+   "caption": "One of the best-known Bible verses about that love is in the Gospel of John.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "v16",
+   "say": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+   "caption": "“For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "gift",
+   "say": "Christians believe that gift began in Bethlehem, with a baby wrapped in swaddling clothes and laid in a manger.",
+   "caption": "Christians believe that gift began in Bethlehem, with a baby wrapped in swaddling clothes and laid in a manger.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "v17",
+   "say": "For God sent not his Son into the world to condemn the world; but that the world through him might be saved.",
+   "caption": "“For God sent not his Son into the world to condemn the world; but that the world through him might be saved.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "close",
+   "say": "Love given to the whole world, and remembered one candle at a time.",
+   "caption": "Love given to the whole world, and remembered one candle at a time.",
+   "pause_after": 0.7
+  },
+  {
+   "id": "end",
+   "say": "Who has shown love to you this Advent? Tell us below, and follow for all of Advent.",
+   "caption": "Who has shown love to you this Advent? Tell us below, and follow for all of Advent.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}

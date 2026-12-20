@@ -1,0 +1,134 @@
+{
+ "id": "22-advent-love",
+ "title": "Advent Week 4: Love",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "ADVENT",
+   "IS LOVE"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "Love",
+    "pills": [
+     {
+      "text": "Why \"love\" in Advent? 🕯️",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "wreath",
+   "beats": [
+    "theme",
+    "intro"
+   ],
+   "f": {
+    "scale": 1.0,
+    "shot": "wide",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "start"
+     },
+     {
+      "i": 2,
+      "at": "start"
+     },
+     {
+      "i": 3,
+      "at": "December"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "v16"
+   ],
+   "f": {
+    "text": "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.",
+    "ref": "JOHN 3:16 (KJV)"
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "gift"
+   ],
+   "f": {
+    "pills": [
+     {
+      "text": "Luke 2:7 (KJV)",
+      "from": "swaddling"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "v17"
+   ],
+   "f": {
+    "text": "For God sent not his Son into the world to condemn the world; but that the world through him might be saved.",
+    "ref": "JOHN 3:17 (KJV)"
+   }
+  },
+  {
+   "kind": "wreath",
+   "beats": [
+    "close"
+   ],
+   "f": {
+    "scale": 1.0,
+    "shot": "close",
+    "lit": [
+     {
+      "i": 0,
+      "at": "start"
+     },
+     {
+      "i": 1,
+      "at": "start"
+     },
+     {
+      "i": 2,
+      "at": "start"
+     },
+     {
+      "i": 3,
+      "at": "start"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}
