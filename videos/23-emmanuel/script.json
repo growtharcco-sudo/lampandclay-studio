@@ -1,0 +1,57 @@
+{
+ "title": "Emmanuel: God With Us",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... what does the name Emmanuel mean?",
+   "caption": "Wait… what does the name Emmanuel mean?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.6
+  },
+  {
+   "id": "intro",
+   "say": "It appears in the Gospel of Matthew, in the story of Joseph's dream. An angel told him that Mary would have a son, and that he should be named Jesus.",
+   "caption": "It appears in the Gospel of Matthew, in the story of Joseph's dream. An angel told him that Mary would have a son, and that he should be named Jesus.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "v23",
+   "say": "Matthew then writes: they shall call his name Emmanuel, which being interpreted is, God with us.",
+   "caption": "Matthew then writes: “they shall call his name Emmanuel, which being interpreted is, God with us.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "isaiah",
+   "say": "Matthew says this was spoken by the prophet. The prophecy is in Isaiah, chapter 7, verse 14, where the King James Bible spells the name Immanuel. God with us is Matthew's explanation of the name.",
+   "caption": "Matthew says this was spoken by the prophet. The prophecy is in Isaiah, chapter 7, verse 14, where the King James Bible spells the name Immanuel. God with us is Matthew's explanation of the name.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "belief",
+   "say": "Christians believe the name points to Jesus: God with his people, laid in a manger in Bethlehem, as Luke tells it.",
+   "caption": "Christians believe the name points to Jesus: God with his people, laid in a manger in Bethlehem, as Luke tells it.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "end28",
+   "say": "And Matthew's Gospel closes with a promise from Jesus: lo, I am with you alway, even unto the end of the world.",
+   "caption": "And Matthew’s Gospel closes with a promise from Jesus: “lo, I am with you alway, even unto the end of the world.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "end",
+   "say": "When do you most need to remember that God is with you? Tell us below, and follow along.",
+   "caption": "When do you most need to remember that God is with you? Tell us below, and follow along.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}

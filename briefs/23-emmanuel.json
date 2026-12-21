@@ -1,0 +1,155 @@
+{
+ "id": "23-emmanuel",
+ "title": "Emmanuel: God With Us",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... what does the name Emmanuel mean?",
+   "cap": "Wait… what does the name Emmanuel mean?",
+   "pause": 0.6,
+   "lumi": true,
+   "show": {
+    "kind": "hook_book",
+    "tile": "Emmanuel",
+    "pills": [
+     {
+      "text": "What does it mean? 🕯️",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "intro",
+   "say": "It appears in the Gospel of Matthew, in the story of Joseph's dream. An angel told him that Mary would have a son, and that he should be named Jesus.",
+   "pause": 0.55,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Jesus",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Matthew 1:20-21 (KJV)",
+      "from": "angel",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "v23",
+   "say": "Matthew then writes: they shall call his name Emmanuel, which being interpreted is, God with us.",
+   "cap": "Matthew then writes: “they shall call his name Emmanuel, which being interpreted is, God with us.”",
+   "pause": 0.6,
+   "show": {
+    "kind": "verse_card",
+    "text": "...they shall call his name Emmanuel, which being interpreted is, God with us.",
+    "ref": "MATTHEW 1:23 (KJV)"
+   }
+  },
+  {
+   "id": "isaiah",
+   "say": "Matthew says this was spoken by the prophet. The prophecy is in Isaiah, chapter 7, verse 14, where the King James Bible spells the name Immanuel. God with us is Matthew's explanation of the name.",
+   "pause": 0.55,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Emmanuel"
+     },
+     {
+      "text": "Immanuel",
+      "at": "Immanuel",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Isaiah 7:14 (KJV)",
+      "from": "Isaiah",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "belief",
+   "say": "Christians believe the name points to Jesus: God with his people, laid in a manger in Bethlehem, as Luke tells it.",
+   "pause": 0.55,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "God with us",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Christian belief",
+      "from": "Christians",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end28",
+   "say": "And Matthew's Gospel closes with a promise from Jesus: lo, I am with you alway, even unto the end of the world.",
+   "cap": "And Matthew’s Gospel closes with a promise from Jesus: “lo, I am with you alway, even unto the end of the world.”",
+   "pause": 0.6,
+   "show": {
+    "kind": "verse_card",
+    "text": "...lo, I am with you alway, even unto the end of the world.",
+    "ref": "MATTHEW 28:20 (KJV)"
+   }
+  },
+  {
+   "id": "end",
+   "say": "When do you most need to remember that God is with you? Tell us below, and follow along.",
+   "pause": 0.55,
+   "lumi": true,
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "THE NAME",
+   "EMMANUEL"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-22T05:30:00+05:30",
+  "ig_post_at": "2026-12-21T23:30:00+05:30",
+  "youtube_title": "What Does Emmanuel Mean? God With Us, Matthew 1:23",
+  "youtube_description": "The name Emmanuel appears in Matthew 1:23, in the story of Joseph's dream. Matthew writes that they shall call his name Emmanuel, which being interpreted is, God with us. Matthew says this was spoken by the prophet; the prophecy is in Isaiah 7:14. His Gospel ends with Jesus promising to be with his followers always (Matthew 28:20).\n\nSources:\n• Matthew 1:20-23, King James Version\n• Isaiah 7:14, King James Version\n• Matthew 28:20, King James Version\n• Luke 2:4-7, King James Version\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoices: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Emmanuel #Advent #Shorts",
+  "youtube_tags": [
+   "Emmanuel",
+   "Immanuel",
+   "God with us",
+   "Matthew 1:23",
+   "Isaiah 7:14",
+   "Advent",
+   "Bible",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "What does the name Emmanuel mean? 🕯️\n\nMatthew 1:23 says they shall call his name Emmanuel, which being interpreted is, God with us. Christians believe the name points to Jesus, and Matthew's Gospel ends with his promise: lo, I am with you alway (Matthew 28:20, KJV).\n\nFollow @thelampandclay for a Bible story every day.\n\nWhen do you most need to remember that God is with you?\n\n#lampandclay #Emmanuel #Advent #GodWithUs #Faith"
+ }
+}
