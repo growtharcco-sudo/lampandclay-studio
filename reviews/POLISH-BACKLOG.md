@@ -46,3 +46,8 @@ Still open for future videos:
 - 00:00–00:04 & 00:22: In `night_room`, the "Can't sleep?" headline and "What it means for you" pill overlap the moon in the window. Shift the window/moon or nudge the pill so the moon stays visible.
 - 00:00–00:36: The bedside `11:30` clock reaches ~`x=1045`, inside the right 120 px app-button strip; shift the nightstand and clock ~90 px left in `night_room`.
 - 00:38–00:45: End-card captions (`captionTop: 1120`) run across Lumi's torso and raised arm; place end-card captions below Lumi's feet or above her head in a future kit pass.
+
+## 24 Why December 25 GREEN review (2026-12-22) — optional polish still open
+- 00:07-00:47: long run of date tiles on a nearly empty sky; add a richer kit backdrop for `tiles`.
+- The hook tile crosses Lumi's face at 00:01. The manger front is covered by captions; the elder shepherd is cut by the frame edge (00:48-00:50); the angel rises through the hill (00:50); Lumi's waving hand passes behind the hair.
+- Narration ends at 60.5 s; aim a few seconds shorter.

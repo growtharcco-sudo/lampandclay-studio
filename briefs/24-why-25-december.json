@@ -1,0 +1,38 @@
+{
+ "id": "24-why-25-december",
+ "title": "Why December 25?",
+ "music": "original",
+ "beats": [
+  {"id": "hook", "say": "Wait... why is Christmas on December the twenty fifth?", "cap": "Wait… why is Christmas on December 25?", "pause": 0.5, "lumi": true,
+   "show": {"kind": "hook_book", "tile": "December 25", "pills": [{"text": "Why this date? 🎄", "place": "bottom"}]}},
+  {"id": "nodate", "say": "The Bible tells how Jesus was born, but it gives no date.", "pause": 0.5,
+   "show": {"kind": "nativity", "pills": [{"text": "Luke 2:1-7"}]}},
+  {"id": "record", "say": "One of the earliest records of December the twenty fifth as his birthday is a Roman almanac from the fourth century.", "cap": "One of the earliest records of December 25 as his birthday is a Roman almanac from the fourth century.", "pause": 0.5,
+   "show": {"kind": "tiles", "tiles": [{"text": "December 25", "plate": "gold"}], "pills": [{"text": "A 4th century record", "from": "almanac", "place": "bottom"}]}},
+  {"id": "march", "say": "Why that day? Some early Christians held that Jesus was conceived on March the twenty fifth, the date they also gave for his death.", "cap": "Why that day? Some early Christians held that Jesus was conceived on March 25, the date they also gave for his death.", "pause": 0.4,
+   "show": {"kind": "tiles", "tiles": [{"text": "March 25"}, {"text": "December 25", "at": "Nine", "plate": "gold"}], "pills": [{"text": "One explanation", "place": "bottom"}]}},
+  {"id": "nine", "say": "Nine months later is December the twenty fifth.", "cap": "Nine months later is December 25.", "pause": 0.55},
+  {"id": "sun", "say": "Another explanation points to a Roman festival of the sun. Historians still debate it.", "pause": 0.55,
+   "show": {"kind": "tiles", "tiles": [{"text": "Sun festival?"}], "pills": [{"text": "Historians debate this", "place": "bottom"}]}},
+  {"id": "orthodox", "say": "So why do many Orthodox Christians celebrate on January the seventh? Churches such as Russia's and Serbia's keep their feasts by the old Julian calendar.", "cap": "So why do many Orthodox Christians celebrate on January 7? Churches such as Russia’s and Serbia’s keep their feasts by the old Julian calendar.", "pause": 0.4,
+   "show": {"kind": "tiles", "tiles": [{"text": "Dec 25 Julian"}, {"text": "January 7", "at": "falls", "plate": "gold"}], "pills": [{"text": "The Julian calendar", "from": "Julian", "place": "bottom"}]}},
+  {"id": "thirteen", "say": "It now runs thirteen days behind, so their December the twenty fifth falls on January the seventh.", "cap": "It now runs 13 days behind, so their December 25 falls on January 7.", "pause": 0.55},
+  {"id": "angel", "say": "Whatever the date, Luke records what an angel told the shepherds.", "pause": 0.45,
+   "show": {"kind": "shepherds", "angel_at": "angel", "pills": [{"text": "Luke 2:8-11"}]}},
+  {"id": "verse", "say": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord.", "cap": "“For unto you is born this day in the city of David a Saviour, which is Christ the Lord.”", "pause": 0.6,
+   "show": {"kind": "verse_card", "text": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord.", "ref": "LUKE 2:11 (KJV)"}},
+  {"id": "end", "say": "When does your family celebrate? Tell us below, and follow along.", "pause": 0.55, "lumi": true,
+   "show": {"kind": "end_card", "sub": "A new video every day of Advent", "pills": [{"text": "Tell us below 💬", "place": "bottom"}]}}
+ ],
+ "cover": {"t": 1.4, "lines": ["WHY THE", "25TH?"]},
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-23T05:30:00+05:30",
+  "ig_post_at": "2026-12-22T23:30:00+05:30",
+  "youtube_title": "Why Is Christmas on December 25? And Why January 7?",
+  "youtube_description": "The Bible tells how Jesus was born but gives no date. One of the earliest records of December 25 as his birthday is a fourth century Roman almanac, and historians still debate why that day was chosen. Many Orthodox Christians celebrate on January 7 because their churches keep feasts by the older Julian calendar.\n\nSources:\n• Luke 2:1-11, King James Version\n• \"How December 25 Became Christmas\", Biblical Archaeology Society (biblicalarchaeology.org)\n• \"Nativity of Christ\", Orthodox Church in America (oca.org)\n• \"Essential Orthodox Christian Beliefs\", Orthodox Church in America (oca.org)\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoices: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#Christmas #December25 #Shorts",
+  "youtube_tags": ["Christmas", "December 25", "January 7", "Orthodox Christmas", "Julian calendar", "Advent", "Bible", "Lamp and Clay"],
+  "instagram_caption": "Why is Christmas on December 25? 🎄\n\nThe Bible gives no date for the birth of Jesus. Historians still debate why December 25 was chosen, and many Orthodox Christians celebrate on January 7 because their churches follow the older Julian calendar for feasts.\n\nFollow @thelampandclay for a Bible story every day.\n\nWhen does your family celebrate Christmas?\n\n#lampandclay #Christmas #December25 #OrthodoxChristmas #Advent"
+ }
+}

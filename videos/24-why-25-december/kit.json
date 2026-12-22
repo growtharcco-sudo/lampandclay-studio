@@ -1,0 +1,171 @@
+{
+ "id": "24-why-25-december",
+ "title": "Why December 25?",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "WHY THE",
+   "25TH?"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "December 25",
+    "pills": [
+     {
+      "text": "Why this date? 🎄",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "nodate"
+   ],
+   "f": {
+    "pills": [
+     {
+      "text": "Luke 2:1-7"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "record"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "December 25",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "A 4th century record",
+      "from": "almanac",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "march",
+    "nine"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "March 25"
+     },
+     {
+      "text": "December 25",
+      "at": "Nine",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "One explanation",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "sun"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Sun festival?"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Historians debate this",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "orthodox",
+    "thirteen"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Dec 25 Julian"
+     },
+     {
+      "text": "January 7",
+      "at": "falls",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "The Julian calendar",
+      "from": "Julian",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shepherds",
+   "beats": [
+    "angel"
+   ],
+   "f": {
+    "angel_at": "angel",
+    "pills": [
+     {
+      "text": "Luke 2:8-11"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+    "ref": "LUKE 2:11 (KJV)"
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "title": "Why December 25?",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... why is Christmas on December the twenty fifth?",
+   "caption": "Wait… why is Christmas on December 25?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.5
+  },
+  {
+   "id": "nodate",
+   "say": "The Bible tells how Jesus was born, but it gives no date.",
+   "caption": "The Bible tells how Jesus was born, but it gives no date.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "record",
+   "say": "One of the earliest records of December the twenty fifth as his birthday is a Roman almanac from the fourth century.",
+   "caption": "One of the earliest records of December 25 as his birthday is a Roman almanac from the fourth century.",
+   "pause_after": 0.5
+  },
+  {
+   "id": "march",
+   "say": "Why that day? Some early Christians held that Jesus was conceived on March the twenty fifth, the date they also gave for his death.",
+   "caption": "Why that day? Some early Christians held that Jesus was conceived on March 25, the date they also gave for his death.",
+   "pause_after": 0.4
+  },
+  {
+   "id": "nine",
+   "say": "Nine months later is December the twenty fifth.",
+   "caption": "Nine months later is December 25.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "sun",
+   "say": "Another explanation points to a Roman festival of the sun. Historians still debate it.",
+   "caption": "Another explanation points to a Roman festival of the sun. Historians still debate it.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "orthodox",
+   "say": "So why do many Orthodox Christians celebrate on January the seventh? Churches such as Russia's and Serbia's keep their feasts by the old Julian calendar.",
+   "caption": "So why do many Orthodox Christians celebrate on January 7? Churches such as Russia’s and Serbia’s keep their feasts by the old Julian calendar.",
+   "pause_after": 0.4
+  },
+  {
+   "id": "thirteen",
+   "say": "It now runs thirteen days behind, so their December the twenty fifth falls on January the seventh.",
+   "caption": "It now runs 13 days behind, so their December 25 falls on January 7.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "angel",
+   "say": "Whatever the date, Luke records what an angel told the shepherds.",
+   "caption": "Whatever the date, Luke records what an angel told the shepherds.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "verse",
+   "say": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+   "caption": "“For unto you is born this day in the city of David a Saviour, which is Christ the Lord.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "end",
+   "say": "When does your family celebrate? Tell us below, and follow along.",
+   "caption": "When does your family celebrate? Tell us below, and follow along.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}
