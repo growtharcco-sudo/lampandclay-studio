@@ -1,0 +1,183 @@
+{
+ "id": "lost-and-found",
+ "name": "Lost and found",
+ "use_when": "Something or someone is missing, searched for, and celebrated.",
+ "learned_from": "Our own variation on reference A pacing",
+ "shape": "it is gone > how much it mattered > the search gets silly-hard > nearly giving up > found > the party > who is missing at your table",
+ "story_share": 0.7,
+ "cuts": "search in 0.4 s pieces that speed up; one 2.5 s hold on the moment of finding; party at 0.5 s",
+ "beats": [
+  {
+   "id": "hook",
+   "share": 0.05,
+   "mood": "doubt",
+   "job": "Count it, and come up one short.",
+   "say": "TEMPLATE: Ninety-nine. [He] counts again.",
+   "shots": [
+    {
+     "cam": "macro",
+     "act": "hand",
+     "sfx": [
+      "tick@0.0"
+     ]
+    },
+    {
+     "cam": "eyes",
+     "act": "shock",
+     "sfx": [
+      "sub@0.0"
+     ],
+     "punch": true
+    }
+   ]
+  },
+  {
+   "id": "worth",
+   "share": 0.12,
+   "mood": "workshop",
+   "job": "Why one matters.",
+   "say": "TEMPLATE: It is only one. But it is [his/hers].",
+   "shots": [
+    {
+     "cam": "wide",
+     "act": "live"
+    },
+    {
+     "cam": "bust",
+     "act": "look"
+    }
+   ]
+  },
+  {
+   "id": "search",
+   "share": 0.25,
+   "mood": "resolve",
+   "job": "Verbs. A new place in every cut.",
+   "say": "TEMPLATE: [He] looks [here]. And [here]. And [here].",
+   "shots": [
+    {
+     "cam": "macro",
+     "act": "walk",
+     "sfx": [
+      "step@0.0",
+      "step@0.25"
+     ],
+     "track": true
+    },
+    {
+     "cam": "medium",
+     "act": "look",
+     "sfx": [
+      "whoosh@0.0"
+     ]
+    },
+    {
+     "cam": "high",
+     "act": "live",
+     "sfx": [
+      "wind@0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dark",
+   "share": 0.1,
+   "mood": "night",
+   "job": "Night, small figure, big set. One slow shot.",
+   "say": "TEMPLATE: It is getting dark.",
+   "shots": [
+    {
+     "cam": "wide",
+     "act": "walk",
+     "sfx": [
+      "wind@0.0",
+      "step@0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "found",
+   "share": 0.16,
+   "mood": "wonder",
+   "job": "Hold the face. No cut until the line lands.",
+   "say": "TEMPLATE: There.",
+   "shots": [
+    {
+     "cam": "eyes",
+     "act": "look",
+     "sfx": [
+      "bell_warm@0.1"
+     ]
+    },
+    {
+     "cam": "macro",
+     "act": "offer",
+     "sfx": [
+      "hug@0.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "party",
+   "share": 0.08,
+   "mood": "lift",
+   "job": "Verse about joy, with reference.",
+   "say": "TEMPLATE: [verse, word for word]",
+   "shots": [
+    {
+     "cam": "wide",
+     "act": "nod",
+     "sfx": [
+      "pop@0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bridge",
+   "share": 0.12,
+   "mood": "home",
+   "job": "An empty chair now.",
+   "say": "TEMPLATE: Who is missing from your table?",
+   "shots": [
+    {
+     "cam": "wide",
+     "act": "look",
+     "set": "living",
+     "who": "mum"
+    }
+   ]
+  },
+  {
+   "id": "do",
+   "share": 0.12,
+   "mood": "lift",
+   "job": "Call, knock or write.",
+   "say": "TEMPLATE: Go and find them.",
+   "shots": [
+    {
+     "cam": "medium",
+     "act": "knock",
+     "sfx": [
+      "knock@0.1",
+      "knock@0.3"
+     ],
+     "set": "snow",
+     "who": "dad"
+    }
+   ]
+  }
+ ],
+ "fits": [
+  "The lost coin (Luke 15:8-10)",
+  "The prodigal son (Luke 15:11-32)",
+  "Jesus at twelve (Luke 2:41-52)",
+  "Zacchaeus (Luke 19)",
+  "Thomas (John 20)"
+ ],
+ "tail_caption": "@thelampandclay",
+ "tail_note": "wordless: the finger lights our oil lamp badge (shot key \"tap\")"
+}

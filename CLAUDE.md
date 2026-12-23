@@ -17,4 +17,7 @@ Hard rules:
 - Voices: narrator Kokoro `af_heart`; Lumi `af_bella` at pitch 1.1 (hook and end card only).
 - Instagram AI label and YouTube synthetic-content disclosure stay on.
 - The owner cancels by commenting "skip" on the Reel's `[reel] <id>` issue (`skip.yml` creates `queue/<id>/SKIP`).
+- Mac storage (owner's rule, 22 Dec 2026): once a Reel is live on both YouTube and Instagram for 1 hour, its local video, sound
+  and picture files are deleted. `tools/cleanup_local.py` does it (a Mac background job runs it hourly). Never delete a
+  Reel that is not live on both, and never delete scripts, sources or `APPROVED.json`.
 - Never put tokens or passwords in files or chat: they live only in GitHub Secrets.

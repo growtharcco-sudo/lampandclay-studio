@@ -1,0 +1,193 @@
+{
+ "id": "impossible-problem",
+ "name": "The impossible problem",
+ "use_when": "A test, a trap or a riddle with an answer nobody saw coming.",
+ "learned_from": "Reference B (67.4 s, 39 shots)",
+ "shape": "macro on the puzzle > the demand > wrong answers > the unexpected answer > why it works > the same trap in modern life > one instruction",
+ "story_share": 0.67,
+ "cuts": "front-loaded: a third of all cuts in the first quarter; 1.7 to 1.9 s a shot after that",
+ "beats": [
+  {
+   "id": "hook",
+   "share": 0.07,
+   "mood": "workshop",
+   "job": "The puzzle itself, in close-up, as a command or question.",
+   "say": "TEMPLATE: \"[The impossible demand]\"",
+   "shots": [
+    {
+     "cam": "macro",
+     "act": "offer",
+     "sfx": [
+      "wood_tap@0.0"
+     ]
+    },
+    {
+     "cam": "low",
+     "act": "look",
+     "sfx": [
+      "sub@0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stakes",
+   "share": 0.12,
+   "mood": "doubt",
+   "job": "Who demands it and what happens if nobody can.",
+   "say": "TEMPLATE: If nobody could, [stakes].",
+   "shots": [
+    {
+     "cam": "low",
+     "act": "look"
+    },
+    {
+     "cam": "wide",
+     "act": "live"
+    },
+    {
+     "cam": "face",
+     "act": "shock",
+     "sfx": [
+      "gasp_whoosh@0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fails",
+   "share": 0.2,
+   "mood": "workshop",
+   "job": "Two or three wrong tries, each funnier or sadder. Same framing, different person.",
+   "say": "TEMPLATE: One tried [x]. One tried [y].",
+   "shots": [
+    {
+     "cam": "medium",
+     "act": "inspect",
+     "sfx": [
+      "pop@0.0"
+     ]
+    },
+    {
+     "cam": "medium",
+     "act": "slump",
+     "sfx": [
+      "thud@0.1"
+     ]
+    },
+    {
+     "cam": "medium",
+     "act": "nod",
+     "sfx": [
+      "pop@0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "share": 0.28,
+   "mood": "wonder",
+   "job": "The quiet one steps up. Slow hands, then faces falling open one by one.",
+   "say": "TEMPLATE: Then [name] [answer].",
+   "shots": [
+    {
+     "cam": "macro",
+     "act": "offer",
+     "sfx": [
+      "cloth@0.0"
+     ]
+    },
+    {
+     "cam": "bust",
+     "act": "look",
+     "sfx": [
+      "bell_warm@0.2"
+     ]
+    },
+    {
+     "cam": "eyes",
+     "act": "shock",
+     "sfx": [
+      "pop_soft@0.0"
+     ],
+     "punch": true
+    },
+    {
+     "cam": "wide",
+     "act": "live"
+    }
+   ]
+  },
+  {
+   "id": "bridge",
+   "share": 0.06,
+   "mood": "home",
+   "job": "The same trap now.",
+   "say": "TEMPLATE: We still get asked that.",
+   "shots": [
+    {
+     "cam": "medium",
+     "act": "live",
+     "set": "living",
+     "who": "mum"
+    }
+   ]
+  },
+  {
+   "id": "echoes",
+   "share": 0.18,
+   "mood": "home",
+   "job": "Three modern rooms, one line each.",
+   "say": "TEMPLATE: At work. At school. At the table.",
+   "shots": [
+    {
+     "cam": "face",
+     "act": "look",
+     "set": "living",
+     "who": "mum"
+    },
+    {
+     "cam": "medium",
+     "act": "slump",
+     "set": "kitchen",
+     "who": "kid"
+    },
+    {
+     "cam": "bust",
+     "act": "look",
+     "set": "snow",
+     "who": "dad"
+    }
+   ]
+  },
+  {
+   "id": "do",
+   "share": 0.09,
+   "mood": "lift",
+   "job": "The answer turned into one instruction.",
+   "say": "TEMPLATE: You do not have to [wrong answer]. Just [right answer].",
+   "shots": [
+    {
+     "cam": "medium",
+     "act": "nod",
+     "sfx": [
+      "bell_warm@0.1"
+     ],
+     "set": "kitchen",
+     "who": "nana"
+    }
+   ]
+  }
+ ],
+ "fits": [
+  "Solomon and the two mothers (1 Kings 3:16-28)",
+  "The coin for Caesar (Matthew 22:15-22)",
+  "Gideon and the 300 (Judges 7)",
+  "David and the armour (1 Samuel 17)",
+  "Feeding the crowd (Mark 6)",
+  "The widow and the oil (2 Kings 4)"
+ ],
+ "tail_caption": "@thelampandclay",
+ "tail_note": "wordless: the finger lights our oil lamp badge (shot key \"tap\")"
+}

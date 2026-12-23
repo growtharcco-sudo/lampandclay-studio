@@ -1,0 +1,259 @@
+{
+ "id": "strange-act",
+ "name": "The strange act",
+ "use_when": "Somebody does something nobody understands, and it turns out to be wise or kind.",
+ "learned_from": "Reference A (77.8 s, 108 shots)",
+ "shape": "cold open in the act > the problem > silence while people stare > confrontation with quoted words > calm twist > modern life > three echoes of the same object > one instruction",
+ "story_share": 0.67,
+ "cuts": "1 a second to set up; 0.2 to 0.4 s bursts at the confrontation and before the last line; 1 to 1.7 s after the twist",
+ "beats": [
+  {
+   "id": "hook",
+   "share": 0.06,
+   "mood": "workshop",
+   "job": "Present tense, mid-action. Say exactly what they are doing and no reason why.",
+   "say": "TEMPLATE: [Name] is [odd action] and nobody knows why.",
+   "shots": [
+    {
+     "cam": "macro",
+     "act": "inspect"
+    },
+    {
+     "cam": "medium",
+     "act": "live"
+    },
+    {
+     "cam": "eyes",
+     "act": "look",
+     "sfx": [
+      "turn@0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "problem",
+   "share": 0.1,
+   "mood": "workshop",
+   "job": "What went wrong before this. Two facts, short.",
+   "say": "TEMPLATE: The [problem] had come [when].",
+   "shots": [
+    {
+     "cam": "wide",
+     "act": "live"
+    },
+    {
+     "cam": "medium",
+     "act": "whisper",
+     "sfx": [
+      "whisper@0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "act",
+   "share": 0.08,
+   "mood": "doubt",
+   "job": "The act, shown piece by piece. Same prop every time: this is the motif.",
+   "say": "TEMPLATE: So [he/she] [does the act].",
+   "shots": [
+    {
+     "cam": "macro",
+     "act": "offer",
+     "sfx": [
+      "wood_tap@0.1"
+     ]
+    },
+    {
+     "cam": "face",
+     "act": "look"
+    }
+   ]
+  },
+  {
+   "id": "stare",
+   "share": 0.17,
+   "mood": "doubt",
+   "job": "Nobody speaks. Faces, a prop, a clock, a lamp. Let one line hang over three cuts.",
+   "say": "TEMPLATE: Nobody said a word.",
+   "shots": [
+    {
+     "cam": "eyes",
+     "act": "look",
+     "sfx": [
+      "hit_soft@0.0"
+     ]
+    },
+    {
+     "cam": "eyes",
+     "act": "look",
+     "sfx": [
+      "hit_soft@0.0"
+     ]
+    },
+    {
+     "cam": "macro",
+     "act": "fist",
+     "sfx": [
+      "clay_squeeze@0.1"
+     ]
+    },
+    {
+     "cam": "wide",
+     "act": "live",
+     "sfx": [
+      "wind@0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "confront",
+   "share": 0.14,
+   "mood": "night",
+   "job": "Somebody finally asks. Quoted words only if the Bible quotes them; fastest cutting of the story.",
+   "say": "TEMPLATE: \"[Question from the text]\"",
+   "shots": [
+    {
+     "cam": "medium",
+     "act": "look",
+     "sfx": [
+      "turn@0.0"
+     ]
+    },
+    {
+     "cam": "face",
+     "act": "shock",
+     "sfx": [
+      "gasp_whoosh@0.0"
+     ],
+     "punch": true
+    },
+    {
+     "cam": "eyes",
+     "act": "look",
+     "sfx": [
+      "sub@0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "twist",
+   "share": 0.11,
+   "mood": "wonder",
+   "job": "The calm answer. One slow shot. Verse and reference on screen.",
+   "say": "TEMPLATE: [the answer, word for word]",
+   "shots": [
+    {
+     "cam": "bust",
+     "act": "look",
+     "sfx": [
+      "bell_warm@0.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bridge",
+   "share": 0.05,
+   "mood": "home",
+   "job": "Same object, modern room. Match cut on the shape.",
+   "say": "TEMPLATE: You have a [motif] too.",
+   "shots": [
+    {
+     "cam": "medium",
+     "act": "wash",
+     "set": "kitchen",
+     "who": "nana"
+    }
+   ]
+  },
+  {
+   "id": "echo1",
+   "share": 0.06,
+   "mood": "home",
+   "job": "First echo.",
+   "say": "TEMPLATE: The [motif] at work.",
+   "shots": [
+    {
+     "cam": "macro",
+     "act": "screw",
+     "sfx": [
+      "tick@0.0"
+     ],
+     "set": "living",
+     "who": "mum"
+    }
+   ]
+  },
+  {
+   "id": "echo2",
+   "share": 0.06,
+   "mood": "home",
+   "job": "Second echo.",
+   "say": "TEMPLATE: The [motif] at home.",
+   "shots": [
+    {
+     "cam": "face",
+     "act": "look",
+     "set": "kitchen",
+     "who": "nana"
+    }
+   ]
+  },
+  {
+   "id": "echo3",
+   "share": 0.06,
+   "mood": "home",
+   "job": "Third echo, cut in 0.2 to 0.4 s pieces.",
+   "say": "TEMPLATE: The [motif] in your own head.",
+   "shots": [
+    {
+     "cam": "eyes",
+     "act": "look",
+     "sfx": [
+      "hit_soft@0.0"
+     ],
+     "set": "living",
+     "who": "mum"
+    },
+    {
+     "cam": "eyes",
+     "act": "look",
+     "sfx": [
+      "hit_soft@0.0"
+     ],
+     "set": "kitchen",
+     "who": "kid"
+    }
+   ]
+  },
+  {
+   "id": "do",
+   "share": 0.11,
+   "mood": "lift",
+   "job": "One line, one action.",
+   "say": "TEMPLATE: Next time, [one small thing].",
+   "shots": [
+    {
+     "cam": "medium",
+     "act": "nod",
+     "set": "kitchen",
+     "who": "nana"
+    }
+   ]
+  }
+ ],
+ "fits": [
+  "Writing in the dust (John 8:1-11)",
+  "Noah building (Genesis 6)",
+  "Mary pours the perfume (John 12:1-8)",
+  "Naaman in the Jordan (2 Kings 5)",
+  "Jeremiah buys a field (Jeremiah 32)",
+  "Hannah praying (1 Samuel 1)"
+ ],
+ "tail_caption": "@thelampandclay",
+ "tail_note": "wordless: the finger lights our oil lamp badge (shot key \"tap\")"
+}

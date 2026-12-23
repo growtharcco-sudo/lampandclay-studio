@@ -1,0 +1,12 @@
+{
+  "_": "Who is who. Change a look here and every Reel uses it. Bible figures: Middle Eastern, period clothes, calm and dignified.",
+  "joseph": {"skin": "#a06a43", "robe": "#8c5630", "trim": "#54331d", "cloak": "#5f7a5c", "cloth": "#dcc59a", "band": "#6d3b22", "covering": "cloth", "beard": "full", "hair": "#2a1a11", "nose": 1.05, "cheek": 0.8, "seed": 3},
+  "mary": {"skin": "#b27c54", "robe": "#3d6fb3", "trim": "#e9e2d2", "cloth": "#f3efe6", "hem": "#7ea6d8", "covering": "veil", "hair": "#2b1a12", "nose": 0.74, "cheek": 0, "browThick": 0.0095, "lashes": true, "eye": 0.064, "size": 0.94, "lip": "#a3503f", "seed": 7},
+  "angel": {"skin": "#b98058", "robe": "#fbf5e6", "trim": "#dca83f", "cloak": "#fff3d2", "cloth": "#fff", "hair": "#4a2d1a", "hairStyle": "waves", "wings": true, "glow": 0.07, "nose": 0.82, "cheek": 0, "faceLong": 1.08, "eye": 0.055, "browThick": 0.012, "browY": 0.116, "browZ": 0.226, "size": 1.5, "seed": 9},
+  "neighbor1": {"skin": "#b07a50", "robe": "#b98a3c", "trim": "#6b4a1e", "cloth": "#e8e0cc", "covering": "cloth", "band": "#2f5d62", "beard": "full", "hair": "#8d8378", "nose": 1.3, "seed": 31},
+  "neighbor2": {"skin": "#8f5b39", "robe": "#7d3f4a", "trim": "#4e2430", "cloth": "#c9a36a", "covering": "veil", "hair": "#2b1a12", "nose": 1.1, "size": 0.93, "seed": 33},
+  "dad": {"body": "modern", "skin": "#e0a57c", "robe": "#2f7f86", "trim": "#24616a", "stripe": "#e9c46a", "pants": "#3b3f58", "hair": "#6b3d22", "hairStyle": "beanie", "hat": "#d24a30", "hatTrim": "#f0c75e", "beard": "short", "nose": 1.25, "seed": 12},
+  "mum": {"body": "modern", "skin": "#8a5636", "robe": "#d9583b", "trim": "#a93d26", "pants": "#5a4a6f", "hair": "#1f1411", "hairStyle": "curls", "glasses": true, "nose": 1.0, "lashes": true, "lip": "#8a3a35", "seed": 15},
+  "nana": {"body": "modern", "skin": "#c98f67", "robe": "#8a5fa8", "trim": "#6c4588", "apron": "#f2d27a", "pants": "#4b5a56", "hair": "#e9e4dc", "hairStyle": "bun", "brow": "#cfc8bd", "nose": 1.15, "size": 0.93, "seed": 18},
+  "kid": {"body": "modern", "skin": "#b97c52", "robe": "#f0b93a", "trim": "#cf8f22", "stripe": "#d9583b", "pants": "#3f6f8f", "hair": "#3a2216", "hairStyle": "short", "nose": 0.8, "eye": 0.074, "headScale": 1.12, "size": 0.66, "seed": 21}
+}

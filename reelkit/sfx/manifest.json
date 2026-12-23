@@ -1,0 +1,569 @@
+{
+ "_": "Original sounds synthesized by make.py for Lamp & Clay. No samples, no third-party rights.",
+ "sounds": {
+  "mallet": {
+   "file": "mallet.mp3",
+   "seconds": 0.88,
+   "gain": 0.62,
+   "tags": [
+    "wood",
+    "hit",
+    "tool"
+   ],
+   "use": "mallet on a peg; land it on the cut or the pose"
+  },
+  "wood_tap": {
+   "file": "wood_tap.mp3",
+   "seconds": 0.66,
+   "gain": 0.4,
+   "tags": [
+    "wood",
+    "light"
+   ],
+   "use": "small wooden touch: plank set down, cup on a table"
+  },
+  "sand": {
+   "file": "sand.mp3",
+   "seconds": 1.0,
+   "gain": 0.3,
+   "tags": [
+    "wood",
+    "tool",
+    "loop"
+   ],
+   "use": "sanding or planing, one second of strokes"
+  },
+  "knock": {
+   "file": "knock.mp3",
+   "seconds": 1.12,
+   "gain": 0.6,
+   "tags": [
+    "door",
+    "knock"
+   ],
+   "use": "knuckles on a wooden door; use two or three"
+  },
+  "door_shut": {
+   "file": "door_shut.mp3",
+   "seconds": 1.7,
+   "gain": 0.6,
+   "tags": [
+    "door",
+    "slam"
+   ],
+   "use": "a door closing: rejection, end of a scene"
+  },
+  "creak": {
+   "file": "creak.mp3",
+   "seconds": 0.8,
+   "gain": 0.35,
+   "tags": [
+    "door",
+    "creak"
+   ],
+   "use": "slow wooden hinge"
+  },
+  "stone_slide": {
+   "file": "stone_slide.mp3",
+   "seconds": 1.1,
+   "gain": 0.4,
+   "tags": [
+    "stone",
+    "slide",
+    "heavy"
+   ],
+   "use": "stone rolled or dragged"
+  },
+  "clay_squeeze": {
+   "file": "clay_squeeze.mp3",
+   "seconds": 0.36,
+   "gain": 0.45,
+   "tags": [
+    "clay",
+    "squish"
+   ],
+   "use": "clay squeezed: a fist, a footprint, a squashed face"
+  },
+  "clay_soft": {
+   "file": "clay_soft.mp3",
+   "seconds": 0.2,
+   "gain": 0.35,
+   "tags": [
+    "clay",
+    "soft",
+    "touch"
+   ],
+   "use": "soft clay contact: hand on hand, a hug"
+  },
+  "step": {
+   "file": "step.mp3",
+   "seconds": 0.2,
+   "gain": 0.34,
+   "tags": [
+    "step",
+    "sandal"
+   ],
+   "use": "one sandal step on dry ground"
+  },
+  "patter": {
+   "file": "patter.mp3",
+   "seconds": 0.7,
+   "gain": 0.3,
+   "tags": [
+    "step",
+    "run",
+    "child"
+   ],
+   "use": "quick small feet, half a second"
+  },
+  "snow_step": {
+   "file": "snow_step.mp3",
+   "seconds": 0.3,
+   "gain": 0.3,
+   "tags": [
+    "step",
+    "snow"
+   ],
+   "use": "boots in snow"
+  },
+  "cloth": {
+   "file": "cloth.mp3",
+   "seconds": 0.32,
+   "gain": 0.28,
+   "tags": [
+    "cloth",
+    "rustle"
+   ],
+   "use": "robe, sleeve, blanket"
+  },
+  "turn": {
+   "file": "turn.mp3",
+   "seconds": 0.17,
+   "gain": 0.3,
+   "tags": [
+    "move",
+    "quick",
+    "head"
+   ],
+   "use": "a fast head turn or look"
+  },
+  "rise": {
+   "file": "rise.mp3",
+   "seconds": 0.36,
+   "gain": 0.34,
+   "tags": [
+    "rise",
+    "up"
+   ],
+   "use": "standing up, jumping out of bed"
+  },
+  "sigh": {
+   "file": "sigh.mp3",
+   "seconds": 0.7,
+   "gain": 0.34,
+   "tags": [
+    "breath",
+    "sigh"
+   ],
+   "use": "a quiet sigh, no voice"
+  },
+  "shiver": {
+   "file": "shiver.mp3",
+   "seconds": 0.6,
+   "gain": 0.26,
+   "tags": [
+    "breath",
+    "shiver",
+    "cold"
+   ],
+   "use": "cold, shaky breath"
+  },
+  "whisper": {
+   "file": "whisper.mp3",
+   "seconds": 0.8,
+   "gain": 0.24,
+   "tags": [
+    "voices",
+    "whisper",
+    "gossip"
+   ],
+   "use": "neighbours whispering, no words"
+  },
+  "hug": {
+   "file": "hug.mp3",
+   "seconds": 0.45,
+   "gain": 0.4,
+   "tags": [
+    "hug",
+    "soft"
+   ],
+   "use": "a hug landing: cloth and soft clay"
+  },
+  "heartbeat": {
+   "file": "heartbeat.mp3",
+   "seconds": 0.55,
+   "gain": 0.5,
+   "tags": [
+    "heart",
+    "heartbeat"
+   ],
+   "use": "one double heartbeat"
+  },
+  "sub": {
+   "file": "sub.mp3",
+   "seconds": 0.75,
+   "gain": 0.55,
+   "tags": [
+    "impact",
+    "sub",
+    "shock"
+   ],
+   "use": "deep hit under a shock or a twist"
+  },
+  "thud": {
+   "file": "thud.mp3",
+   "seconds": 0.9,
+   "gain": 0.55,
+   "tags": [
+    "drop",
+    "thud"
+   ],
+   "use": "something falls on an earth floor"
+  },
+  "hit_soft": {
+   "file": "hit_soft.mp3",
+   "seconds": 0.26,
+   "gain": 0.36,
+   "tags": [
+    "impact",
+    "soft"
+   ],
+   "use": "a soft punch for a fast face cut"
+  },
+  "gasp_whoosh": {
+   "file": "gasp_whoosh.mp3",
+   "seconds": 0.26,
+   "gain": 0.4,
+   "tags": [
+    "whoosh",
+    "inhale",
+    "shock"
+   ],
+   "use": "breath-like whoosh into a shocked face"
+  },
+  "whoosh": {
+   "file": "whoosh.mp3",
+   "seconds": 0.42,
+   "gain": 0.36,
+   "tags": [
+    "whoosh",
+    "move"
+   ],
+   "use": "camera or prop flying past"
+  },
+  "riser": {
+   "file": "riser.mp3",
+   "seconds": 1.5,
+   "gain": 0.3,
+   "tags": [
+    "riser",
+    "build"
+   ],
+   "use": "one and a half seconds of build-up"
+  },
+  "pop": {
+   "file": "pop.mp3",
+   "seconds": 0.1,
+   "gain": 0.45,
+   "tags": [
+    "pop"
+   ],
+   "use": "something pops into view"
+  },
+  "pop_soft": {
+   "file": "pop_soft.mp3",
+   "seconds": 0.08,
+   "gain": 0.32,
+   "tags": [
+    "pop",
+    "small",
+    "eye"
+   ],
+   "use": "eyes snap open"
+  },
+  "tap": {
+   "file": "tap.mp3",
+   "seconds": 0.14,
+   "gain": 0.5,
+   "tags": [
+    "tap",
+    "button",
+    "follow"
+   ],
+   "use": "a clay finger presses a button"
+  },
+  "shimmer": {
+   "file": "shimmer.mp3",
+   "seconds": 3.4,
+   "gain": 0.28,
+   "tags": [
+    "shimmer",
+    "angel",
+    "light"
+   ],
+   "use": "light arrives; an angel appears"
+  },
+  "choir": {
+   "file": "choir.mp3",
+   "seconds": 4.4,
+   "gain": 0.26,
+   "tags": [
+    "choir",
+    "warm",
+    "chord"
+   ],
+   "use": "a wordless warm chord, no tune"
+  },
+  "bell_warm": {
+   "file": "bell_warm.mp3",
+   "seconds": 4.4,
+   "gain": 0.36,
+   "tags": [
+    "bell",
+    "warm",
+    "name"
+   ],
+   "use": "one warm bell: a name, a verse, the key line"
+  },
+  "wings": {
+   "file": "wings.mp3",
+   "seconds": 0.8,
+   "gain": 0.36,
+   "tags": [
+    "wings",
+    "open"
+   ],
+   "use": "big wings opening"
+  },
+  "wings_soft": {
+   "file": "wings_soft.mp3",
+   "seconds": 0.5,
+   "gain": 0.22,
+   "tags": [
+    "wings",
+    "soft"
+   ],
+   "use": "one slow wing beat"
+  },
+  "ignite": {
+   "file": "ignite.mp3",
+   "seconds": 0.9,
+   "gain": 0.4,
+   "tags": [
+    "fire",
+    "ignite",
+    "lamp"
+   ],
+   "use": "an oil lamp catches light"
+  },
+  "shofar": {
+   "file": "shofar.mp3",
+   "seconds": 3.3,
+   "gain": 0.45,
+   "tags": [
+    "horn",
+    "shofar"
+   ],
+   "use": "a ram's horn call"
+  },
+  "crickets": {
+   "file": "crickets.mp3",
+   "seconds": 2.2,
+   "gain": 0.12,
+   "tags": [
+    "bed",
+    "night",
+    "crickets"
+   ],
+   "use": "two seconds of night"
+  },
+  "birds": {
+   "file": "birds.mp3",
+   "seconds": 2.6,
+   "gain": 0.14,
+   "tags": [
+    "bed",
+    "day",
+    "birds"
+   ],
+   "use": "a village morning"
+  },
+  "wind": {
+   "file": "wind.mp3",
+   "seconds": 2.4,
+   "gain": 0.2,
+   "tags": [
+    "bed",
+    "wind",
+    "cold"
+   ],
+   "use": "cold or lonely wind"
+  },
+  "wave": {
+   "file": "wave.mp3",
+   "seconds": 2.6,
+   "gain": 0.25,
+   "tags": [
+    "bed",
+    "sea",
+    "waves"
+   ],
+   "use": "one wave on the shore"
+  },
+  "thunder": {
+   "file": "thunder.mp3",
+   "seconds": 2.2,
+   "gain": 0.4,
+   "tags": [
+    "storm",
+    "thunder"
+   ],
+   "use": "distant thunder"
+  },
+  "rain": {
+   "file": "rain.mp3",
+   "seconds": 2.0,
+   "gain": 0.2,
+   "tags": [
+    "bed",
+    "rain"
+   ],
+   "use": "steady rain"
+  },
+  "fire": {
+   "file": "fire.mp3",
+   "seconds": 2.0,
+   "gain": 0.25,
+   "tags": [
+    "bed",
+    "fire",
+    "crackle"
+   ],
+   "use": "campfire or hearth"
+  },
+  "straw": {
+   "file": "straw.mp3",
+   "seconds": 0.5,
+   "gain": 0.3,
+   "tags": [
+    "straw",
+    "hay"
+   ],
+   "use": "laying something down in straw"
+  },
+  "scrape": {
+   "file": "scrape.mp3",
+   "seconds": 0.34,
+   "gain": 0.4,
+   "tags": [
+    "ice",
+    "scrape",
+    "car"
+   ],
+   "use": "scraper on a frozen windscreen"
+  },
+  "tick": {
+   "file": "tick.mp3",
+   "seconds": 0.07,
+   "gain": 0.42,
+   "tags": [
+    "clock",
+    "tick"
+   ],
+   "use": "one clock tick"
+  },
+  "ratchet": {
+   "file": "ratchet.mp3",
+   "seconds": 0.34,
+   "gain": 0.32,
+   "tags": [
+    "tool",
+    "ratchet",
+    "screwdriver"
+   ],
+   "use": "screwdriver turning"
+  },
+  "water": {
+   "file": "water.mp3",
+   "seconds": 1.7,
+   "gain": 0.2,
+   "tags": [
+    "water",
+    "tap"
+   ],
+   "use": "running kitchen tap"
+  },
+  "squeak": {
+   "file": "squeak.mp3",
+   "seconds": 0.2,
+   "gain": 0.24,
+   "tags": [
+    "squeak",
+    "clean",
+    "plate"
+   ],
+   "use": "a clean plate squeaks"
+  },
+  "clink": {
+   "file": "clink.mp3",
+   "seconds": 1.1,
+   "gain": 0.34,
+   "tags": [
+    "plate",
+    "clink"
+   ],
+   "use": "one plate on another"
+  },
+  "buzz": {
+   "file": "buzz.mp3",
+   "seconds": 0.5,
+   "gain": 0.35,
+   "tags": [
+    "phone",
+    "buzz"
+   ],
+   "use": "phone buzzing on a table"
+  },
+  "scroll": {
+   "file": "scroll.mp3",
+   "seconds": 0.55,
+   "gain": 0.34,
+   "tags": [
+    "paper",
+    "scroll",
+    "page"
+   ],
+   "use": "a scroll or page opens"
+  },
+  "coins": {
+   "file": "coins.mp3",
+   "seconds": 0.7,
+   "gain": 0.4,
+   "tags": [
+    "coin",
+    "money"
+   ],
+   "use": "coins on stone"
+  },
+  "splash": {
+   "file": "splash.mp3",
+   "seconds": 0.6,
+   "gain": 0.45,
+   "tags": [
+    "splash",
+    "water"
+   ],
+   "use": "something drops into water"
+  }
+ }
+}

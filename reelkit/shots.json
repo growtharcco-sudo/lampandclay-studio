@@ -1,0 +1,13 @@
+{
+  "_": "Camera presets. dist/fov in scene units and degrees, yaw/pitch relative to where the subject faces (or the world when world=true). shift = how far the subject sits above the middle, as a share of the frame. push = slow move in over the shot. Any shot can override any value.",
+  "macro":   {"anchor": "handR", "dist": 0.95, "fov": 30, "yaw": 25, "pitch": 14, "shift": 0.05, "blur": 1.5, "push": 0.03},
+  "eyes":    {"anchor": "head", "dy": 0.05, "dist": 1.45, "fov": 26, "yaw": 8, "pitch": 2, "shift": 0.06, "blur": 1.3, "push": 0.05},
+  "face":    {"anchor": "head", "dy": -0.02, "dist": 2.15, "fov": 26, "yaw": 14, "pitch": 3, "shift": 0.07, "blur": 1.1, "push": 0.04},
+  "bust":    {"anchor": "head", "dy": -0.2, "dist": 3.0, "fov": 28, "yaw": 18, "pitch": 4, "shift": 0.06, "blur": 0.9, "push": 0.03},
+  "medium":  {"anchor": "body", "dy": 1.08, "dist": 3.9, "fov": 29, "yaw": 16, "pitch": 6, "shift": 0.05, "blur": 0.7, "push": 0.03},
+  "full":    {"anchor": "body", "dy": 0.85, "dist": 5.6, "fov": 29, "yaw": 14, "pitch": 7, "shift": 0.04, "blur": 0.5, "push": 0.03},
+  "wide":    {"anchor": "world", "dy": 0.95, "dist": 7.2, "fov": 32, "yaw": 10, "pitch": 9, "shift": 0.04, "blur": 0.35, "push": 0.03},
+  "high":    {"anchor": "body", "dy": 0.5, "dist": 5.0, "fov": 34, "yaw": 20, "pitch": 48, "shift": 0.02, "blur": 0.5, "push": -0.04},
+  "low":     {"anchor": "body", "dy": 1.25, "dist": 3.6, "fov": 36, "yaw": 10, "pitch": -14, "shift": 0.04, "blur": 0.5, "push": 0.04},
+  "over":    {"anchor": "head", "dy": -0.05, "dist": 3.4, "fov": 27, "yaw": 160, "pitch": 8, "shift": 0.04, "blur": 1.2, "push": 0.03}
+}

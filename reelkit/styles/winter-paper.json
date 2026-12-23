@@ -1,0 +1,28 @@
+{
+ "_": "Example of a second look. Only the differences from clay-cuts are listed.",
+ "extends": "clay-cuts",
+ "motion": {
+  "fps": 12
+ },
+ "caption": {
+  "color": "#fff8ea",
+  "stroke": "12px #1d2c4f",
+  "shadow": "0 6px 0 #1d2c4f, 0 12px 24px rgba(0,0,0,.45)"
+ },
+ "cover": {
+  "colors": [
+   "#fff3d6",
+   "#fff3d6",
+   "#e0432e"
+  ]
+ },
+ "clay": {
+  "prints": 1.0,
+  "bump": 1.15
+ },
+ "grade": {
+  "saturation": 0.98,
+  "contrast": 1.02,
+  "vignette": 0.34
+ }
+}

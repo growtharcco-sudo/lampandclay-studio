@@ -29,3 +29,6 @@ videos/06-two-builders/flow/voice/
 videos/06-two-builders/flow/tmp/
 videos/06-two-builders/flow/
 .save_failed
+
+# reelkit demo files
+reelkit/sfx/_demo.mp3

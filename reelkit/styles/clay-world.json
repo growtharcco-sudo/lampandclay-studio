@@ -1,0 +1,17 @@
+{
+ "_": "One-take clay world: a little planet rolls under one unbroken camera. Captions and words as in clay-cuts.",
+ "extends": "clay-cuts",
+ "motion": {
+  "fps": 15,
+  "_fps": "characters move on twos; the camera moves on every frame"
+ },
+ "grade": {
+  "saturation": 1.12,
+  "vignette": 0.22,
+  "bloom": 0.2,
+  "grain": 0.014
+ },
+ "caption": {
+  "size": 74
+ }
+}

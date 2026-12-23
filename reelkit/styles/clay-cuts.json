@@ -1,0 +1,12 @@
+{
+  "_": "THE look. Change a value here and every Reel that uses this style changes. Copy the file for a new style and set \"style\" in reel.json.",
+  "motion":  {"fps": 15, "_fps": "15 = each pose is held 2 frames (stop motion). 10 = choppier, 30 = smooth."},
+  "caption": {"font": "fonts/Fredoka-Bold.ttf", "size": 84, "color": "#ffd23a", "y": 0.765, "spacing": "0.2px", "case": "none", "stroke": "12px #4a2208", "shadow": "0 6px 0 #4a2208, 0 12px 24px rgba(0,0,0,.45)"},
+  "reference": {"size": 36, "color": "#fff6e0", "y": 0.822},
+  "cover":   {"font": "fonts/Fredoka-Bold.ttf", "colors": ["#2fa7d8", "#2fa7d8", "#ff8a2b"], "width": 0.84, "top": 0.15, "maxSize": 0.29, "puff": 0.07, "wobble": 0.045, "leading": 0.2},
+  "follow":  {"disc": "#1d3f6e", "ring": "#f2b233", "badge": "#e0432e", "finger": "#d59a70", "sleeve": "#2f7f86"},
+  "clay":    {"bump": 1.0, "lumps": 0.011, "roughness": 0.56, "coat": 0.24, "prints": 0.7, "mottling": 0.1, "boil": 1},
+  "camera":  {"blur": 1.0},
+  "grade":   {"saturation": 1.16, "contrast": 1.06, "vignette": 0.26, "bloom": 0.16, "maxBlur": 0.012, "grain": 0.018, "lift": 0.005},
+  "pacing":  {"min_shot": 0.3, "cut_lead": 0.04}
+}

@@ -1,0 +1,400 @@
+{
+ "id": "quiet-hero",
+ "name": "The quiet hero",
+ "use_when": "A person whose silence or small act matters more than any speech.",
+ "shape": "surprising fact > who they are > the problem > the choice > the turn > what they did > why it matters > three small modern echoes > one instruction",
+ "story_share": 0.68,
+ "cuts": "about 1 a second; 0.4 to 0.6 s in the modern list; 1.5 to 2.7 s on the holy moment and the last hug",
+ "beats": [
+  {
+   "id": "hook",
+   "share": 0.05,
+   "mood": "workshop",
+   "job": "One true, surprising sentence about them, said over an action already happening.",
+   "say": "The Bible never quotes this man.",
+   "shots": [
+    {
+     "cam": "macro",
+     "act": "hammer",
+     "sfx": [
+      "mallet@0.1"
+     ]
+    },
+    {
+     "cam": "eyes",
+     "act": "look",
+     "sfx": [
+      "turn@0.0"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "name",
+   "share": 0.06,
+   "mood": "workshop",
+   "job": "Name, job, tie to the story. Short sentences.",
+   "say": "His name is Joseph. He's a carpenter.",
+   "shots": [
+    {
+     "cam": "wide",
+     "act": "live"
+    },
+    {
+     "cam": "macro",
+     "act": "sand",
+     "sfx": [
+      "sand@0.0"
+     ]
+    },
+    {
+     "cam": "medium",
+     "act": "inspect"
+    }
+   ]
+  },
+  {
+   "id": "news",
+   "share": 0.08,
+   "mood": "doubt",
+   "job": "The news that breaks their plan. Face first, then a dropped prop.",
+   "say": "Then he learns she's pregnant.",
+   "shots": [
+    {
+     "cam": "face",
+     "act": "shock",
+     "sfx": [
+      "gasp_whoosh@0.0",
+      "sub@0.05"
+     ],
+     "punch": true
+    },
+    {
+     "cam": "macro",
+     "act": "live",
+     "sfx": [
+      "thud@0.28"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "choice",
+   "share": 0.11,
+   "mood": "doubt",
+   "job": "What they could do. What they will not do. What they plan.",
+   "say": "He could make it public. He won't.",
+   "shots": [
+    {
+     "cam": "medium",
+     "act": "whisper",
+     "sfx": [
+      "whisper@0.0"
+     ]
+    },
+    {
+     "cam": "macro",
+     "act": "fist",
+     "sfx": [
+      "clay_squeeze@0.1"
+     ]
+    },
+    {
+     "cam": "high",
+     "act": "slump",
+     "sfx": [
+      "sigh@0.1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "turn",
+   "share": 0.13,
+   "mood": "wonder",
+   "job": "God acts. Verse word for word, reference on screen, longest shots so far.",
+   "say": "Then an angel comes to him in a dream.",
+   "shots": [
+    {
+     "cam": "bust",
+     "act": "sleep",
+     "sfx": [
+      "crickets@0.0"
+     ]
+    },
+    {
+     "cam": "full",
+     "act": "hover",
+     "sfx": [
+      "wings@0.0",
+      "shimmer@0.0"
+     ],
+     "enter": "flash"
+    },
+    {
+     "cam": "bust",
+     "act": "look",
+     "sfx": [
+      "turn@0.05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "answer",
+   "share": 0.05,
+   "mood": "resolve",
+   "job": "No words from them, only the next action.",
+   "say": "The Bible doesn't record a reply. It records what he did.",
+   "shots": [
+    {
+     "cam": "eyes",
+     "act": "wake",
+     "sfx": [
+      "pop_soft@0.1"
+     ]
+    },
+    {
+     "cam": "medium",
+     "act": "rise",
+     "sfx": [
+      "rise@0.05"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "deeds",
+   "share": 0.17,
+   "mood": "resolve",
+   "job": "Three or four deeds, one short line each. Hands, feet, door.",
+   "say": "He got up. He took Mary as his wife.",
+   "shots": [
+    {
+     "cam": "full",
+     "act": "rise",
+     "sfx": [
+      "rise@0.0"
+     ]
+    },
+    {
+     "cam": "macro",
+     "act": "offer",
+     "sfx": [
+      "clay_soft@0.1"
+     ]
+    },
+    {
+     "cam": "macro",
+     "act": "walk",
+     "sfx": [
+      "step@0.0",
+      "step@0.3"
+     ],
+     "track": true
+    },
+    {
+     "cam": "medium",
+     "act": "knock",
+     "sfx": [
+      "knock@0.1",
+      "knock@0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "payoff",
+   "share": 0.06,
+   "mood": "tender",
+   "job": "The one quiet thing they are remembered for. Verse with reference. Slow.",
+   "say": "He named him Jesus.",
+   "shots": [
+    {
+     "cam": "bust",
+     "act": "cradle",
+     "sfx": [
+      "bell_warm@0.3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bridge",
+   "share": 0.05,
+   "mood": "home",
+   "job": "Hard cut to modern life on the theme sentence (\"Because love ...\").",
+   "say": "Because love doesn't always make a speech.",
+   "shots": [
+    {
+     "cam": "wide",
+     "act": "scrape",
+     "sfx": [
+      "wind@0.0"
+     ],
+     "set": "snow",
+     "who": "dad"
+    },
+    {
+     "cam": "face",
+     "act": "shiver",
+     "sfx": [
+      "shiver@0.0"
+     ],
+     "set": "snow",
+     "who": "dad"
+    }
+   ]
+  },
+  {
+   "id": "echo1",
+   "share": 0.04,
+   "mood": "home",
+   "job": "Small everyday echo, starts with the same word each time.",
+   "say": "Sometimes it scrapes the ice off your car.",
+   "shots": [
+    {
+     "cam": "macro",
+     "act": "scrape",
+     "sfx": [
+      "scrape@0.0",
+      "scrape@0.4"
+     ],
+     "set": "snow",
+     "who": "dad"
+    },
+    {
+     "cam": "bust",
+     "act": "scrape",
+     "set": "snow",
+     "who": "dad"
+    }
+   ]
+  },
+  {
+   "id": "echo2",
+   "share": 0.04,
+   "mood": "home",
+   "job": "Second echo, new room, new person.",
+   "say": "Sometimes it builds the toy at midnight.",
+   "shots": [
+    {
+     "cam": "macro",
+     "act": "screw",
+     "sfx": [
+      "tick@0.0",
+      "ratchet@0.2"
+     ],
+     "set": "living",
+     "who": "mum"
+    },
+    {
+     "cam": "medium",
+     "act": "screw",
+     "set": "living",
+     "who": "mum"
+    }
+   ]
+  },
+  {
+   "id": "echo3",
+   "share": 0.04,
+   "mood": "home",
+   "job": "Third echo, the tiredest and kindest.",
+   "say": "Sometimes it washes every last plate.",
+   "shots": [
+    {
+     "cam": "macro",
+     "act": "wash",
+     "sfx": [
+      "water@0.0"
+     ],
+     "set": "kitchen",
+     "who": "nana"
+    },
+    {
+     "cam": "medium",
+     "act": "wash",
+     "sfx": [
+      "squeak@0.3"
+     ],
+     "set": "kitchen",
+     "who": "nana"
+    }
+   ]
+  },
+  {
+   "id": "refrain",
+   "share": 0.03,
+   "mood": "home",
+   "job": "Bring the hook back over three fast faces.",
+   "say": "And never says a word.",
+   "shots": [
+    {
+     "cam": "eyes",
+     "act": "look",
+     "sfx": [
+      "hit_soft@0.0"
+     ],
+     "set": "snow",
+     "who": "dad"
+    },
+    {
+     "cam": "eyes",
+     "act": "look",
+     "sfx": [
+      "hit_soft@0.0"
+     ],
+     "set": "living",
+     "who": "mum"
+    },
+    {
+     "cam": "eyes",
+     "act": "look",
+     "sfx": [
+      "hit_soft@0.0"
+     ],
+     "set": "kitchen",
+     "who": "nana"
+    }
+   ]
+  },
+  {
+   "id": "do",
+   "share": 0.09,
+   "mood": "lift",
+   "job": "One thing the viewer can do before the day ends, shown not explained.",
+   "say": "So this Christmas, find your quiet one. And be the one who says it. Thank you.",
+   "shots": [
+    {
+     "cam": "medium",
+     "act": "peek",
+     "sfx": [
+      "patter@0.0"
+     ],
+     "set": "kitchen",
+     "who": "kid"
+    },
+    {
+     "cam": "bust",
+     "act": "hug",
+     "sfx": [
+      "hug@0.2"
+     ],
+     "set": "kitchen",
+     "who": "kid"
+    }
+   ]
+  }
+ ],
+ "fits": [
+  "Joseph (Matthew 1)",
+  "Simeon waiting (Luke 2:25-35)",
+  "Andrew bringing Peter (John 1:40-42)",
+  "The boy with the loaves (John 6:9)",
+  "Ruth staying (Ruth 1)",
+  "Barnabas (Acts 4:36; 9:27)"
+ ],
+ "tail_caption": "@thelampandclay",
+ "tail_note": "wordless: the finger lights our oil lamp badge (shot key \"tap\")"
+}
