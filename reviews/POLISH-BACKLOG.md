@@ -51,3 +51,8 @@ Still open for future videos:
 - 00:07-00:47: long run of date tiles on a nearly empty sky; add a richer kit backdrop for `tiles`.
 - The hook tile crosses Lumi's face at 00:01. The manger front is covered by captions; the elder shepherd is cut by the frame edge (00:48-00:50); the angel rises through the hill (00:50); Lumi's waving hand passes behind the hair.
 - Narration ends at 60.5 s; aim a few seconds shorter.
+
+## 25 His Name Is John GREEN review (2026-12-23), optional polish still open
+- `temple`: the angel's right wing is cut by the frame edge (00:06-00:11).
+- `home` shows only the couple while neighbours and cousins are narrated; `tiles` sit on an almost empty sky.
+- Hook tile briefly crosses Lumi's nose; the last caption stays up over the dip to black (00:43.5).

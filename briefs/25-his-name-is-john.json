@@ -1,0 +1,177 @@
+{
+ "id": "25-his-name-is-john",
+ "title": "His Name Is John",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... why did they name the baby John?",
+   "pause": 0.5,
+   "cap": "Wait… why did they name the baby John?",
+   "lumi": true,
+   "show": {
+    "kind": "hook_book",
+    "tile": "John",
+    "pills": [
+     {
+      "text": "Why John? 📜",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "angel",
+   "say": "Months earlier, in the Temple, an angel told a priest named Zacharias that his wife Elisabeth would have a son: thou shalt call his name John.",
+   "pause": 0.45,
+   "cap": "Months earlier, in the Temple, an angel told a priest named Zacharias that his wife Elisabeth would have a son: “thou shalt call his name John.”",
+   "show": {
+    "kind": "temple",
+    "angel_at": "angel",
+    "pills": [
+     {
+      "text": "Luke 1:13 (KJV)",
+      "from": "thou shalt"
+     }
+    ]
+   }
+  },
+  {
+   "id": "dumb",
+   "say": "Zacharias doubted, and he could not speak. He could only make signs.",
+   "pause": 0.45,
+   "show": {
+    "kind": "temple_court",
+    "pills": [
+     {
+      "text": "Luke 1:18-22"
+     }
+    ]
+   }
+  },
+  {
+   "id": "born",
+   "say": "Then Elisabeth had a son, and her neighbours and cousins rejoiced with her.",
+   "pause": 0.45,
+   "show": {
+    "kind": "home",
+    "joy": true,
+    "pills": [
+     {
+      "text": "Luke 1:57-58"
+     }
+    ]
+   }
+  },
+  {
+   "id": "eighth",
+   "say": "On the eighth day, at the child's circumcision, they called him Zacharias, after his father.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Zacharias"
+     },
+     {
+      "text": "John",
+      "at": "mother",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 1:59-60",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "mother",
+   "say": "But his mother answered: Not so; but he shall be called John.",
+   "pause": 0.45,
+   "cap": "But his mother answered: “Not so; but he shall be called John.”"
+  },
+  {
+   "id": "signs",
+   "say": "They said no one in the family had that name, and made signs to his father.",
+   "pause": 0.45,
+   "show": {
+    "kind": "home",
+    "pills": [
+     {
+      "text": "Luke 1:61-62"
+     }
+    ]
+   }
+  },
+  {
+   "id": "verse",
+   "say": "And he asked for a writing table, and wrote, saying, His name is John. And they marvelled all.",
+   "pause": 0.55,
+   "cap": "“And he asked for a writing table, and wrote, saying, His name is John. And they marvelled all.”",
+   "show": {
+    "kind": "verse_card",
+    "text": "And he asked for a writing table, and wrote, saying, His name is John. And they marvelled all.",
+    "ref": "LUKE 1:63 (KJV)"
+   }
+  },
+  {
+   "id": "opened",
+   "say": "His mouth was opened, and he praised God. This was John the Baptist.",
+   "pause": 0.55,
+   "show": {
+    "kind": "home",
+    "joy": true,
+    "pills": [
+     {
+      "text": "Luke 1:64"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "What is the story behind your name? Tell us below, and follow along.",
+   "pause": 0.45,
+   "lumi": true,
+   "show": {
+    "kind": "end_card",
+    "sub": "A new video every day of Advent",
+    "pills": [
+     {
+      "text": "Tell us below 💬",
+      "place": "bottom"
+     }
+    ]
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "WHY NAME",
+   "HIM JOHN?"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-24T05:30:00+05:30",
+  "ig_post_at": "2026-12-23T23:30:00+05:30",
+  "youtube_title": "Why Was He Named John? Luke 1 in Claymation",
+  "youtube_description": "An angel told the priest Zacharias that his wife Elisabeth would have a son named John. When the child was born, people called him Zacharias after his father, but his mother said he would be called John. Zacharias wrote the same on a writing table, and his mouth was opened. The child grew up to be John the Baptist.\n\nSources:\n• Luke 1:13-22, King James Version\n• Luke 1:57-64, King James Version\n• Luke 3:2-3, King James Version\n\nAngel shown with wings, following traditional Christian art.\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoices: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#JohnTheBaptist #BibleStory #Shorts",
+  "youtube_tags": [
+   "John the Baptist",
+   "Zacharias",
+   "Zechariah",
+   "Elisabeth",
+   "Luke 1",
+   "Advent",
+   "Bible story",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Why did they name the baby John? 📜\n\nPeople called him Zacharias after his father, but Elisabeth said no. Then Zacharias, who could not speak, wrote: \"His name is John\" (Luke 1:63, KJV), and his mouth was opened.\n\nFollow @thelampandclay for a Bible story every day.\n\nWhat is the story behind your name?\n\n#lampandclay #JohnTheBaptist #BibleStory #Advent #Faith"
+ }
+}

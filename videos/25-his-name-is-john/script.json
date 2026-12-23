@@ -1,0 +1,75 @@
+{
+ "title": "His Name Is John",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... why did they name the baby John?",
+   "caption": "Wait… why did they name the baby John?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.5
+  },
+  {
+   "id": "angel",
+   "say": "Months earlier, in the Temple, an angel told a priest named Zacharias that his wife Elisabeth would have a son: thou shalt call his name John.",
+   "caption": "Months earlier, in the Temple, an angel told a priest named Zacharias that his wife Elisabeth would have a son: “thou shalt call his name John.”",
+   "pause_after": 0.45
+  },
+  {
+   "id": "dumb",
+   "say": "Zacharias doubted, and he could not speak. He could only make signs.",
+   "caption": "Zacharias doubted, and he could not speak. He could only make signs.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "born",
+   "say": "Then Elisabeth had a son, and her neighbours and cousins rejoiced with her.",
+   "caption": "Then Elisabeth had a son, and her neighbours and cousins rejoiced with her.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "eighth",
+   "say": "On the eighth day, at the child's circumcision, they called him Zacharias, after his father.",
+   "caption": "On the eighth day, at the child's circumcision, they called him Zacharias, after his father.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "mother",
+   "say": "But his mother answered: Not so; but he shall be called John.",
+   "caption": "But his mother answered: “Not so; but he shall be called John.”",
+   "pause_after": 0.45
+  },
+  {
+   "id": "signs",
+   "say": "They said no one in the family had that name, and made signs to his father.",
+   "caption": "They said no one in the family had that name, and made signs to his father.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "verse",
+   "say": "And he asked for a writing table, and wrote, saying, His name is John. And they marvelled all.",
+   "caption": "“And he asked for a writing table, and wrote, saying, His name is John. And they marvelled all.”",
+   "pause_after": 0.55
+  },
+  {
+   "id": "opened",
+   "say": "His mouth was opened, and he praised God. This was John the Baptist.",
+   "caption": "His mouth was opened, and he praised God. This was John the Baptist.",
+   "pause_after": 0.55
+  },
+  {
+   "id": "end",
+   "say": "What is the story behind your name? Tell us below, and follow along.",
+   "caption": "What is the story behind your name? Tell us below, and follow along.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}
