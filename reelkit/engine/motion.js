@@ -36,6 +36,8 @@ export const ACTS = {
   peek: (t, p) => { const k = snap(t, p.at ?? 0.1, 0.22, 2.2), d = p.dir ?? 1; return { x: lerp(-0.34 * d, 0, k), sway: -0.2 * d * k, head: [0, 0, 0], hands: { [d > 0 ? 'R' : 'L']: [-0.26 * d, 0.98, 0.22] } }; },
   hug: (t, p) => { const k = snap(t, p.at ?? 0.05, 0.24, 1.2); return { hands: { R: mix([-0.35, 1.05, 0.35], [-0.2, 1.0, 0.36], k), L: mix([0.35, 1.05, 0.35], [0.2, 1.06, 0.36], k) }, handRot: { R: [-1.3, -0.5, 0.6], L: [-1.3, 0.5, -0.6] }, curl: { R: 0.35, L: 0.35 }, head: [0.05, -0.5 * k, 0.12 * k], squash: 0.05 * Math.sin(clamp((t - 0.1) / 0.28) * PI) }; },
   shiver: (t) => ({ sway: 0.012 * Math.sin(t * 55), bob: 0.004 * Math.sin(t * 47) }),
+  // down on the knees: the robe folds, the body bows. Hands are in the actor's own space
+  kneel: (t, p) => { const k = snap(t, p.at ?? 0.1, p.d ?? 0.5, 0.5); return { height: lerp(1, 0.6, k), lean: (p.bow ?? 0.3) * k, head: [(p.nod ?? 0.25) * k, 0, 0], hands: { R: mix([-0.3, 0.64, 0.1], p.R ?? [-0.12, 0.52, 0.42], k), L: mix([0.3, 0.64, 0.1], p.L ?? [0.12, 0.52, 0.42], k) }, handRot: { R: [-0.9, 0.2, 0.2], L: [-0.9, -0.2, -0.2] }, curl: { R: 0.25, L: 0.25 } }; },
   nod: (t, p) => ({ head: [0.16 * Math.sin(clamp((t - (p.at ?? 0.2)) / 0.4) * PI), 0, 0] }),
 };
 const ADD = new Set(['x', 'z', 'bob', 'lean', 'sway', 'twist', 'squash', 'rx', 'ry']);

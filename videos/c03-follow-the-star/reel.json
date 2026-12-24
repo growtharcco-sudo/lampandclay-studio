@@ -1,0 +1,229 @@
+{
+ "title": "Follow the star: the wise men in one shot",
+ "format": "one-take",
+ "style": "clay-world",
+ "voice": "af_heart",
+ "lead": 0.15,
+ "gap": 0.16,
+ "tail": 3.4,
+ "music_level": 0.34,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Follow the star. One shot. No cuts. Where will it stop?",
+   "caption": "Follow the star. | One shot. No cuts. | Where will it stop?",
+   "pause_after": 0.25,
+   "sfx": [
+    "shimmer@0.1",
+    "whoosh@2.8"
+   ]
+  },
+  {
+   "id": "east",
+   "say": "Far in the east, wise men see a star. How many wise men? Matthew never says.",
+   "caption": "Far in the east, | wise men see a star. | How many wise men? | Matthew never says.",
+   "pause_after": 0.3,
+   "sfx": [
+    "shimmer@1.6",
+    "pop_soft@3.0",
+    "pop_soft@3.2",
+    "pop_soft@3.4"
+   ]
+  },
+  {
+   "id": "road",
+   "say": "But they set out, to worship the one born king.",
+   "caption": "But they set out, | to worship | the one born king.",
+   "pause_after": 0.35,
+   "sfx": [
+    "step@0.0",
+    "step@0.45",
+    "step@0.9",
+    "step@1.35",
+    "step@1.8",
+    "step@2.25",
+    "wind@0.2"
+   ]
+  },
+  {
+   "id": "jeru",
+   "say": "In Jerusalem, they ask:",
+   "caption": "In Jerusalem, they ask:",
+   "pause_after": 0.1,
+   "sfx": [
+    "pop@0.0",
+    "pop@0.12",
+    "pop@0.24",
+    "pop@0.36"
+   ]
+  },
+  {
+   "id": "q1",
+   "say": "Where is he who is born King of the Jews?",
+   "caption": "“Where is he | who is born | King of the Jews?”",
+   "ref": "Matthew 2:2 · WEB",
+   "pause_after": 0.4
+  },
+  {
+   "id": "herod",
+   "say": "King Herod hears it. And he is troubled.",
+   "caption": "King Herod hears it. | And he is troubled.",
+   "pause_after": 0.4,
+   "sfx": [
+    "door_shut@-0.1",
+    "sub@0.1",
+    "thud@1.6"
+   ]
+  },
+  {
+   "id": "scribes",
+   "say": "The priests and scribes know the place. Bethlehem.",
+   "caption": "The priests | and scribes | know the place. | Bethlehem.",
+   "pause_after": 0.35,
+   "sfx": [
+    "scroll@0.0",
+    "bell_warm@2.3"
+   ]
+  },
+  {
+   "id": "tell",
+   "say": "Herod tells the wise men:",
+   "caption": "Herod tells | the wise men:",
+   "pause_after": 0.1,
+   "sfx": [
+    "step@0.0",
+    "step@0.35"
+   ]
+  },
+  {
+   "id": "q2",
+   "say": "Bring me word, so that I also may come and worship him.",
+   "caption": "“...bring me word, | so that I also | may come | and worship him.”",
+   "ref": "Matthew 2:8 · WEB",
+   "pause_after": 0.35,
+   "sfx": [
+    "whisper@0.0"
+   ]
+  },
+  {
+   "id": "plan",
+   "say": "But worship is not his plan.",
+   "caption": "But worship | is not his plan.",
+   "pause_after": 0.5,
+   "sfx": [
+    "sub@0.7"
+   ]
+  },
+  {
+   "id": "star",
+   "say": "Then, the star goes ahead of them. And it stops.",
+   "caption": "Then, the star | goes ahead of them. | And it stops.",
+   "pause_after": 0.5,
+   "sfx": [
+    "riser@-0.6",
+    "shimmer@0.2",
+    "step@0.6",
+    "step@1.0",
+    "step@1.4",
+    "step@1.8",
+    "bell_warm@2.5"
+   ]
+  },
+  {
+   "id": "house",
+   "say": "Over a house. And inside, a young child, with Mary, his mother.",
+   "caption": "Over a house. | And inside, | a young child, | with Mary, | his mother.",
+   "pause_after": 0.4,
+   "sfx": [
+    "choir@0.6"
+   ]
+  },
+  {
+   "id": "gifts",
+   "say": "They fall down, and worship him. Gold. Frankincense. And myrrh.",
+   "caption": "They fall down, | and worship him. | Gold. | Frankincense. | And myrrh.",
+   "pause_after": 0.45,
+   "sfx": [
+    "cloth@0.2",
+    "choir@0.2",
+    "coins@2.4",
+    "clink@3.2",
+    "clink@4.4"
+   ]
+  },
+  {
+   "id": "dream",
+   "say": "Then, warned in a dream, they go home another way.",
+   "caption": "Then, warned | in a dream, | they go home | another way.",
+   "pause_after": 0.45,
+   "sfx": [
+    "shimmer@0.6",
+    "step@2.0",
+    "step@2.4",
+    "step@2.8"
+   ]
+  },
+  {
+   "id": "throne",
+   "say": "Herod had the throne.",
+   "caption": "Herod had the throne.",
+   "pause_after": 0.4,
+   "sfx": [
+    "whoosh@0.0"
+   ]
+  },
+  {
+   "id": "stops",
+   "say": "But the star stopped over a child.",
+   "caption": "But the star stopped | over a child.",
+   "pause_after": 0.2,
+   "sfx": [
+    "shimmer@0.2",
+    "choir@0.0"
+   ]
+  }
+ ],
+ "tail_caption": "Lamp & Clay\nBible stories, told in clay",
+ "music": [
+  {
+   "at": "hook",
+   "mood": "wonder"
+  },
+  {
+   "at": "road",
+   "mood": "resolve"
+  },
+  {
+   "at": "jeru",
+   "mood": "workshop"
+  },
+  {
+   "at": "herod",
+   "mood": "doubt"
+  },
+  {
+   "at": "star",
+   "mood": "wonder"
+  },
+  {
+   "at": "house",
+   "mood": "tender"
+  },
+  {
+   "at": "dream",
+   "mood": "night"
+  },
+  {
+   "at": "throne",
+   "mood": "tender"
+  },
+  {
+   "at": "stops",
+   "mood": "lift"
+  },
+  {
+   "at": "tail",
+   "mood": "final"
+  }
+ ]
+}
