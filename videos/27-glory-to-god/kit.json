@@ -1,0 +1,125 @@
+{
+ "id": "27-glory-to-god",
+ "title": "Glory to God in the Highest",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "DID",
+   "THEY SING?"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "Did angels sing?",
+    "pills": [
+     {
+      "text": "Did they sing? 🎶",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "shepherds",
+   "beats": [
+    "shep",
+    "angel",
+    "host"
+   ],
+   "f": {
+    "angel_at": "angel",
+    "pills": [
+     {
+      "text": "Luke 2:8-13",
+      "place": "top"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "glory"
+   ],
+   "f": {
+    "text": "Glory to God in the highest, and on earth peace, good will toward men.",
+    "ref": "LUKE 2:14 (KJV)"
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "look",
+    "gloria"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "saying",
+      "plate": "gold"
+     },
+     {
+      "text": "Gloria",
+      "at": "Gloria",
+      "plate": "cream"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 2:13 (KJV)",
+      "place": "bottom",
+      "to": 0
+     }
+    ]
+   }
+  },
+  {
+   "kind": "nativity",
+   "beats": [
+    "went"
+   ],
+   "f": {
+    "close_at": "found",
+    "pills": [
+     {
+      "text": "Luke 2:15-16",
+      "place": "top"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "silent"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Silent Night",
+      "plate": "gold"
+     },
+     {
+      "text": "1818",
+      "at": "1818",
+      "plate": "cream"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "Bible stories, told in clay"
+   }
+  }
+ ]
+}

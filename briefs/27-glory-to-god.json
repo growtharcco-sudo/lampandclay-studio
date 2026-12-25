@@ -1,0 +1,164 @@
+{
+ "id": "27-glory-to-god",
+ "title": "Glory to God in the Highest",
+ "music": "silent",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... did the angels sing that night?",
+   "cap": "Wait… did the angels sing that night?",
+   "pause": 0.4,
+   "lumi": true,
+   "show": {
+    "kind": "hook_book",
+    "tile": "Did angels sing?",
+    "pills": [
+     {
+      "text": "Did they sing? 🎶",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "shep",
+   "say": "Luke tells of shepherds keeping watch over their flock by night.",
+   "pause": 0.35,
+   "show": {
+    "kind": "shepherds",
+    "angel_at": "angel",
+    "pills": [
+     {
+      "text": "Luke 2:8-13",
+      "place": "top"
+     }
+    ]
+   }
+  },
+  {
+   "id": "angel",
+   "say": "An angel of the Lord brought them good tidings of great joy: a Saviour was born.",
+   "pause": 0.35
+  },
+  {
+   "id": "host",
+   "say": "And suddenly there was with the angel a multitude of the heavenly host praising God, and saying:",
+   "cap": "“And suddenly there was with the angel a multitude of the heavenly host praising God, and saying,”",
+   "pause": 0.35
+  },
+  {
+   "id": "glory",
+   "say": "Glory to God in the highest, and on earth peace, good will toward men.",
+   "cap": "“Glory to God in the highest, and on earth peace, good will toward men.”",
+   "pause": 0.6,
+   "show": {
+    "kind": "verse_card",
+    "text": "Glory to God in the highest, and on earth peace, good will toward men.",
+    "ref": "LUKE 2:14 (KJV)"
+   }
+  },
+  {
+   "id": "look",
+   "say": "Look closely. Luke's word is saying. He doesn't tell us whether they sang.",
+   "cap": "Look closely. Luke’s word is “saying”. He doesn’t tell us whether they sang.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "saying",
+      "plate": "gold"
+     },
+     {
+      "text": "Gloria",
+      "at": "Gloria",
+      "plate": "cream"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 2:13 (KJV)",
+      "place": "bottom",
+      "to": 0
+     }
+    ]
+   }
+  },
+  {
+   "id": "gloria",
+   "say": "Christian tradition often pictures the angels singing, and these words open an ancient hymn of praise, the Gloria.",
+   "pause": 0.45
+  },
+  {
+   "id": "went",
+   "say": "Then the shepherds went to Bethlehem, and found the babe lying in a manger.",
+   "pause": 0.45,
+   "show": {
+    "kind": "nativity",
+    "close_at": "found",
+    "pills": [
+     {
+      "text": "Luke 2:15-16",
+      "place": "top"
+     }
+    ]
+   }
+  },
+  {
+   "id": "silent",
+   "say": "On Christmas Eve, 1818, in Oberndorf, Austria, the carol Silent Night was first sung. You're hearing our own arrangement of its tune.",
+   "cap": "On Christmas Eve, 1818, in Oberndorf, Austria, the carol “Silent Night” was first sung. You’re hearing our own arrangement of its tune.",
+   "pause": 0.45,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Silent Night",
+      "plate": "gold"
+     },
+     {
+      "text": "1818",
+      "at": "1818",
+      "plate": "cream"
+     }
+    ]
+   }
+  },
+  {
+   "id": "end",
+   "say": "Where do you long to see peace? Tell us below, and follow Lamp and Clay.",
+   "lumi": true,
+   "show": {
+    "kind": "end_card",
+    "sub": "Bible stories, told in clay"
+   }
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "DID",
+   "THEY SING?"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-26T05:30:00+05:30",
+  "ig_post_at": "2026-12-25T23:30:00+05:30",
+  "youtube_title": "Did the Angels Sing? Glory to God in the Highest",
+  "youtube_description": "Luke 2:14 gives us the well known words, Glory to God in the highest, and on earth peace, good will toward men. Luke says the heavenly host were praising God, and saying. Christian tradition often pictures them singing, and these words open the ancient hymn called the Gloria. With our own arrangement of Silent Night.\n\nSources:\n• Luke 2:8-16, King James Version\n• Catholic Encyclopedia, Gloria in Excelsis Deo (newadvent.org)\n• SalzburgerLand, Silent Night (salzburgerland.com)\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: our own arrangement of Silent Night by Franz Gruber (public domain).\nInstagram: @thelampandclay\n\n#Christmas #SilentNight #Shorts",
+  "youtube_tags": [
+   "Glory to God in the highest",
+   "Luke 2:14",
+   "Christmas",
+   "Silent Night",
+   "Angels",
+   "Shepherds",
+   "Bible stories",
+   "Claymation",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Did the angels sing that night? 🎶\n\nLuke 2:13 says the heavenly host were praising God, and saying: Glory to God in the highest, and on earth peace, good will toward men. Christian tradition often pictures them singing.\n\nFollow @thelampandclay for a Bible story every day.\n\nWhere do you long to see peace?\n\n#lampandclay #Christmas #SilentNight #Luke2 #BibleStories"
+ }
+}

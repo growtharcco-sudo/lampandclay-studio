@@ -1,0 +1,75 @@
+{
+ "title": "Glory to God in the Highest",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... did the angels sing that night?",
+   "caption": "Wait… did the angels sing that night?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.4
+  },
+  {
+   "id": "shep",
+   "say": "Luke tells of shepherds keeping watch over their flock by night.",
+   "caption": "Luke tells of shepherds keeping watch over their flock by night.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "angel",
+   "say": "An angel of the Lord brought them good tidings of great joy: a Saviour was born.",
+   "caption": "An angel of the Lord brought them good tidings of great joy: a Saviour was born.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "host",
+   "say": "And suddenly there was with the angel a multitude of the heavenly host praising God, and saying:",
+   "caption": "“And suddenly there was with the angel a multitude of the heavenly host praising God, and saying,”",
+   "pause_after": 0.35
+  },
+  {
+   "id": "glory",
+   "say": "Glory to God in the highest, and on earth peace, good will toward men.",
+   "caption": "“Glory to God in the highest, and on earth peace, good will toward men.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "look",
+   "say": "Look closely. Luke's word is saying. He doesn't tell us whether they sang.",
+   "caption": "Look closely. Luke’s word is “saying”. He doesn’t tell us whether they sang.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "gloria",
+   "say": "Christian tradition often pictures the angels singing, and these words open an ancient hymn of praise, the Gloria.",
+   "caption": "Christian tradition often pictures the angels singing, and these words open an ancient hymn of praise, the Gloria.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "went",
+   "say": "Then the shepherds went to Bethlehem, and found the babe lying in a manger.",
+   "caption": "Then the shepherds went to Bethlehem, and found the babe lying in a manger.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "silent",
+   "say": "On Christmas Eve, 1818, in Oberndorf, Austria, the carol Silent Night was first sung. You're hearing our own arrangement of its tune.",
+   "caption": "On Christmas Eve, 1818, in Oberndorf, Austria, the carol “Silent Night” was first sung. You’re hearing our own arrangement of its tune.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "end",
+   "say": "Where do you long to see peace? Tell us below, and follow Lamp and Clay.",
+   "caption": "Where do you long to see peace? Tell us below, and follow Lamp and Clay.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}
