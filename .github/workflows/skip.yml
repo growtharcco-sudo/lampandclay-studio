@@ -13,7 +13,7 @@ jobs:
     if: >-
       startsWith(github.event.issue.title, '[reel] ') &&
       github.event.comment.user.login == github.repository_owner &&
-      contains(toLower(github.event.comment.body), 'skip')
+      contains(github.event.comment.body, 'skip')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
