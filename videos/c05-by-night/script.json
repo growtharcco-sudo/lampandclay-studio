@@ -1,0 +1,146 @@
+{
+ "title": "By night: the family who fled to Egypt",
+ "lead": 0.15,
+ "gap": 0.16,
+ "tail": 3.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "A mother. A father. A little boy. Leaving in the night.",
+   "caption": "A mother. A father. A little boy. Leaving in the night.",
+   "pause_after": 0.35,
+   "sfx": [
+    "step@0.0",
+    "step@0.45",
+    "step@0.9",
+    "step@1.35",
+    "step@1.8",
+    "step@2.25",
+    "step@2.7",
+    "step@3.15",
+    "crickets@0.2"
+   ]
+  },
+  {
+   "id": "why",
+   "say": "Why? Because King Herod wants to find their child, and harm him.",
+   "caption": "Why? Because King Herod wants to find their child, and harm him.",
+   "pause_after": 0.45,
+   "sfx": [
+    "whoosh@-0.2",
+    "sub@0.5"
+   ]
+  },
+  {
+   "id": "dream",
+   "say": "So an angel comes to Joseph, in a dream.",
+   "caption": "So an angel comes to Joseph, in a dream.",
+   "pause_after": 0.25,
+   "sfx": [
+    "shimmer@0.2",
+    "wings_soft@0.5"
+   ]
+  },
+  {
+   "id": "q1",
+   "say": "Arise and take the young child and his mother, and flee into Egypt.",
+   "caption": "“Arise and take the young child and his mother, and flee into Egypt...”",
+   "pause_after": 0.4,
+   "sfx": [
+    "choir@0.0"
+   ]
+  },
+  {
+   "id": "rose",
+   "say": "Matthew records no question. Joseph just gets up. And they leave by night.",
+   "caption": "Matthew records no question. Joseph just gets up. And they leave by night.",
+   "pause_after": 0.35,
+   "sfx": [
+    "rise@1.7",
+    "step@3.3",
+    "step@3.75",
+    "step@4.2",
+    "step@4.65",
+    "step@5.1"
+   ]
+  },
+  {
+   "id": "road",
+   "say": "How far? How hard? Matthew never says.",
+   "caption": "How far? How hard? Matthew never says.",
+   "pause_after": 0.45,
+   "sfx": [
+    "step@0.0",
+    "step@0.45",
+    "step@0.9",
+    "step@1.35",
+    "step@1.8",
+    "step@2.25",
+    "step@2.7",
+    "step@3.15",
+    "wind@0.1"
+   ]
+  },
+  {
+   "id": "egypt",
+   "say": "But they reach Egypt. And they stay there, until Herod is dead.",
+   "caption": "But they reach Egypt. And they stay there, until Herod is dead.",
+   "pause_after": 0.4,
+   "sfx": [
+    "water@0.4",
+    "birds@0.6"
+   ]
+  },
+  {
+   "id": "child",
+   "say": "So part of Jesus' childhood was spent in a foreign land.",
+   "caption": "So part of Jesus' childhood was spent in a foreign land.",
+   "pause_after": 0.45,
+   "sfx": [
+    "bell_warm@0.2"
+   ]
+  },
+  {
+   "id": "again",
+   "say": "Then an angel comes again.",
+   "caption": "Then an angel comes again.",
+   "pause_after": 0.2,
+   "sfx": [
+    "shimmer@0.1"
+   ]
+  },
+  {
+   "id": "q2",
+   "say": "Arise and take the young child and his mother, and go into the land of Israel.",
+   "caption": "“Arise and take the young child and his mother, and go into the land of Israel...”",
+   "pause_after": 0.4,
+   "sfx": [
+    "choir@0.0"
+   ]
+  },
+  {
+   "id": "home",
+   "say": "And they go home. To Nazareth.",
+   "caption": "And they go home. To Nazareth.",
+   "pause_after": 0.45,
+   "sfx": [
+    "step@0.0",
+    "step@0.45",
+    "step@0.9",
+    "step@1.35",
+    "step@1.8",
+    "birds@0.6"
+   ]
+  },
+  {
+   "id": "end",
+   "say": "So if your road is dark, remember: Jesus has been on a dark road too.",
+   "caption": "So if your road is dark, remember: Jesus has been on a dark road too.",
+   "pause_after": 0.3,
+   "sfx": [
+    "bell_warm@0.1",
+    "choir@1.6"
+   ]
+  }
+ ]
+}
