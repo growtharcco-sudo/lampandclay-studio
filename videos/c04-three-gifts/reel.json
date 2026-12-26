@@ -1,0 +1,186 @@
+{
+ "title": "Three gifts: what gold, frankincense and myrrh really are",
+ "format": "one-take",
+ "style": "clay-world",
+ "voice": "af_heart",
+ "lead": 0.15,
+ "gap": 0.16,
+ "tail": 3.4,
+ "music_level": 0.34,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Two of these three gifts dripped out of a tree. Which two?",
+   "caption": "Two of these | three gifts | dripped out of a tree. | Which two?",
+   "pause_after": 0.3,
+   "sfx": [
+    "pop@0.1",
+    "water@1.3",
+    "pop_soft@1.9",
+    "pop_soft@2.2",
+    "whoosh@3.3"
+   ]
+  },
+  {
+   "id": "came",
+   "say": "Wise men came to the young child Jesus.",
+   "caption": "Wise men came | to the young child Jesus.",
+   "pause_after": 0.2,
+   "sfx": [
+    "choir@0.2",
+    "cloth@0.6"
+   ]
+  },
+  {
+   "id": "quote",
+   "say": "Opening their treasures, they offered to him gifts: gold, frankincense, and myrrh.",
+   "caption": "“Opening their treasures, | they offered to him gifts: | gold, | frankincense, | and myrrh.”",
+   "pause_after": 0.4,
+   "sfx": [
+    "creak@0.2",
+    "coins@2.7",
+    "clink@3.6",
+    "clink@4.6"
+   ],
+   "ref": "Matthew 2:11 · WEB"
+  },
+  {
+   "id": "gold",
+   "say": "Gold. It covered the ark of the covenant, inside and out.",
+   "caption": "Gold. | It covered the ark | of the covenant, | inside and out.",
+   "pause_after": 0.4,
+   "sfx": [
+    "whoosh@-0.3",
+    "shimmer@0.5"
+   ]
+  },
+  {
+   "id": "weeps",
+   "say": "Frankincense. Cut this tree, and it weeps. The drops go hard. They are called tears.",
+   "caption": "Frankincense. | Cut this tree, | and it weeps. | The drops go hard. | They are called tears.",
+   "pause_after": 0.4,
+   "sfx": [
+    "pop@0.0",
+    "scrape@1.3",
+    "pop_soft@2.4",
+    "pop_soft@2.7",
+    "pop_soft@3.0",
+    "bell_warm@4.8"
+   ]
+  },
+  {
+   "id": "smoke",
+   "say": "Burn them, and they smell sweet. God's people used it in their holy incense.",
+   "caption": "Burn them, | and they smell sweet. | God's people used it | in their holy incense.",
+   "pause_after": 0.4,
+   "sfx": [
+    "ignite@0.1",
+    "shimmer@1.2"
+   ]
+  },
+  {
+   "id": "bitter",
+   "say": "Myrrh. Another tree. Darker tears. A bitter taste. It went into the holy anointing oil.",
+   "caption": "Myrrh. | Another tree. | Darker tears. | A bitter taste. | It went into | the holy anointing oil.",
+   "pause_after": 0.4,
+   "sfx": [
+    "pop@0.0",
+    "pop_soft@1.7",
+    "pop_soft@1.9",
+    "water@4.2"
+   ]
+  },
+  {
+   "id": "why",
+   "say": "But why these three? Matthew never explains.",
+   "caption": "But why these three? | Matthew never explains.",
+   "pause_after": 0.5,
+   "sfx": [
+    "pop@0.1",
+    "pop@0.2",
+    "pop@0.3"
+   ]
+  },
+  {
+   "id": "later",
+   "say": "Years later, Jesus died on the cross. And Nicodemus came, bringing myrrh and aloes, for his burial.",
+   "caption": "Years later, | Jesus died on the cross. | And Nicodemus came, | bringing myrrh | and aloes, | for his burial.",
+   "pause_after": 0.5,
+   "sfx": [
+    "wind@0.0",
+    "sub@1.2",
+    "step@3.0",
+    "step@3.4",
+    "step@3.8"
+   ]
+  },
+  {
+   "id": "both",
+   "say": "Myrrh, when he was a child. Myrrh, at his tomb.",
+   "caption": "Myrrh, | when he was a child. | Myrrh, | at his tomb.",
+   "pause_after": 0.6,
+   "sfx": [
+    "bell_warm@0.1",
+    "stone_slide@2.3"
+   ]
+  },
+  {
+   "id": "held",
+   "say": "But the tomb could not hold him.",
+   "caption": "But the tomb | could not hold him.",
+   "pause_after": 0.3,
+   "sfx": [
+    "stone_slide@0.0",
+    "shimmer@0.6",
+    "choir@0.4"
+   ]
+  }
+ ],
+ "tail_caption": "Lamp & Clay\nBible stories, told in clay",
+ "music": [
+  {
+   "at": "hook",
+   "mood": "wonder"
+  },
+  {
+   "at": "came",
+   "mood": "tender"
+  },
+  {
+   "at": "gold",
+   "mood": "workshop"
+  },
+  {
+   "at": "weeps",
+   "mood": "wonder"
+  },
+  {
+   "at": "smoke",
+   "mood": "tender"
+  },
+  {
+   "at": "bitter",
+   "mood": "workshop"
+  },
+  {
+   "at": "why",
+   "mood": "doubt"
+  },
+  {
+   "at": "later",
+   "mood": "night"
+  },
+  {
+   "at": "both",
+   "mood": "tender"
+  },
+  {
+   "at": "held",
+   "mood": "lift"
+  },
+  {
+   "at": "tail",
+   "mood": "final"
+  }
+ ]
+}

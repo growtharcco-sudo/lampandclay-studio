@@ -1,0 +1,492 @@
+{
+ "title": "Three gifts: what gold, frankincense and myrrh really are",
+ "style": "clay-world",
+ "look": {
+  "_": "One-take clay world: a little planet rolls under one unbroken camera. Captions and words as in clay-cuts.",
+  "motion": {
+   "fps": 15,
+   "_fps": "characters move on twos; the camera moves on every frame"
+  },
+  "caption": {
+   "font": "fonts/Fredoka-Bold.ttf",
+   "size": 74,
+   "color": "#ffd23a",
+   "y": 0.765,
+   "spacing": "0.2px",
+   "case": "none",
+   "stroke": "12px #4a2208",
+   "shadow": "0 6px 0 #4a2208, 0 12px 24px rgba(0,0,0,.45)"
+  },
+  "reference": {
+   "size": 36,
+   "color": "#fff6e0",
+   "y": 0.822
+  },
+  "cover": {
+   "font": "fonts/Fredoka-Bold.ttf",
+   "colors": [
+    "#2fa7d8",
+    "#2fa7d8",
+    "#ff8a2b"
+   ],
+   "width": 0.84,
+   "top": 0.15,
+   "maxSize": 0.29,
+   "puff": 0.07,
+   "wobble": 0.045,
+   "leading": 0.2
+  },
+  "follow": {
+   "disc": "#1d3f6e",
+   "ring": "#f2b233",
+   "badge": "#e0432e",
+   "finger": "#d59a70",
+   "sleeve": "#2f7f86"
+  },
+  "clay": {
+   "bump": 1.0,
+   "lumps": 0.011,
+   "roughness": 0.56,
+   "coat": 0.24,
+   "prints": 0.7,
+   "mottling": 0.1,
+   "boil": 1
+  },
+  "camera": {
+   "blur": 1.0
+  },
+  "grade": {
+   "saturation": 1.12,
+   "contrast": 1.06,
+   "vignette": 0.22,
+   "bloom": 0.2,
+   "maxBlur": 0.012,
+   "grain": 0.014,
+   "lift": 0.005
+  },
+  "pacing": {
+   "min_shot": 0.3,
+   "cut_lead": 0.04
+  },
+  "extends": "clay-cuts"
+ },
+ "duration": 49.185,
+ "cover": null,
+ "cast": {},
+ "shots": [],
+ "captions": [
+  {
+   "text": "Two of these",
+   "t0": 0.0,
+   "t1": 0.8
+  },
+  {
+   "text": "three gifts",
+   "t0": 0.8,
+   "t1": 1.4
+  },
+  {
+   "text": "dripped out of a tree.",
+   "t0": 1.4,
+   "t1": 2.5
+  },
+  {
+   "text": "Which two?",
+   "t0": 2.5,
+   "t1": 3.3333
+  },
+  {
+   "text": "Wise men came",
+   "t0": 3.3333,
+   "t1": 4.2333
+  },
+  {
+   "text": "to the young child Jesus.",
+   "t0": 4.2333,
+   "t1": 5.9333
+  },
+  {
+   "text": "“Opening their treasures,",
+   "t0": 5.9333,
+   "t1": 7.3333
+  },
+  {
+   "text": "they offered to him gifts:",
+   "t0": 7.3333,
+   "t1": 8.7667
+  },
+  {
+   "text": "gold,",
+   "t0": 8.7667,
+   "t1": 9.1
+  },
+  {
+   "text": "frankincense,",
+   "t0": 9.1,
+   "t1": 9.8667
+  },
+  {
+   "text": "and myrrh.”",
+   "t0": 9.8667,
+   "t1": 10.8667
+  },
+  {
+   "text": "Gold.",
+   "t0": 10.9,
+   "t1": 11.3333
+  },
+  {
+   "text": "It covered the ark",
+   "t0": 11.3333,
+   "t1": 12.5
+  },
+  {
+   "text": "of the covenant,",
+   "t0": 12.5,
+   "t1": 13.5333
+  },
+  {
+   "text": "inside and out.",
+   "t0": 13.5333,
+   "t1": 14.9
+  },
+  {
+   "text": "Frankincense.",
+   "t0": 14.9,
+   "t1": 15.7667
+  },
+  {
+   "text": "Cut this tree,",
+   "t0": 15.7667,
+   "t1": 16.6667
+  },
+  {
+   "text": "and it weeps.",
+   "t0": 16.6667,
+   "t1": 17.5333
+  },
+  {
+   "text": "The drops go hard.",
+   "t0": 17.5333,
+   "t1": 18.6667
+  },
+  {
+   "text": "They are called tears.",
+   "t0": 18.6667,
+   "t1": 20.3667
+  },
+  {
+   "text": "Burn them,",
+   "t0": 20.3667,
+   "t1": 21.0667
+  },
+  {
+   "text": "and they smell sweet.",
+   "t0": 21.0667,
+   "t1": 22.3667
+  },
+  {
+   "text": "God's people used it",
+   "t0": 22.3667,
+   "t1": 23.6
+  },
+  {
+   "text": "in their holy incense.",
+   "t0": 23.6,
+   "t1": 25.3
+  },
+  {
+   "text": "Myrrh.",
+   "t0": 25.3,
+   "t1": 25.8
+  },
+  {
+   "text": "Another tree.",
+   "t0": 25.8,
+   "t1": 26.6667
+  },
+  {
+   "text": "Darker tears.",
+   "t0": 26.6667,
+   "t1": 27.5667
+  },
+  {
+   "text": "A bitter taste.",
+   "t0": 27.5667,
+   "t1": 28.5333
+  },
+  {
+   "text": "It went into",
+   "t0": 28.5333,
+   "t1": 29.3333
+  },
+  {
+   "text": "the holy anointing oil.",
+   "t0": 29.3333,
+   "t1": 31.1333
+  },
+  {
+   "text": "But why these three?",
+   "t0": 31.1667,
+   "t1": 32.4
+  },
+  {
+   "text": "Matthew never explains.",
+   "t0": 32.4,
+   "t1": 34.1
+  },
+  {
+   "text": "Years later,",
+   "t0": 34.2,
+   "t1": 35.0667
+  },
+  {
+   "text": "Jesus died on the cross.",
+   "t0": 35.0667,
+   "t1": 36.5667
+  },
+  {
+   "text": "And Nicodemus came,",
+   "t0": 36.5667,
+   "t1": 37.8
+  },
+  {
+   "text": "bringing myrrh",
+   "t0": 37.8,
+   "t1": 38.7333
+  },
+  {
+   "text": "and aloes,",
+   "t0": 38.7333,
+   "t1": 39.4333
+  },
+  {
+   "text": "for his burial.",
+   "t0": 39.4333,
+   "t1": 40.7667
+  },
+  {
+   "text": "Myrrh,",
+   "t0": 40.8667,
+   "t1": 41.2667
+  },
+  {
+   "text": "when he was a child.",
+   "t0": 41.2667,
+   "t1": 42.3
+  },
+  {
+   "text": "Myrrh,",
+   "t0": 42.3,
+   "t1": 42.6667
+  },
+  {
+   "text": "at his tomb.",
+   "t0": 42.6667,
+   "t1": 43.6667
+  },
+  {
+   "text": "But the tomb",
+   "t0": 43.9,
+   "t1": 44.5667
+  },
+  {
+   "text": "could not hold him.",
+   "t0": 44.5667,
+   "t1": 45.8
+  },
+  {
+   "text": "Lamp & Clay\nBible stories, told in clay",
+   "t0": 46.2667,
+   "t1": 49.2
+  }
+ ],
+ "refs": [
+  {
+   "text": "Matthew 2:11 · WEB",
+   "t0": 5.9333,
+   "t1": 10.8667
+  }
+ ],
+ "cues": [
+  {
+   "sfx": "pop",
+   "t": 0.1
+  },
+  {
+   "sfx": "water",
+   "t": 1.3
+  },
+  {
+   "sfx": "pop_soft",
+   "t": 1.9
+  },
+  {
+   "sfx": "pop_soft",
+   "t": 2.2
+  },
+  {
+   "sfx": "whoosh",
+   "t": 3.3
+  },
+  {
+   "sfx": "choir",
+   "t": 3.533
+  },
+  {
+   "sfx": "cloth",
+   "t": 3.933
+  },
+  {
+   "sfx": "creak",
+   "t": 6.133
+  },
+  {
+   "sfx": "coins",
+   "t": 8.633
+  },
+  {
+   "sfx": "clink",
+   "t": 9.533
+  },
+  {
+   "sfx": "clink",
+   "t": 10.533
+  },
+  {
+   "sfx": "whoosh",
+   "t": 10.6
+  },
+  {
+   "sfx": "shimmer",
+   "t": 11.4
+  },
+  {
+   "sfx": "pop",
+   "t": 14.9
+  },
+  {
+   "sfx": "scrape",
+   "t": 16.2
+  },
+  {
+   "sfx": "pop_soft",
+   "t": 17.3
+  },
+  {
+   "sfx": "pop_soft",
+   "t": 17.6
+  },
+  {
+   "sfx": "pop_soft",
+   "t": 17.9
+  },
+  {
+   "sfx": "bell_warm",
+   "t": 19.7
+  },
+  {
+   "sfx": "ignite",
+   "t": 20.467
+  },
+  {
+   "sfx": "shimmer",
+   "t": 21.567
+  },
+  {
+   "sfx": "pop",
+   "t": 25.3
+  },
+  {
+   "sfx": "pop_soft",
+   "t": 27.0
+  },
+  {
+   "sfx": "pop_soft",
+   "t": 27.2
+  },
+  {
+   "sfx": "water",
+   "t": 29.5
+  },
+  {
+   "sfx": "pop",
+   "t": 31.267
+  },
+  {
+   "sfx": "pop",
+   "t": 31.367
+  },
+  {
+   "sfx": "pop",
+   "t": 31.467
+  },
+  {
+   "sfx": "wind",
+   "t": 34.2
+  },
+  {
+   "sfx": "sub",
+   "t": 35.4
+  },
+  {
+   "sfx": "step",
+   "t": 37.2
+  },
+  {
+   "sfx": "step",
+   "t": 37.6
+  },
+  {
+   "sfx": "step",
+   "t": 38.0
+  },
+  {
+   "sfx": "bell_warm",
+   "t": 40.967
+  },
+  {
+   "sfx": "stone_slide",
+   "t": 43.167
+  },
+  {
+   "sfx": "stone_slide",
+   "t": 43.9
+  },
+  {
+   "sfx": "shimmer",
+   "t": 44.5
+  },
+  {
+   "sfx": "choir",
+   "t": 44.3
+  }
+ ],
+ "marks": {
+  "hook": 0.0,
+  "came": 3.3333,
+  "quote": 5.9333,
+  "gold": 10.9,
+  "weeps": 14.9,
+  "smoke": 20.3667,
+  "bitter": 25.3,
+  "why": 31.1667,
+  "later": 34.2,
+  "both": 40.8667,
+  "held": 43.9,
+  "tail": 45.8
+ },
+ "ends": {
+  "hook": 3.064,
+  "came": 5.759,
+  "quote": 10.531,
+  "gold": 14.535,
+  "weeps": 20.003,
+  "smoke": 24.952,
+  "bitter": 30.793,
+  "why": 33.747,
+  "later": 40.409,
+  "both": 43.327,
+  "held": 45.485
+ }
+}
