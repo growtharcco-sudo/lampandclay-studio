@@ -56,3 +56,9 @@ Still open for future videos:
 - `temple`: the angel's right wing is cut by the frame edge (00:06-00:11).
 - `home` shows only the couple while neighbours and cousins are narrated; `tiles` sit on an almost empty sky.
 - Hook tile briefly crosses Lumi's nose; the last caption stays up over the dip to black (00:43.5).
+
+## 27-glory-to-god (29 Dec 2026)
+- 4.5-5.9 s and 8.9-11.6 s: shepherd faces cut by the frame edge.
+- 8.9-11.6 s: old shepherd's moustache reads as two white bars.
+- 0.0-2.2 s: hook pill covers the book edge and repeats the tile.
+- 11.7-16.7 s: one angel shown for "a multitude". 32.5-36.7 s: shepherds not shown at the manger.

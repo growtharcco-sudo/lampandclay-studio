@@ -13,7 +13,7 @@ Calendar slot: Day 27, Fri 25 Dec 2026 (Seasons pillar), Luke 2:14, with our own
 | 7 | Word tiles | "On Christmas Eve, 1818, in Oberndorf, Austria, the carol Silent Night was first sung. You're hearing our own arrangement of its tune." |
 | 8 | End card, Lumi and lantern | "Where do you long to see peace? Tell us below, and follow Lamp and Clay." |
 
-## Fact sheet (all checked 25 Dec 2026)
+## Fact sheet (checked 25 Dec 2026; re-fetched 29 Dec 2026: Luke 2:8-16 KJV, Luke 2:13 WEB, newadvent.org, salzburgerland.com)
 | # | Claim as spoken | Type | Source |
 |---|---|---|---|
 | 1 | Shepherds keeping watch over their flock by night | The Bible says | Luke 2:8 KJV: "keeping watch over their flock by night" (bible-api.com) |
