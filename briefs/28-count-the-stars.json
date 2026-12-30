@@ -1,0 +1,210 @@
+{
+ "id": "28-count-the-stars",
+ "title": "Count the Stars",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... who can count the stars?",
+   "pause": 0.4,
+   "cap": "Wait… who can count the stars?",
+   "show": {
+    "kind": "hook_book",
+    "tile": "Count the stars",
+    "pills": [
+     {
+      "text": "Can you count them? ✨",
+      "place": "bottom"
+     }
+    ]
+   },
+   "lumi": true
+  },
+  {
+   "id": "left",
+   "say": "Abram, later named Abraham, was seventy-five when he left Haran with God's promise of a great nation.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Age 75",
+      "plate": "gold"
+     },
+     {
+      "text": "A promise",
+      "plate": "cream",
+      "at": "promise"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Genesis 12:1-4",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "child",
+   "say": "Time passed, and he still had no child.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "No child yet",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Genesis 15:2-3",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "out",
+   "say": "Then God brought him outside and said:",
+   "pause": 0.35,
+   "cap": "Then God brought him outside and said,"
+  },
+  {
+   "id": "verse",
+   "say": "Look now toward heaven, and tell the stars, if thou be able to number them.",
+   "pause": 0.45,
+   "cap": "“Look now toward heaven, and tell the stars, if thou be able to number them”",
+   "show": {
+    "kind": "verse_card",
+    "text": "Look now toward heaven, and tell the stars, if thou be able to number them",
+    "ref": "GENESIS 15:5 (KJV)"
+   }
+  },
+  {
+   "id": "seed",
+   "say": "Here, tell means count. So would his family be. And Abram believed the Lord.",
+   "pause": 0.35,
+   "cap": "Here, “tell” means count. So would his family be. And Abram believed the Lord.",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "tell = count",
+      "plate": "gold"
+     },
+     {
+      "text": "He believed",
+      "plate": "cream",
+      "at": "believed"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Genesis 15:5-6",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "born",
+   "say": "Still he waited. Abraham was a hundred when his son Isaac was born, twenty-five years after leaving Haran.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Age 100",
+      "plate": "gold"
+     },
+     {
+      "text": "Isaac",
+      "plate": "cream",
+      "at": "Isaac"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Genesis 21:5",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sarah",
+   "say": "And his wife Sarah said: God hath made me to laugh, so that all that hear will laugh with me.",
+   "pause": 0.5,
+   "cap": "And his wife Sarah said, “God hath made me to laugh, so that all that hear will laugh with me.”",
+   "show": {
+    "kind": "verse_card",
+    "text": "God hath made me to laugh, so that all that hear will laugh with me.",
+    "ref": "GENESIS 21:6 (KJV)"
+   }
+  },
+  {
+   "id": "lesson",
+   "say": "That promise was Abraham's. But his story can steady us while we wait: for news, for work, for home.",
+   "pause": 0.45,
+   "cap": "That promise was Abraham’s. But his story can steady us while we wait: for news, for work, for home.",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "News",
+      "plate": "gold"
+     },
+     {
+      "text": "Work",
+      "plate": "cream",
+      "at": "work"
+     },
+     {
+      "text": "Home",
+      "plate": "cream",
+      "at": "home"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "id": "end",
+   "say": "What are you waiting for? Tell us below, and follow Lamp and Clay.",
+   "pause": 0.35,
+   "show": {
+    "kind": "end_card",
+    "sub": "Bible stories, told in clay"
+   },
+   "lumi": true
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "COUNT",
+   "THE STARS"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2026-12-31T05:30:00+05:30",
+  "ig_post_at": "2026-12-30T23:30:00+05:30",
+  "youtube_title": "Count the Stars: Abraham's Long Wait",
+  "youtube_description": "Abram left Haran at seventy-five with God's promise of a great nation, yet years later he still had no child. Genesis tells how God showed him the stars, and how Isaac was born when Abraham was a hundred.\n\nSources:\n• Genesis 12:1-4, King James Version\n• Genesis 15:1-6, King James Version and World English Bible\n• Genesis 17:5, King James Version\n• Genesis 21:1-7, King James Version\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#BibleStories #Abraham #Shorts",
+  "youtube_tags": [
+   "Abraham",
+   "Count the stars",
+   "Genesis 15",
+   "Isaac",
+   "Sarah",
+   "Bible stories",
+   "Claymation",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Who can count the stars? ✨\n\nAbram was still childless when God showed him the night sky, and he believed. Genesis says Isaac was born when Abraham was a hundred years old.\n\nFollow @thelampandclay for a Bible story every day.\n\nWhat are you waiting for right now?\n\n#lampandclay #Abraham #Genesis #BibleStories #Faith"
+ }
+}

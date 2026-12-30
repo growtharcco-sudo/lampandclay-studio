@@ -62,3 +62,9 @@ Still open for future videos:
 - 8.9-11.6 s: old shepherd's moustache reads as two white bars.
 - 0.0-2.2 s: hook pill covers the book edge and repeats the tile.
 - 11.7-16.7 s: one angel shown for "a multitude". 32.5-36.7 s: shepherds not shown at the manger.
+
+## 28-count-the-stars GREEN review (2026-12-30), optional polish still open
+- Voice: the first "Abram" sounds close to "Abraham"; "tell means" runs together; "So would his family be" is hard to catch.
+- 11.3 s: the label stays on Genesis 15:2-3 while 15:5 is narrated.
+- `tiles` night sky has few, tiny stars: a dense starfield option would help star-themed stories.
+- Hook: Lumi's hands sit beside the book; label covers the book edge; strong eye glow at 1.4 s. End card: waving hand passes behind hair.

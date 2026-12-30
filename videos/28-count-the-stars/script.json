@@ -1,0 +1,75 @@
+{
+ "title": "Count the Stars",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... who can count the stars?",
+   "caption": "Wait… who can count the stars?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.4
+  },
+  {
+   "id": "left",
+   "say": "Abram, later named Abraham, was seventy-five when he left Haran with God's promise of a great nation.",
+   "caption": "Abram, later named Abraham, was seventy-five when he left Haran with God's promise of a great nation.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "child",
+   "say": "Time passed, and he still had no child.",
+   "caption": "Time passed, and he still had no child.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "out",
+   "say": "Then God brought him outside and said:",
+   "caption": "Then God brought him outside and said,",
+   "pause_after": 0.35
+  },
+  {
+   "id": "verse",
+   "say": "Look now toward heaven, and tell the stars, if thou be able to number them.",
+   "caption": "“Look now toward heaven, and tell the stars, if thou be able to number them”",
+   "pause_after": 0.45
+  },
+  {
+   "id": "seed",
+   "say": "Here, tell means count. So would his family be. And Abram believed the Lord.",
+   "caption": "Here, “tell” means count. So would his family be. And Abram believed the Lord.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "born",
+   "say": "Still he waited. Abraham was a hundred when his son Isaac was born, twenty-five years after leaving Haran.",
+   "caption": "Still he waited. Abraham was a hundred when his son Isaac was born, twenty-five years after leaving Haran.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "sarah",
+   "say": "And his wife Sarah said: God hath made me to laugh, so that all that hear will laugh with me.",
+   "caption": "And his wife Sarah said, “God hath made me to laugh, so that all that hear will laugh with me.”",
+   "pause_after": 0.5
+  },
+  {
+   "id": "lesson",
+   "say": "That promise was Abraham's. But his story can steady us while we wait: for news, for work, for home.",
+   "caption": "That promise was Abraham’s. But his story can steady us while we wait: for news, for work, for home.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "end",
+   "say": "What are you waiting for? Tell us below, and follow Lamp and Clay.",
+   "caption": "What are you waiting for? Tell us below, and follow Lamp and Clay.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}

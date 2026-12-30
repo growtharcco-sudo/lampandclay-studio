@@ -1,0 +1,178 @@
+{
+ "id": "28-count-the-stars",
+ "title": "Count the Stars",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "COUNT",
+   "THE STARS"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "Count the stars",
+    "pills": [
+     {
+      "text": "Can you count them? ✨",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "left"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Age 75",
+      "plate": "gold"
+     },
+     {
+      "text": "A promise",
+      "plate": "cream",
+      "at": "promise"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Genesis 12:1-4",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "child",
+    "out"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "No child yet",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Genesis 15:2-3",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "Look now toward heaven, and tell the stars, if thou be able to number them",
+    "ref": "GENESIS 15:5 (KJV)"
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "seed"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "tell = count",
+      "plate": "gold"
+     },
+     {
+      "text": "He believed",
+      "plate": "cream",
+      "at": "believed"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Genesis 15:5-6",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "born"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Age 100",
+      "plate": "gold"
+     },
+     {
+      "text": "Isaac",
+      "plate": "cream",
+      "at": "Isaac"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Genesis 21:5",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "sarah"
+   ],
+   "f": {
+    "text": "God hath made me to laugh, so that all that hear will laugh with me.",
+    "ref": "GENESIS 21:6 (KJV)"
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "lesson"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "News",
+      "plate": "gold"
+     },
+     {
+      "text": "Work",
+      "plate": "cream",
+      "at": "work"
+     },
+     {
+      "text": "Home",
+      "plate": "cream",
+      "at": "home"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "Bible stories, told in clay"
+   }
+  }
+ ]
+}
