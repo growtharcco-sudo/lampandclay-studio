@@ -1,0 +1,242 @@
+{
+ "id": "29-ruth",
+ "title": "Ruth",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "WHO",
+   "SAID IT?"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "Who said it?",
+    "pills": [
+     {
+      "text": "Do you know? 🌾",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "intro"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Ruth",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Bible People #1",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "moab"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Moab",
+      "plate": "gold"
+     },
+     {
+      "text": "Naomi",
+      "plate": "cream",
+      "at": "Naomi"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 1:1-5",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "urge"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Go back?",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 1:6-15",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "…whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God",
+    "ref": "RUTH 1:16 (KJV)"
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "beth"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Bethlehem",
+      "plate": "gold"
+     },
+     {
+      "text": "Barley",
+      "plate": "cream",
+      "at": "barley"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 1:22",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "glean"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Gleaning",
+      "plate": "gold"
+     },
+     {
+      "text": "Boaz",
+      "plate": "cream",
+      "at": "Boaz"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 2:1-7",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "kind"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Kindness",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 2:11-12",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "obed"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Obed",
+      "plate": "gold"
+     },
+     {
+      "text": "David",
+      "plate": "cream",
+      "at": "David"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 4:13-17",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "line"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Family line",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Matthew 1:5",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "lesson"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Stay close",
+      "plate": "gold"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "Bible stories, told in clay"
+   }
+  }
+ ]
+}

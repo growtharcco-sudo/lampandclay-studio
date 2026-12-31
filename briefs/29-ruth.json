@@ -1,0 +1,273 @@
+{
+ "id": "29-ruth",
+ "title": "Ruth",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... who said, where you go, I will go?",
+   "pause": 0.4,
+   "cap": "Wait… who said, “where you go, I will go”?",
+   "show": {
+    "kind": "hook_book",
+    "tile": "Who said it?",
+    "pills": [
+     {
+      "text": "Do you know? 🌾",
+      "place": "bottom"
+     }
+    ]
+   },
+   "lumi": true
+  },
+  {
+   "id": "intro",
+   "say": "Bible People, number one: Ruth.",
+   "pause": 0.35,
+   "cap": "Bible People #1: Ruth",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Ruth",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Bible People #1",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moab",
+   "say": "Ruth was from Moab, and her husband had died. Her mother-in-law, Naomi, had lost her husband and both her sons.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Moab",
+      "plate": "gold"
+     },
+     {
+      "text": "Naomi",
+      "plate": "cream",
+      "at": "Naomi"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 1:1-5",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "urge",
+   "say": "When Naomi set out for home, she urged Ruth to go back. But Ruth said:",
+   "pause": 0.35,
+   "cap": "When Naomi set out for home, she urged Ruth to go back. But Ruth said,",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Go back?",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 1:6-15",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "verse",
+   "say": "Whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God.",
+   "pause": 0.45,
+   "cap": "“…whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God”",
+   "show": {
+    "kind": "verse_card",
+    "text": "…whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God",
+    "ref": "RUTH 1:16 (KJV)"
+   }
+  },
+  {
+   "id": "beth",
+   "say": "They reached Bethlehem as the barley harvest began.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Bethlehem",
+      "plate": "gold"
+     },
+     {
+      "text": "Barley",
+      "plate": "cream",
+      "at": "barley"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 1:22",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "glean",
+   "say": "To find food, Ruth gathered leftover grain behind the reapers, in a field belonging to [Boaz](/bˈOæz/), a relative of Naomi's husband.",
+   "pause": 0.35,
+   "cap": "To find food, Ruth gathered leftover grain behind the reapers, in a field belonging to Boaz, a relative of Naomi’s husband.",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Gleaning",
+      "plate": "gold"
+     },
+     {
+      "text": "Boaz",
+      "plate": "cream",
+      "at": "Boaz"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 2:1-7",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "kind",
+   "say": "[Boaz](/bˈOæz/) had heard how she cared for Naomi, and he asked the Lord to reward her.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Kindness",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 2:11-12",
+      "place": "bottom"
+     }
+    ]
+   },
+   "cap": "Boaz had heard how she cared for Naomi, and he asked the Lord to reward her."
+  },
+  {
+   "id": "obed",
+   "say": "Later, [Boaz](/bˈOæz/) married Ruth. Their son [Obed](/ˈObɛd/) became the grandfather of King David.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Obed",
+      "plate": "gold"
+     },
+     {
+      "text": "David",
+      "plate": "cream",
+      "at": "David"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Ruth 4:13-17",
+      "place": "bottom"
+     }
+    ]
+   },
+   "cap": "Later, Boaz married Ruth. Their son Obed became the grandfather of King David."
+  },
+  {
+   "id": "line",
+   "say": "And Matthew's Gospel names Ruth in the family line of Jesus.",
+   "pause": 0.35,
+   "cap": "And Matthew’s Gospel names Ruth in the family line of Jesus.",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Family line",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Matthew 1:5",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lesson",
+   "say": "Ruth's story reminds us that staying close can be a great kindness.",
+   "pause": 0.45,
+   "cap": "Ruth’s story reminds us that staying close can be a great kindness.",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Stay close",
+      "plate": "gold"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "id": "end",
+   "say": "Who has stayed close to you? Tell us below, and follow Lamp and Clay.",
+   "pause": 0.35,
+   "show": {
+    "kind": "end_card",
+    "sub": "Bible stories, told in clay"
+   },
+   "lumi": true
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "WHO",
+   "SAID IT?"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2027-01-01T05:30:00+05:30",
+  "ig_post_at": "2026-12-31T23:30:00+05:30",
+  "youtube_title": "Ruth: Where You Go, I Will Go | Bible People No. 1",
+  "youtube_description": "Ruth, a widow from Moab, would not leave her mother-in-law Naomi. The Book of Ruth follows them to Bethlehem, to the barley fields of Boaz, and to the birth of Obed, grandfather of King David. Bible People, number one.\n\nSources:\n• Ruth 1:1-22, King James Version and World English Bible\n• Ruth 2:1-12, King James Version\n• Ruth 4:13-17, King James Version\n• Matthew 1:5, King James Version\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#BibleStories #Ruth #Shorts",
+  "youtube_tags": [
+   "Ruth",
+   "Naomi",
+   "Boaz",
+   "Book of Ruth",
+   "Bible People",
+   "Bible stories",
+   "Claymation",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Where you go, I will go. 🌾\n\nRuth, a widow from Moab, would not leave Naomi. Their road led to Bethlehem, and Ruth became the great-grandmother of King David.\n\nFollow @thelampandclay for a Bible story every day.\n\nWho has stayed close to you when it mattered?\n\n#lampandclay #Ruth #BibleStories #BookOfRuth #Faith"
+ }
+}

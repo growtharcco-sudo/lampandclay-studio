@@ -1,0 +1,87 @@
+{
+ "title": "Ruth",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... who said, where you go, I will go?",
+   "caption": "Wait… who said, “where you go, I will go”?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.4
+  },
+  {
+   "id": "intro",
+   "say": "Bible People, number one: Ruth.",
+   "caption": "Bible People #1: Ruth",
+   "pause_after": 0.35
+  },
+  {
+   "id": "moab",
+   "say": "Ruth was from Moab, and her husband had died. Her mother-in-law, Naomi, had lost her husband and both her sons.",
+   "caption": "Ruth was from Moab, and her husband had died. Her mother-in-law, Naomi, had lost her husband and both her sons.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "urge",
+   "say": "When Naomi set out for home, she urged Ruth to go back. But Ruth said:",
+   "caption": "When Naomi set out for home, she urged Ruth to go back. But Ruth said,",
+   "pause_after": 0.35
+  },
+  {
+   "id": "verse",
+   "say": "Whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God.",
+   "caption": "“…whither thou goest, I will go; and where thou lodgest, I will lodge: thy people shall be my people, and thy God my God”",
+   "pause_after": 0.45
+  },
+  {
+   "id": "beth",
+   "say": "They reached Bethlehem as the barley harvest began.",
+   "caption": "They reached Bethlehem as the barley harvest began.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "glean",
+   "say": "To find food, Ruth gathered leftover grain behind the reapers, in a field belonging to [Boaz](/bˈOæz/), a relative of Naomi's husband.",
+   "caption": "To find food, Ruth gathered leftover grain behind the reapers, in a field belonging to Boaz, a relative of Naomi’s husband.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "kind",
+   "say": "[Boaz](/bˈOæz/) had heard how she cared for Naomi, and he asked the Lord to reward her.",
+   "caption": "Boaz had heard how she cared for Naomi, and he asked the Lord to reward her.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "obed",
+   "say": "Later, [Boaz](/bˈOæz/) married Ruth. Their son [Obed](/ˈObɛd/) became the grandfather of King David.",
+   "caption": "Later, Boaz married Ruth. Their son Obed became the grandfather of King David.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "line",
+   "say": "And Matthew's Gospel names Ruth in the family line of Jesus.",
+   "caption": "And Matthew’s Gospel names Ruth in the family line of Jesus.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "lesson",
+   "say": "Ruth's story reminds us that staying close can be a great kindness.",
+   "caption": "Ruth’s story reminds us that staying close can be a great kindness.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "end",
+   "say": "Who has stayed close to you? Tell us below, and follow Lamp and Clay.",
+   "caption": "Who has stayed close to you? Tell us below, and follow Lamp and Clay.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}
