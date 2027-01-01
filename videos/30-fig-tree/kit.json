@@ -1,0 +1,252 @@
+{
+ "id": "30-fig-tree",
+ "title": "The Barren Fig Tree",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "ONE MORE",
+   "CHANCE?"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "No fruit?",
+    "pills": [
+     {
+      "text": "Would you keep it? 🌱",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "plant"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Fig tree",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:6",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "none"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "No fruit",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:6",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "cut"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "3 years",
+      "plate": "gold"
+     },
+     {
+      "text": "Cut it down",
+      "plate": "cream",
+      "at": "cut it down"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:7",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "ask"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Wait",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:8",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "Lord, leave it alone this year also, until I dig around it, and fertilize it.",
+    "ref": "LUKE 13:8 (WEB)"
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "if"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "One more year",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:9 (WEB)",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "open"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "And then?",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:9",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "turn"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Repent",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:1-5",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "lesson"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Patience",
+      "plate": "gold"
+     },
+     {
+      "text": "Warning",
+      "plate": "cream",
+      "at": "warning"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "moments"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Sorry",
+      "plate": "gold"
+     },
+     {
+      "text": "Prayer",
+      "plate": "cream",
+      "at": "prayer"
+     },
+     {
+      "text": "Kindness",
+      "plate": "cream",
+      "at": "kindness"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "close"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Begin again",
+      "plate": "gold"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "Bible stories, told in clay"
+   }
+  }
+ ]
+}

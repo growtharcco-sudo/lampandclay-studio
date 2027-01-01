@@ -1,0 +1,279 @@
+{
+ "id": "30-fig-tree",
+ "title": "The Barren Fig Tree",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... why keep a tree that grows no fruit?",
+   "pause": 0.4,
+   "cap": "Wait… why keep a tree that grows no fruit?",
+   "show": {
+    "kind": "hook_book",
+    "tile": "No fruit?",
+    "pills": [
+     {
+      "text": "Would you keep it? 🌱",
+      "place": "bottom"
+     }
+    ]
+   },
+   "lumi": true
+  },
+  {
+   "id": "plant",
+   "say": "Jesus told of a man who had a fig tree planted in his vineyard.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Fig tree",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:6",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "none",
+   "say": "He came looking for fruit on it, and found none.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "No fruit",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:6",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "cut",
+   "say": "So he told the vine dresser that for three years he had found nothing, and to cut it down.",
+   "pause": 0.35,
+   "cap": "So he told the vine dresser that for three years he had found nothing, and to cut it down.",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "3 years",
+      "plate": "gold"
+     },
+     {
+      "text": "Cut it down",
+      "plate": "cream",
+      "at": "cut it down"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:7",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "ask",
+   "say": "But the vine dresser answered:",
+   "pause": 0.3,
+   "cap": "But the vine dresser answered:",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Wait",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:8",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "verse",
+   "say": "Lord, leave it alone this year also, until I dig around it, and fertilize it.",
+   "pause": 0.45,
+   "cap": "“Lord, leave it alone this year also, until I dig around it, and fertilize it.”",
+   "show": {
+    "kind": "verse_card",
+    "text": "Lord, leave it alone this year also, until I dig around it, and fertilize it.",
+    "ref": "LUKE 13:8 (WEB)"
+   }
+  },
+  {
+   "id": "if",
+   "say": "If it bears fruit, fine; but if not, after that, you can cut it down.",
+   "pause": 0.45,
+   "cap": "“If it bears fruit, fine; but if not, after that, you can cut it down.”",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "One more year",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:9 (WEB)",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "open",
+   "say": "The story stops there. We never hear whether the tree grew figs.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "And then?",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:9",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "turn",
+   "say": "Jesus told it just after calling people to repent, to turn back to God.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Repent",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 13:1-5",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "lesson",
+   "say": "Many readers find both patience and warning here: there is time to change, so don't waste it.",
+   "pause": 0.45,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Patience",
+      "plate": "gold"
+     },
+     {
+      "text": "Warning",
+      "plate": "cream",
+      "at": "warning"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "id": "moments",
+   "say": "Maybe it's an apology you still owe. A prayer you stopped saying. A kindness you keep putting off.",
+   "pause": 0.35,
+   "cap": "Maybe it’s an apology you still owe. A prayer you stopped saying. A kindness you keep putting off.",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Sorry",
+      "plate": "gold"
+     },
+     {
+      "text": "Prayer",
+      "plate": "cream",
+      "at": "prayer"
+     },
+     {
+      "text": "Kindness",
+      "plate": "cream",
+      "at": "kindness"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "id": "close",
+   "say": "Start digging while there is time.",
+   "pause": 0.45,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Begin again",
+      "plate": "gold"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "id": "end",
+   "say": "What would you like to grow? Tell us below, and follow Lamp and Clay.",
+   "pause": 0.35,
+   "show": {
+    "kind": "end_card",
+    "sub": "Bible stories, told in clay"
+   },
+   "lumi": true
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "ONE MORE",
+   "CHANCE?"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2027-01-02T05:30:00+05:30",
+  "ig_post_at": "2027-01-01T23:30:00+05:30",
+  "youtube_title": "The Fig Tree With No Fruit: A Parable of Jesus",
+  "youtube_description": "A man finds no fruit on his fig tree and wants it cut down, but the vine dresser asks for one more year. Jesus told this parable just after calling people to repent, and many readers find in it both patience and a warning.\n\nSources:\n• Luke 13:1-9, World English Bible\n• Luke 13:1-9, King James Version\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#BibleStories #Parables #Shorts",
+  "youtube_tags": [
+   "Parables of Jesus",
+   "Barren fig tree",
+   "Luke 13",
+   "Bible stories",
+   "Second chances",
+   "Claymation",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Three years, and not one fig. 🌱\n\nIn Jesus' parable, the vine dresser asks for one more year to dig and feed the tree. Many readers find in it both patience and a warning: there is time to change, so don't waste it.\n\nFollow @thelampandclay for a Bible story every day.\n\nWhat would you like to grow?\n\n#lampandclay #BibleStories #Parables #FigTree #Faith"
+ }
+}

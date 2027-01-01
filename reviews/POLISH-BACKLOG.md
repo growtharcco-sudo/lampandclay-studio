@@ -68,3 +68,10 @@ Still open for future videos:
 - 11.3 s: the label stays on Genesis 15:2-3 while 15:5 is narrated.
 - `tiles` night sky has few, tiny stars: a dense starfield option would help star-themed stories.
 - Hook: Lumi's hands sit beside the book; label covers the book edge; strong eye glow at 1.4 s. End card: waving hand passes behind hair.
+
+## 30-fig-tree GREEN review (2027-01-01), optional polish still open
+- 2.9-47 s: word tiles on a nearly empty sky; the fig tree is never shown (a vineyard/tree scene kind would help).
+- `tiles` drift into the top margin; "One more year" reaches 17 px into the right margin (21.5-25.1 s).
+- Hook: label covers the book edge, strong eye glow, hands beside the book. Verse card reference is small and faint.
+- End card: captions cross Lumi's body and lantern; waving hand passes behind hair.
+- About 42.5 s: "stopped saying" may sound like "stop saying".

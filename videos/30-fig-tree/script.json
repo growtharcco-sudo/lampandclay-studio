@@ -1,0 +1,93 @@
+{
+ "title": "The Barren Fig Tree",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... why keep a tree that grows no fruit?",
+   "caption": "Wait… why keep a tree that grows no fruit?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.4
+  },
+  {
+   "id": "plant",
+   "say": "Jesus told of a man who had a fig tree planted in his vineyard.",
+   "caption": "Jesus told of a man who had a fig tree planted in his vineyard.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "none",
+   "say": "He came looking for fruit on it, and found none.",
+   "caption": "He came looking for fruit on it, and found none.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "cut",
+   "say": "So he told the vine dresser that for three years he had found nothing, and to cut it down.",
+   "caption": "So he told the vine dresser that for three years he had found nothing, and to cut it down.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "ask",
+   "say": "But the vine dresser answered:",
+   "caption": "But the vine dresser answered:",
+   "pause_after": 0.3
+  },
+  {
+   "id": "verse",
+   "say": "Lord, leave it alone this year also, until I dig around it, and fertilize it.",
+   "caption": "“Lord, leave it alone this year also, until I dig around it, and fertilize it.”",
+   "pause_after": 0.45
+  },
+  {
+   "id": "if",
+   "say": "If it bears fruit, fine; but if not, after that, you can cut it down.",
+   "caption": "“If it bears fruit, fine; but if not, after that, you can cut it down.”",
+   "pause_after": 0.45
+  },
+  {
+   "id": "open",
+   "say": "The story stops there. We never hear whether the tree grew figs.",
+   "caption": "The story stops there. We never hear whether the tree grew figs.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "turn",
+   "say": "Jesus told it just after calling people to repent, to turn back to God.",
+   "caption": "Jesus told it just after calling people to repent, to turn back to God.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "lesson",
+   "say": "Many readers find both patience and warning here: there is time to change, so don't waste it.",
+   "caption": "Many readers find both patience and warning here: there is time to change, so don't waste it.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "moments",
+   "say": "Maybe it's an apology you still owe. A prayer you stopped saying. A kindness you keep putting off.",
+   "caption": "Maybe it’s an apology you still owe. A prayer you stopped saying. A kindness you keep putting off.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "close",
+   "say": "Start digging while there is time.",
+   "caption": "Start digging while there is time.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "end",
+   "say": "What would you like to grow? Tell us below, and follow Lamp and Clay.",
+   "caption": "What would you like to grow? Tell us below, and follow Lamp and Clay.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}
