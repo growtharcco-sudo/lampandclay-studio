@@ -1,0 +1,99 @@
+{
+ "title": "The Good Samaritan",
+ "lead": 0.35,
+ "gap": 0.55,
+ "tail": 2.2,
+ "lines": [
+  {
+   "id": "hook",
+   "say": "Wait... who actually stopped to help?",
+   "caption": "Wait… who actually stopped to help?",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1,
+   "pause_after": 0.4
+  },
+  {
+   "id": "ask",
+   "say": "A man who knew the law asked Jesus, Who is my neighbor?",
+   "caption": "A man who knew the law asked Jesus, “Who is my neighbor?”",
+   "pause_after": 0.35
+  },
+  {
+   "id": "road",
+   "say": "Jesus told of a man going down from Jerusalem to Jericho. Robbers beat him and left him half dead.",
+   "caption": "Jesus told of a man going down from Jerusalem to Jericho. Robbers beat him and left him half dead.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "passed",
+   "say": "A priest saw him, and passed by on the other side. So did a Levite.",
+   "caption": "A priest saw him, and passed by on the other side. So did a Levite.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "sam",
+   "say": "Then came a Samaritan. John’s Gospel says Jews had no dealings with Samaritans.",
+   "caption": "Then came a Samaritan. John’s Gospel says Jews had no dealings with Samaritans.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "moved",
+   "say": "But when he saw the man, he was moved with compassion.",
+   "caption": "But when he saw the man, he was moved with compassion.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "care",
+   "say": "He bound up his wounds, set him on his own animal, and took care of him at an inn.",
+   "caption": "He bound up his wounds, set him on his own animal, and took care of him at an inn.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "pay",
+   "say": "The next day he paid the host two denarii, and promised to repay any extra cost.",
+   "caption": "The next day he paid the host two denarii, and promised to repay any extra cost.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "which",
+   "say": "Jesus asked which of the three was a neighbor. The man answered, the one who showed mercy.",
+   "caption": "Jesus asked which of the three was a neighbor. The man answered, the one who showed mercy.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "verse",
+   "say": "Then Jesus said to him: Go and do likewise.",
+   "caption": "Then Jesus said to him: “Go and do likewise.”",
+   "pause_after": 0.6
+  },
+  {
+   "id": "lesson",
+   "say": "Many readers notice a turn here: the question was who counts as my neighbor, and the answer is to be one.",
+   "caption": "Many readers notice a turn here: the question was who counts as my neighbor, and the answer is to be one.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "moments",
+   "say": "Maybe it's someone eating alone. A neighbor with heavy bags. A person you usually walk past.",
+   "caption": "Maybe it’s someone eating alone. A neighbor with heavy bags. A person you usually walk past.",
+   "pause_after": 0.35
+  },
+  {
+   "id": "close",
+   "say": "This time, stop.",
+   "caption": "This time, stop.",
+   "pause_after": 0.45
+  },
+  {
+   "id": "end",
+   "say": "Who once stopped for you? Tell us below, and follow Lamp and Clay.",
+   "caption": "Who once stopped for you? Tell us below, and follow Lamp and Clay.",
+   "speaker": "lumi",
+   "voice": "af_bella",
+   "speed": 1.0,
+   "pitch": 1.1
+  }
+ ]
+}

@@ -75,3 +75,11 @@ Still open for future videos:
 - Hook: label covers the book edge, strong eye glow, hands beside the book. Verse card reference is small and faint.
 - End card: captions cross Lumi's body and lantern; waving hand passes behind hair.
 - About 42.5 s: "stopped saying" may sound like "stop saying".
+
+## 31-good-samaritan (2 Jan 2027)
+- Story scenes are word tiles only: build a road, inn or donkey set for parables.
+- 0:59-1:03: Lumi's waving hand passes partly behind the head; limit the inward swing.
+- 0:40-0:43: "Then Jesus said to him" has no caption; verse is small on its tablet.
+- 0:00-0:02: Lumi's hands sit beside the book; chin in deep shadow.
+- 0:23.9: "Compassion" tile drifts a few pixels above the top safe margin.
+- Length 63.0 s is over the review tool's 60 s target.

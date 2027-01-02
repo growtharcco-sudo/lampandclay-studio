@@ -1,0 +1,297 @@
+{
+ "id": "31-good-samaritan",
+ "title": "The Good Samaritan",
+ "music": "original",
+ "beats": [
+  {
+   "id": "hook",
+   "say": "Wait... who actually stopped to help?",
+   "pause": 0.4,
+   "cap": "Wait… who actually stopped to help?",
+   "show": {
+    "kind": "hook_book",
+    "tile": "Who stopped?",
+    "pills": [
+     {
+      "text": "Would you stop? 🤝",
+      "place": "bottom"
+     }
+    ]
+   },
+   "lumi": true
+  },
+  {
+   "id": "ask",
+   "say": "A man who knew the law asked Jesus, Who is my neighbor?",
+   "pause": 0.35,
+   "cap": "A man who knew the law asked Jesus, “Who is my neighbor?”",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Neighbor?",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:25-29",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "road",
+   "say": "Jesus told of a man going down from Jerusalem to Jericho. Robbers beat him and left him half dead.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Jericho road",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:30",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "passed",
+   "say": "A priest saw him, and passed by on the other side. So did a Levite.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Priest",
+      "plate": "gold"
+     },
+     {
+      "text": "Levite",
+      "plate": "cream",
+      "at": "Levite"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:31-32",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "sam",
+   "say": "Then came a Samaritan. John’s Gospel says Jews had no dealings with Samaritans.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Samaritan",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:33 · John 4:9",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "moved",
+   "say": "But when he saw the man, he was moved with compassion.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Compassion",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:33",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "care",
+   "say": "He bound up his wounds, set him on his own animal, and took care of him at an inn.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Wounds",
+      "plate": "gold"
+     },
+     {
+      "text": "Inn",
+      "plate": "cream",
+      "at": "inn"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:34",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "pay",
+   "say": "The next day he paid the host two denarii, and promised to repay any extra cost.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "2 denarii",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:35",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "which",
+   "say": "Jesus asked which of the three was a neighbor. The man answered, the one who showed mercy.",
+   "pause": 0.35,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Mercy",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:36-37",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "id": "verse",
+   "say": "Then Jesus said to him: Go and do likewise.",
+   "pause": 0.6,
+   "cap": "Then Jesus said to him: “Go and do likewise.”",
+   "show": {
+    "kind": "verse_card",
+    "text": "Go and do likewise.",
+    "ref": "LUKE 10:37 (WEB)"
+   }
+  },
+  {
+   "id": "lesson",
+   "say": "Many readers notice a turn here: the question was who counts as my neighbor, and the answer is to be one.",
+   "pause": 0.45,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Be one",
+      "plate": "gold"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "id": "moments",
+   "say": "Maybe it's someone eating alone. A neighbor with heavy bags. A person you usually walk past.",
+   "pause": 0.35,
+   "cap": "Maybe it’s someone eating alone. A neighbor with heavy bags. A person you usually walk past.",
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Lunch",
+      "plate": "gold"
+     },
+     {
+      "text": "Bags",
+      "plate": "cream",
+      "at": "bags"
+     },
+     {
+      "text": "Notice",
+      "plate": "cream",
+      "at": "walk past"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "id": "close",
+   "say": "This time, stop.",
+   "pause": 0.45,
+   "show": {
+    "kind": "tiles",
+    "tiles": [
+     {
+      "text": "Stop",
+      "plate": "gold"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "id": "end",
+   "say": "Who once stopped for you? Tell us below, and follow Lamp and Clay.",
+   "pause": 0.35,
+   "show": {
+    "kind": "end_card",
+    "sub": "Bible stories, told in clay"
+   },
+   "lumi": true
+  }
+ ],
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "WHO",
+   "STOPPED?"
+  ]
+ },
+ "post": {
+  "slot": "global",
+  "breaking": false,
+  "post_at": "2027-01-03T05:30:00+05:30",
+  "ig_post_at": "2027-01-02T23:30:00+05:30",
+  "youtube_title": "The Good Samaritan: Who Is My Neighbor? | Luke 10",
+  "youtube_description": "A man lies half dead on the road to Jericho. A priest and a Levite pass by, and the one who stops is a Samaritan. Jesus told this parable in answer to the question, Who is my neighbor?\n\nSources:\n• Luke 10:25-37, World English Bible\n• Luke 10:25-37, King James Version\n• John 4:9, World English Bible\n\nAnimation, script and narration created with AI-assisted tools; reviewed by an independent AI reviewer.\nVoice: Kokoro TTS. Music: original.\nInstagram: @thelampandclay\n\n#BibleStories #GoodSamaritan #Shorts",
+  "youtube_tags": [
+   "Good Samaritan",
+   "Parables of Jesus",
+   "Luke 10",
+   "Bible stories",
+   "Who is my neighbor",
+   "Claymation",
+   "Lamp and Clay"
+  ],
+  "instagram_caption": "Two passed by. One stopped. 🤝\n\nAsked \"Who is my neighbor?\", Jesus told of a wounded man and the Samaritan who cared for him. Then he said, \"Go and do likewise.\"\n\nFollow @thelampandclay for a Bible story every day.\n\nWho once stopped for you?\n\n#lampandclay #BibleStories #GoodSamaritan #Parables #Faith"
+ }
+}

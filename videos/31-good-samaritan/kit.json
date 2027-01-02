@@ -1,0 +1,272 @@
+{
+ "id": "31-good-samaritan",
+ "title": "The Good Samaritan",
+ "cover": {
+  "t": 1.4,
+  "lines": [
+   "WHO",
+   "STOPPED?"
+  ]
+ },
+ "scenes": [
+  {
+   "kind": "hook_book",
+   "beats": [
+    "hook"
+   ],
+   "f": {
+    "tile": "Who stopped?",
+    "pills": [
+     {
+      "text": "Would you stop? 🤝",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "ask"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Neighbor?",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:25-29",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "road"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Jericho road",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:30",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "passed"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Priest",
+      "plate": "gold"
+     },
+     {
+      "text": "Levite",
+      "plate": "cream",
+      "at": "Levite"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:31-32",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "sam"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Samaritan",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:33 · John 4:9",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "moved"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Compassion",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:33",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "care"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Wounds",
+      "plate": "gold"
+     },
+     {
+      "text": "Inn",
+      "plate": "cream",
+      "at": "inn"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:34",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "pay"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "2 denarii",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:35",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "which"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Mercy",
+      "plate": "gold"
+     }
+    ],
+    "pills": [
+     {
+      "text": "Luke 10:36-37",
+      "place": "bottom"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "verse_card",
+   "beats": [
+    "verse"
+   ],
+   "f": {
+    "text": "Go and do likewise.",
+    "ref": "LUKE 10:37 (WEB)"
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "lesson"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Be one",
+      "plate": "gold"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "moments"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Lunch",
+      "plate": "gold"
+     },
+     {
+      "text": "Bags",
+      "plate": "cream",
+      "at": "bags"
+     },
+     {
+      "text": "Notice",
+      "plate": "cream",
+      "at": "walk past"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "kind": "tiles",
+   "beats": [
+    "close"
+   ],
+   "f": {
+    "tiles": [
+     {
+      "text": "Stop",
+      "plate": "gold"
+     }
+    ],
+    "pills": []
+   }
+  },
+  {
+   "kind": "end_card",
+   "beats": [
+    "end"
+   ],
+   "f": {
+    "sub": "Bible stories, told in clay"
+   }
+  }
+ ]
+}
